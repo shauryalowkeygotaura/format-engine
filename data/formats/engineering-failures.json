@@ -700,149 +700,119 @@
       "url": "https://www.youtube.com/watch?v=-l11P5nXNHg"
     }
   ],
-  "saved_at": "2026-10-15T07:45:56.743980+00:00",
+  "saved_at": "2026-12-18T10:14:58.005768+00:00",
   "bends": [
     {
-      "topic": "Chernobyl Nuclear Power Plant",
-      "search_term": "Chernobyl disaster history",
-      "distance": "lateral",
-      "proposed_title": "Chernobyl Nuclear Power Plant: What We Know",
-      "why": "High-income history and engineering enthusiasts are deeply interested in the technical and human failures of major nuclear infrastructure.",
+      "topic": "Hydroelectric Dams",
+      "search_term": "Hydroelectric dam failures",
+      "distance": "adjacent",
+      "proposed_title": "Hydroelectric Dams: Declared Safe 12 Hours Before It Failed",
+      "why": "Broadening from a single dam to the category allows for a comparative analysis of multiple catastrophic hydro-power failures.",
       "audience_age_skew": "older",
       "rpm_guess": "high",
       "saturation": {
         "checked": true,
-        "search_term": "Chernobyl disaster history",
-        "demand_median_views": 625779,
-        "demand_max_views": 19925097,
+        "search_term": "Hydroelectric dam failures",
+        "demand_median_views": 673979,
+        "demand_max_views": 23436895,
         "competition_count": 0,
         "competition_strength": 0,
         "competitors": [],
         "verdict": "open"
       },
-      "opportunity": 98.7,
-      "title_similarity_to_source": 0.442
+      "opportunity": 96.5,
+      "title_similarity_to_source": 0.709
     },
     {
-      "topic": "Fukushima Daiichi Nuclear Power Plant",
-      "search_term": "Fukushima nuclear accident",
-      "distance": "lateral",
-      "proposed_title": "Fukushima Daiichi Nuclear Power Plant: The Dam That Failed Its First Fill",
-      "why": "This audience seeks detailed post-mortems of modern energy infrastructure failures, particularly those with significant geopolitical impact.",
+      "topic": "Nuclear Power Plants",
+      "search_term": "Nuclear power plant disasters",
+      "distance": "far",
+      "proposed_title": "Nuclear Power Plants: What a Gold Mine Left Behind",
+      "why": "Audiences interested in high-stakes infrastructure failures often cross over to nuclear safety topics, which command high CPM rates due to energy sector advertisers.",
       "audience_age_skew": "older",
       "rpm_guess": "high",
       "saturation": {
         "checked": true,
-        "search_term": "Fukushima nuclear accident",
-        "demand_median_views": 435920,
-        "demand_max_views": 6102738,
+        "search_term": "Nuclear power plant disasters",
+        "demand_median_views": 1335354,
+        "demand_max_views": 20006668,
         "competition_count": 0,
         "competition_strength": 0,
         "competitors": [],
         "verdict": "open"
       },
-      "opportunity": 90.8,
-      "title_similarity_to_source": 0.6
-    },
-    {
-      "topic": "Three Mile Island Nuclear Power Plant",
-      "search_term": "Three Mile Island accident",
-      "distance": "lateral",
-      "proposed_title": "Three Mile Island Nuclear Power Plant: How [it] Destroyed Itself From the Inside",
-      "why": "The historical significance of this event makes it a staple for older demographics interested in regulatory history and engineering flaws.",
-      "audience_age_skew": "older",
-      "rpm_guess": "high",
-      "saturation": {
-        "checked": true,
-        "search_term": "Three Mile Island accident",
-        "demand_median_views": 145950,
-        "demand_max_views": 1328447,
-        "competition_count": 0,
-        "competition_strength": 0,
-        "competitors": [],
-        "verdict": "open"
-      },
-      "opportunity": 72.1,
-      "title_similarity_to_source": 0.609
-    },
-    {
-      "topic": "Palo Verde Nuclear Power Station",
-      "search_term": "Palo Verde nuclear station",
-      "distance": "lateral",
-      "proposed_title": "Palo Verde Nuclear Power Station: Declared Safe 12 Hours Before It Failed",
-      "why": "Viewers researching major US infrastructure are curious about near-misses and operational challenges at the country's largest nuclear facility.",
-      "audience_age_skew": "mixed",
-      "rpm_guess": "medium",
-      "saturation": {
-        "checked": true,
-        "search_term": "Palo Verde nuclear station",
-        "demand_median_views": 947,
-        "demand_max_views": 626096,
-        "competition_count": 0,
-        "competition_strength": 0,
-        "competitors": [],
-        "verdict": "weak-demand"
-      },
-      "opportunity": 5.0,
-      "title_similarity_to_source": 0.582
-    },
-    {
-      "topic": "Exxon Valdez Oil Spill",
-      "search_term": "Exxon Valdez spill story",
-      "distance": "far",
-      "proposed_title": "Exxon Valdez Oil Spill: The Dam That Had To Work",
-      "why": "Environmental and maritime history enthusiasts are highly engaged with the narrative of corporate industrial failure and ecological impact.",
-      "audience_age_skew": "older",
-      "rpm_guess": "medium",
-      "saturation": {
-        "checked": true,
-        "search_term": "Exxon Valdez spill story",
-        "demand_median_views": 928,
-        "demand_max_views": 794394,
-        "competition_count": 0,
-        "competition_strength": 0,
-        "competitors": [],
-        "verdict": "weak-demand"
-      },
-      "opportunity": 5.0,
-      "title_similarity_to_source": 0.618
-    },
-    {
-      "topic": "Hindenburg Disaster",
-      "search_term": "Hindenburg disaster details",
-      "distance": "far",
-      "proposed_title": "Hindenburg Disaster: What a Gold Mine Left Behind",
-      "why": "Aviation history is a massive niche with reliable demand for dramatic storytelling about catastrophic transport infrastructure failures.",
-      "audience_age_skew": "older",
-      "rpm_guess": "medium",
-      "saturation": {
-        "checked": false,
-        "reason": "outside search budget"
-      },
-      "opportunity": 0.0,
-      "title_similarity_to_source": 0.641
-    },
-    {
-      "topic": "Challenger Space Shuttle Disaster",
-      "search_term": "Challenger shuttle failure",
-      "distance": "far",
-      "proposed_title": "Challenger Space Shuttle Disaster: Declared Safe 12 Hours Before It Failed",
-      "why": "Space enthusiasts and history buffs have a enduring interest in the technical and bureaucratic failures behind major aerospace projects.",
-      "audience_age_skew": "mixed",
-      "rpm_guess": "high",
-      "saturation": {
-        "checked": false,
-        "reason": "outside search budget"
-      },
-      "opportunity": 0.0,
+      "opportunity": 96.0,
       "title_similarity_to_source": 0.604
     },
     {
-      "topic": "Gulf of Mexico Oil Platform",
-      "search_term": "oil platform safety failures",
+      "topic": "Offshore Oil Rigs",
+      "search_term": "Offshore oil rig disasters",
       "distance": "far",
-      "proposed_title": "Gulf of Mexico Oil Platform: The Dam That Failed Its First Fill",
-      "why": "Energy sector professionals and engineering students actively search for case studies on offshore infrastructure risks and safety protocols.",
+      "proposed_title": "Offshore Oil Rigs: What a Gold Mine Left Behind",
+      "why": "Deep-sea engineering failures combine the drama of catastrophe with the high-value context of the oil industry, attracting a sophisticated audience.",
+      "audience_age_skew": "older",
+      "rpm_guess": "high",
+      "saturation": {
+        "checked": true,
+        "search_term": "Offshore oil rig disasters",
+        "demand_median_views": 460435,
+        "demand_max_views": 8639248,
+        "competition_count": 0,
+        "competition_strength": 0,
+        "competitors": [],
+        "verdict": "open"
+      },
+      "opportunity": 85.9,
+      "title_similarity_to_source": 0.616
+    },
+    {
+      "topic": "Petroleum Pipelines",
+      "search_term": "Petroleum pipeline ruptures",
+      "distance": "far",
+      "proposed_title": "Petroleum Pipelines: Declared Safe 12 Hours Before It Failed",
+      "why": "Energy infrastructure safety is a high-interest topic for older, higher-income demographics concerned with environmental and economic stability.",
+      "audience_age_skew": "older",
+      "rpm_guess": "high",
+      "saturation": {
+        "checked": true,
+        "search_term": "Petroleum pipeline ruptures",
+        "demand_median_views": 97,
+        "demand_max_views": 325506,
+        "competition_count": 0,
+        "competition_strength": 0,
+        "competitors": [],
+        "verdict": "weak-demand"
+      },
+      "opportunity": 5.0,
+      "title_similarity_to_source": 0.671
+    },
+    {
+      "topic": "Railway Tunnels",
+      "search_term": "Railway tunnel failures",
+      "distance": "lateral",
+      "proposed_title": "Railway Tunnels: What We Know",
+      "why": "Subterranean infrastructure failures are rare and dramatic, drawing interest from transport history enthusiasts and geology fans.",
+      "audience_age_skew": "mixed",
+      "rpm_guess": "medium",
+      "saturation": {
+        "checked": true,
+        "search_term": "Railway tunnel failures",
+        "demand_median_views": 4934,
+        "demand_max_views": 5870608,
+        "competition_count": 0,
+        "competition_strength": 0,
+        "competitors": [],
+        "verdict": "weak-demand"
+      },
+      "opportunity": 5.0,
+      "title_similarity_to_source": 0.498
+    },
+    {
+      "topic": "Commercial Aircraft",
+      "search_term": "Commercial aircraft disasters",
+      "distance": "far",
+      "proposed_title": "Commercial Aircraft: How [it] Destroyed Itself From the Inside",
+      "why": "The aviation enthusiast demographic is massive and highly engaged with technical deep-dive stories of systemic mechanical failures.",
       "audience_age_skew": "mixed",
       "rpm_guess": "high",
       "saturation": {
@@ -850,14 +820,14 @@
         "reason": "outside search budget"
       },
       "opportunity": 0.0,
-      "title_similarity_to_source": 0.63
+      "title_similarity_to_source": 0.529
     },
     {
-      "topic": "Bhopal Gas Tragedy",
-      "search_term": "Bhopal gas leak history",
-      "distance": "far",
-      "proposed_title": "Bhopal Gas Tragedy: Six Minutes That Erased A Valley",
-      "why": "Industrial safety and disaster history audiences are large and global, with a strong interest in chemical plant failures.",
+      "topic": "Cyclone Bridge",
+      "search_term": "Cyclone Bridge collapse",
+      "distance": "adjacent",
+      "proposed_title": "Cyclone Bridge: What We Know",
+      "why": "The 2014 collapse during construction is a major engineering mystery that attracts infrastructure enthusiasts and safety advocates.",
       "audience_age_skew": "mixed",
       "rpm_guess": "medium",
       "saturation": {
@@ -865,14 +835,14 @@
         "reason": "outside search budget"
       },
       "opportunity": 0.0,
-      "title_similarity_to_source": 0.691
+      "title_similarity_to_source": 0.486
     },
     {
-      "topic": "Deepwater Horizon Oil Spill",
-      "search_term": "Deepwater Horizon explosion",
-      "distance": "far",
-      "proposed_title": "Deepwater Horizon Oil Spill: How [it] Destroyed Itself From the Inside",
-      "why": "This incident is a top search term for industrial safety, engineering ethics, and modern disaster narratives.",
+      "topic": "Tacoma Narrows Bridge",
+      "search_term": "Tacoma Narrows Bridge failure",
+      "distance": "adjacent",
+      "proposed_title": "Tacoma Narrows Bridge: How [it] Destroyed Itself From the Inside",
+      "why": "This iconic 1940 failure is a staple of engineering and history discussions, appealing to those interested in structural dynamics.",
       "audience_age_skew": "mixed",
       "rpm_guess": "medium",
       "saturation": {
@@ -880,7 +850,37 @@
         "reason": "outside search budget"
       },
       "opportunity": 0.0,
-      "title_similarity_to_source": 0.484
+      "title_similarity_to_source": 0.51
+    },
+    {
+      "topic": "Cable-Stayed Bridges",
+      "search_term": "Cable stayed bridge disasters",
+      "distance": "adjacent",
+      "proposed_title": "Cable-Stayed Bridges: The Dam That Had To Work",
+      "why": "A specific structural type prone to unique failure modes, attracting engineering students and professionals who understand complex load paths.",
+      "audience_age_skew": "mixed",
+      "rpm_guess": "medium",
+      "saturation": {
+        "checked": false,
+        "reason": "outside search budget"
+      },
+      "opportunity": 0.0,
+      "title_similarity_to_source": 0.654
+    },
+    {
+      "topic": "Industrial Factories",
+      "search_term": "Industrial factory explosions",
+      "distance": "far",
+      "proposed_title": "Industrial Factories: Six Minutes That Erased A Valley",
+      "why": "Catastrophic industrial failures like Bhopal or Seveso share the 'sudden systemic collapse' narrative arc with dam failures, appealing to true crime and history buffs.",
+      "audience_age_skew": "mixed",
+      "rpm_guess": "medium",
+      "saturation": {
+        "checked": false,
+        "reason": "outside search budget"
+      },
+      "opportunity": 0.0,
+      "title_similarity_to_source": 0.716
     }
   ]
 }

@@ -101,7 +101,233 @@
   },
   "thumbnail_analyses": [],
   "source_videos": [],
-  "saved_at": "2026-08-29",
-  "bends": [],
+  "saved_at": "2026-12-18T10:15:30.106906+00:00",
+  "bends": [
+    {
+      "topic": "Fine Art Restoration",
+      "search_term": "fine art restoration",
+      "distance": "lateral",
+      "proposed_title": "The 6 Levels Of Fine Art Restoration",
+      "why": "Art patrons and gallery owners value understanding the invisible technical work behind preserving cultural assets.",
+      "audience_age_skew": "older",
+      "rpm_guess": "high",
+      "saturation": {
+        "checked": true,
+        "search_term": "fine art restoration",
+        "demand_median_views": 1330813,
+        "demand_max_views": 7505325,
+        "competition_count": 0,
+        "competition_strength": 0,
+        "competitors": [],
+        "verdict": "open"
+      },
+      "opportunity": 100.0,
+      "title_similarity_to_source": 0.587
+    },
+    {
+      "topic": "Grand Touring Automobiles",
+      "search_term": "grand touring automobiles",
+      "distance": "far",
+      "proposed_title": "The 4 Levels Of Grand Touring Automobiles",
+      "why": "Affluent car enthusiasts distinguish between mere speed and the refined engineering of long-distance luxury vehicles.",
+      "audience_age_skew": "older",
+      "rpm_guess": "high",
+      "saturation": {
+        "checked": true,
+        "search_term": "grand touring automobiles",
+        "demand_median_views": 492403,
+        "demand_max_views": 6323286,
+        "competition_count": 2,
+        "competition_strength": 50340,
+        "competitors": [
+          {
+            "title": "The 10 Most Underrated British Luxury & Grand Touring Cars Ever Made",
+            "views": 683,
+            "channel": "Bygone Motors",
+            "url": "https://www.youtube.com/watch?v=1oTVL6VDOZY"
+          },
+          {
+            "title": "Drive, Buy, Destroy With The Grand Tour Hosts | The Grand Tour",
+            "views": 99997,
+            "channel": "The Grand Tour",
+            "url": "https://www.youtube.com/watch?v=HfjB2NgYc8E"
+          }
+        ],
+        "verdict": "beatable"
+      },
+      "opportunity": 78.2,
+      "title_similarity_to_source": 0.459
+    },
+    {
+      "topic": "Bespoke Tailoring",
+      "search_term": "bespoke tailoring",
+      "distance": "far",
+      "proposed_title": "The 3 Levels Of Bespoke Tailoring",
+      "why": "High-net-worth individuals interested in fashion distinguish between made-to-measure and true handcrafted bespoke services.",
+      "audience_age_skew": "older",
+      "rpm_guess": "high",
+      "saturation": {
+        "checked": true,
+        "search_term": "bespoke tailoring",
+        "demand_median_views": 253847,
+        "demand_max_views": 8076125,
+        "competition_count": 0,
+        "competition_strength": 0,
+        "competitors": [],
+        "verdict": "open"
+      },
+      "opportunity": 74.7,
+      "title_similarity_to_source": 0.517
+    },
+    {
+      "topic": "Historic Locomotives",
+      "search_term": "historic locomotives",
+      "distance": "lateral",
+      "proposed_title": "The 6 Levels Of Historic Locomotives",
+      "why": "Railway preservation societies and history buffs categorize steam and early diesel engines by era and engineering complexity.",
+      "audience_age_skew": "older",
+      "rpm_guess": "medium",
+      "saturation": {
+        "checked": true,
+        "search_term": "historic locomotives",
+        "demand_median_views": 107586,
+        "demand_max_views": 6918152,
+        "competition_count": 1,
+        "competition_strength": 24279,
+        "competitors": [
+          {
+            "title": "The Most Futuristic Streamliner Steam Locomotives in History Explained",
+            "views": 24279,
+            "channel": "Locomotive Anatomy",
+            "url": "https://www.youtube.com/watch?v=3dvnFhc_hQM"
+          }
+        ],
+        "verdict": "beatable"
+      },
+      "opportunity": 57.6,
+      "title_similarity_to_source": 0.583
+    },
+    {
+      "topic": "Luxury Watch Complications",
+      "search_term": "luxury watch complications",
+      "distance": "far",
+      "proposed_title": "The 5 Levels Of Luxury Watch Complications",
+      "why": "High-income collectors actively seek to understand the mechanical hierarchy of high-end timepieces.",
+      "audience_age_skew": "older",
+      "rpm_guess": "high",
+      "saturation": {
+        "checked": true,
+        "search_term": "luxury watch complications",
+        "demand_median_views": 107023,
+        "demand_max_views": 2143316,
+        "competition_count": 4,
+        "competition_strength": 1215,
+        "competitors": [
+          {
+            "title": "Luxury Complication for $500? The Hidden Pointer Date Watches You Missed!",
+            "views": 2073,
+            "channel": "Benzel Budget",
+            "url": "https://www.youtube.com/watch?v=43e43a1ggak"
+          },
+          {
+            "title": "I Ranked 10 First Luxury Watches. Here Are the 3 I’d Buy.",
+            "views": 30142,
+            "channel": "Ben’s Watches",
+            "url": "https://www.youtube.com/watch?v=5fio_9pzAr0"
+          },
+          {
+            "title": "Top 10 Most Expensive Luxury Watch Brands in the World (2026 Entry Prices)",
+            "views": 358,
+            "channel": "Luxury Atlas",
+            "url": "https://www.youtube.com/watch?v=abLmqdFffYc"
+          },
+          {
+            "title": "7 Skeleton Watches That Reveal the Art of Luxury Watchmaking!",
+            "views": 164,
+            "channel": "SabMinute",
+            "url": "https://www.youtube.com/watch?v=2DeHFdWwaj4"
+          }
+        ],
+        "verdict": "contested"
+      },
+      "opportunity": 45.8,
+      "title_similarity_to_source": 0.457
+    },
+    {
+      "topic": "Private Yachts",
+      "search_term": "private yachts",
+      "distance": "far",
+      "proposed_title": "The 5 Levels Of Private Yachts",
+      "why": "The superyacht market has a clear, well-documented hierarchy of size, luxury, and engineering that attracts affluent viewers.",
+      "audience_age_skew": "older",
+      "rpm_guess": "high",
+      "saturation": {
+        "checked": false,
+        "reason": "outside search budget"
+      },
+      "opportunity": 0.0,
+      "title_similarity_to_source": 0.54
+    },
+    {
+      "topic": "Heritage Aviation Engines",
+      "search_term": "heritage aviation engines",
+      "distance": "adjacent",
+      "proposed_title": "The 7 Levels Of Heritage Aviation Engines",
+      "why": "History enthusiasts and aviation buffs are fascinated by the technological evolution of pre-jet era powerplants.",
+      "audience_age_skew": "older",
+      "rpm_guess": "medium",
+      "saturation": {
+        "checked": false,
+        "reason": "outside search budget"
+      },
+      "opportunity": 0.0,
+      "title_similarity_to_source": 0.537
+    },
+    {
+      "topic": "Classical Music Orchestras",
+      "search_term": "classical music orchestras",
+      "distance": "far",
+      "proposed_title": "The 5 Levels Of Classical Music Orchestras",
+      "why": "Subscribers to cultural institutions and concertgoers are interested in the tiered structure of professional ensembles.",
+      "audience_age_skew": "older",
+      "rpm_guess": "medium",
+      "saturation": {
+        "checked": false,
+        "reason": "outside search budget"
+      },
+      "opportunity": 0.0,
+      "title_similarity_to_source": 0.493
+    },
+    {
+      "topic": "Antique Furniture",
+      "search_term": "antique furniture",
+      "distance": "far",
+      "proposed_title": "The 4 Levels Of Antique Furniture",
+      "why": "Interior designers and collectors need to differentiate between reproduction, vintage, and museum-grade antique pieces.",
+      "audience_age_skew": "older",
+      "rpm_guess": "medium",
+      "saturation": {
+        "checked": false,
+        "reason": "outside search budget"
+      },
+      "opportunity": 0.0,
+      "title_similarity_to_source": 0.495
+    },
+    {
+      "topic": "Astronomical Observatories",
+      "search_term": "astronomical observatories",
+      "distance": "adjacent",
+      "proposed_title": "The 8 Levels Of Astronomical Observatories",
+      "why": "Science enthusiasts and astronomy hobbyists track the technological tiers of ground-based and space-based telescopes.",
+      "audience_age_skew": "mixed",
+      "rpm_guess": "medium",
+      "saturation": {
+        "checked": false,
+        "reason": "outside search budget"
+      },
+      "opportunity": 0.0,
+      "title_similarity_to_source": 0.561
+    }
+  ],
   "notes_superseded": "Escalating ranking. Each level MUST beat the previous one on a single stated axis, and that axis is named in the first 10 seconds. The top level is withheld until the end. CRITICAL: never begin a beat's narration with the word Level or with a number. The level number belongs in the on-screen visual, not the spoken line. 'It starts with something the size of a grain of sand' is the opening; 'Level 1: grain of sand' is a drone and will be rejected. Every beat must open on a DIFFERENT word."
 }
