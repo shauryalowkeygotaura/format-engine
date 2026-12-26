@@ -1,0 +1,428 @@
+{
+  "title": "Nobody Cared About the Mona Lisa Until This Man Stole Her",
+  "alt_titles": [
+    "The Handyman Who Made the Mona Lisa Famous",
+    "How a Plumber Helped Steal the Mona Lisa"
+  ],
+  "topic": "the 1911 theft of the Mona Lisa from the Louvre",
+  "format_slug": "engineering-failures",
+  "story": "mona_lisa",
+  "music": [
+    [
+      -1,
+      "scheming"
+    ],
+    [
+      0,
+      "elevator"
+    ],
+    [
+      2,
+      "sneaky"
+    ],
+    [
+      4,
+      "duck"
+    ],
+    [
+      5,
+      "investigations"
+    ],
+    [
+      7,
+      "scheming"
+    ],
+    [
+      8,
+      "sneaky"
+    ],
+    [
+      10,
+      "elevator"
+    ],
+    [
+      11,
+      "monkeys"
+    ]
+  ],
+  "outro": 4.5,
+  "hook": "Every year, around ten million people push into one room in Paris to look at one small painting. Most of them get about thirty seconds with her. But in 1911, people came to this museum to stare at an empty wall. Because a handyman had walked out with her. And the strange part is, he's a big reason you know her name.",
+  "hook_shots": [
+    {
+      "scene": "crowd_now",
+      "text": "Every year, around ten million people push into one room in Paris to look at one small painting."
+    },
+    {
+      "scene": "thirty_seconds",
+      "text": "Most of them get about thirty seconds with her."
+    },
+    {
+      "scene": "empty_wall",
+      "text": "But in 1911, people came to this museum to stare at an empty wall."
+    },
+    {
+      "scene": "handyman",
+      "text": "Because a handyman had walked out with her. And the strange part is, he's a big reason you know her name."
+    }
+  ],
+  "substance": [
+    {
+      "claim": "A plumber, thinking he was staff, unlocked the door for Peruggia.",
+      "source": "Wikipedia: Vincenzo Peruggia"
+    },
+    {
+      "claim": "The detective wrote his report leaning on the table the painting was hidden under.",
+      "source": "Wikipedia: Vincenzo Peruggia"
+    },
+    {
+      "claim": "His prints were in police files, but police forgot to add his name to the list to check.",
+      "source": "Wikipedia: Vincenzo Peruggia"
+    },
+    {
+      "claim": "Apollinaire was arrested and Picasso questioned; both were cleared.",
+      "source": "Wikipedia: Mona Lisa"
+    },
+    {
+      "claim": "In 1911 the painting was still not popular among the lay public.",
+      "source": "Wikipedia: Mona Lisa"
+    }
+  ],
+  "beats": [
+    {
+      "beat": 1,
+      "narration": "Leonardo da Vinci started painting her around 1503. Oil paint, on a plank of poplar wood. After he died, the king of France took her in. Later, Napoleon hung her in his bedroom. Art experts adored her. But to ordinary people, she was one old painting among hundreds.",
+      "visual": "leonardo studio",
+      "shots": [
+        {
+          "scene": "leonardo_studio",
+          "text": "Leonardo da Vinci started painting her around 1503. Oil paint, on a plank of poplar wood."
+        },
+        {
+          "scene": "king_francis",
+          "text": "After he died, the king of France took her in."
+        },
+        {
+          "scene": "napoleon_bed",
+          "text": "Later, Napoleon hung her in his bedroom."
+        },
+        {
+          "scene": "one_of_many",
+          "text": "Art experts adored her. But to ordinary people, she was one old painting among hundreds."
+        }
+      ],
+      "seconds": 20.0
+    },
+    {
+      "beat": 2,
+      "narration": "Then came Vincenzo Peruggia. A decorator, from a small village in the Italian Alps. He moved to Paris, and the Louvre hired him to clean and reframe paintings. He even helped build the case that protected her. So he knew exactly how to open it. Was the museum worried? Its director had joked that stealing the Mona Lisa would be like stealing the towers of Notre Dame.",
+      "visual": "peruggia intro",
+      "shots": [
+        {
+          "scene": "peruggia_intro",
+          "text": "Then came Vincenzo Peruggia. A decorator, from a small village in the Italian Alps."
+        },
+        {
+          "scene": "glass_case",
+          "text": "He moved to Paris, and the Louvre hired him to clean and reframe paintings. He even helped build the case that protected her."
+        },
+        {
+          "scene": "case_opens",
+          "text": "So he knew exactly how to open it."
+        },
+        {
+          "scene": "towers_boast",
+          "text": "Was the museum worried? Its director had joked that stealing the Mona Lisa would be like stealing the towers of Notre Dame."
+        }
+      ],
+      "seconds": 27.9
+    },
+    {
+      "beat": 3,
+      "narration": "Monday, the twenty-first of August, 1911. The museum is closed for the day. Around seven in the morning, by his own account, Peruggia walks in through the workers' door. He's wearing the same white smock they all wear. Nobody looks twice. He waits until the room is empty. Then he lifts her off four iron pegs.",
+      "visual": "calendar monday",
+      "shots": [
+        {
+          "scene": "calendar_monday",
+          "text": "Monday, the twenty-first of August, 1911. The museum is closed for the day."
+        },
+        {
+          "scene": "white_smock",
+          "text": "Around seven in the morning, by his own account, Peruggia walks in through the workers' door. He's wearing the same white smock they all wear."
+        },
+        {
+          "scene": "blend_in",
+          "text": "Nobody looks twice."
+        },
+        {
+          "scene": "four_pegs",
+          "text": "He waits until the room is empty. Then he lifts her off four iron pegs."
+        }
+      ],
+      "seconds": 23.3
+    },
+    {
+      "beat": 4,
+      "narration": "He slips into a service staircase, and takes off the case and the frame. Then he reaches the way out. And the door is locked. A plumber comes along. He sees a white smock, thinks Peruggia works there, and opens the door for him. And just like that, the Mona Lisa is out on the streets of Paris.",
+      "visual": "staircase",
+      "shots": [
+        {
+          "scene": "staircase",
+          "text": "He slips into a service staircase, and takes off the case and the frame."
+        },
+        {
+          "scene": "locked_door",
+          "text": "Then he reaches the way out. And the door is locked."
+        },
+        {
+          "scene": "plumber_key",
+          "text": "A plumber comes along. He sees a white smock, thinks Peruggia works there, and opens the door for him."
+        },
+        {
+          "scene": "street_paris",
+          "text": "And just like that, the Mona Lisa is out on the streets of Paris."
+        }
+      ],
+      "seconds": 24.2
+    },
+    {
+      "beat": 5,
+      "narration": "Here's the embarrassing part. Nobody noticed until the next day. A painter came in to copy her, and found an empty space. Even then, some people thought she was just away being photographed. When the truth landed, the Louvre shut for a week.",
+      "visual": "clock day",
+      "shots": [
+        {
+          "scene": "clock_day",
+          "text": "Here's the embarrassing part. Nobody noticed until the next day."
+        },
+        {
+          "scene": "painter_arrives",
+          "text": "A painter came in to copy her, and found an empty space."
+        },
+        {
+          "scene": "photographers",
+          "text": "Even then, some people thought she was just away being photographed."
+        },
+        {
+          "scene": "museum_shut",
+          "text": "When the truth landed, the Louvre shut for a week."
+        }
+      ],
+      "seconds": 17.9
+    },
+    {
+      "beat": 6,
+      "narration": "At least sixty policemen searched the building. The man in charge said it would only take two or three days. Everyone on an ocean liner was searched before it could sail. In New York, police searched another ship. They arrested a poet, Guillaume Apollinaire. He pointed them to a friend. A young painter called Pablo Picasso. Both of them were innocent.",
+      "visual": "sixty police",
+      "shots": [
+        {
+          "scene": "sixty_police",
+          "text": "At least sixty policemen searched the building."
+        },
+        {
+          "scene": "two_three_days",
+          "text": "The man in charge said it would only take two or three days."
+        },
+        {
+          "scene": "ships_searched",
+          "text": "Everyone on an ocean liner was searched before it could sail. In New York, police searched another ship."
+        },
+        {
+          "scene": "apollinaire_jail",
+          "text": "They arrested a poet, Guillaume Apollinaire."
+        },
+        {
+          "scene": "picasso_questioned",
+          "text": "He pointed them to a friend. A young painter called Pablo Picasso."
+        },
+        {
+          "scene": "both_free",
+          "text": "Both of them were innocent."
+        }
+      ],
+      "seconds": 25.4
+    },
+    {
+      "beat": 7,
+      "narration": "Meanwhile, the real thief had left his thumbprint on the glass. And his prints were already in the police files, from an earlier arrest. They just forgot to check his name. A detective even came to his apartment. He wrote his report leaning on a table. The painting was hidden right underneath it. He believed Peruggia's story, and he left.",
+      "visual": "thumbprint",
+      "shots": [
+        {
+          "scene": "thumbprint",
+          "text": "Meanwhile, the real thief had left his thumbprint on the glass."
+        },
+        {
+          "scene": "fingerprint_files",
+          "text": "And his prints were already in the police files, from an earlier arrest. They just forgot to check his name."
+        },
+        {
+          "scene": "table_detective",
+          "text": "A detective even came to his apartment. He wrote his report leaning on a table. The painting was hidden right underneath it."
+        },
+        {
+          "scene": "detective_leaves",
+          "text": "He believed Peruggia's story, and he left."
+        }
+      ],
+      "seconds": 25.0
+    },
+    {
+      "beat": 8,
+      "narration": "And while the police looked the wrong way, something else was happening. Newspapers all over the world were telling her story. They offered rewards for information. There were songs about her. There were films. And when the Louvre opened again, crowds came to stare at the empty space on the wall. She was gone. And suddenly, she was everywhere.",
+      "visual": "newspapers",
+      "shots": [
+        {
+          "scene": "newspapers",
+          "text": "And while the police looked the wrong way, something else was happening. Newspapers all over the world were telling her story."
+        },
+        {
+          "scene": "rewards",
+          "text": "They offered rewards for information."
+        },
+        {
+          "scene": "songs_films",
+          "text": "There were songs about her. There were films."
+        },
+        {
+          "scene": "queue_empty",
+          "text": "And when the Louvre opened again, crowds came to stare at the empty space on the wall."
+        },
+        {
+          "scene": "famous_face",
+          "text": "She was gone. And suddenly, she was everywhere."
+        }
+      ],
+      "seconds": 24.6
+    },
+    {
+      "beat": 9,
+      "narration": "For two years, she sat in a trunk in his apartment. He wrote to his father that his fortune would arrive in one shot. Then, in 1913, he took her to Italy by train. He contacted an art dealer in Florence, and called himself Leonardo.",
+      "visual": "trunk",
+      "shots": [
+        {
+          "scene": "trunk",
+          "text": "For two years, she sat in a trunk in his apartment."
+        },
+        {
+          "scene": "letter_father",
+          "text": "He wrote to his father that his fortune would arrive in one shot."
+        },
+        {
+          "scene": "train_italy",
+          "text": "Then, in 1913, he took her to Italy by train."
+        },
+        {
+          "scene": "letter_leonardo",
+          "text": "He contacted an art dealer in Florence, and called himself Leonardo."
+        }
+      ],
+      "seconds": 18.8
+    },
+    {
+      "beat": 10,
+      "narration": "The dealer brought in the director of the Uffizi gallery, who looked closely. It was really her. They took her away for safekeeping. Then they told the police, who arrested him at his hotel.",
+      "visual": "hotel reveal",
+      "shots": [
+        {
+          "scene": "hotel_reveal",
+          "text": "The dealer brought in the director of the Uffizi gallery, who looked closely. It was really her."
+        },
+        {
+          "scene": "arrest",
+          "text": "They took her away for safekeeping. Then they told the police, who arrested him at his hotel."
+        }
+      ],
+      "seconds": 14.2
+    },
+    {
+      "beat": 11,
+      "narration": "Peruggia said he did it for his country. Napoleon had stolen her from Italy, and he was bringing her home. Except, that never happened. Leonardo had carried her to France himself, about two hundred and fifty years before Napoleon was born. In the end, he served about seven months.",
+      "visual": "patriot",
+      "shots": [
+        {
+          "scene": "patriot",
+          "text": "Peruggia said he did it for his country."
+        },
+        {
+          "scene": "napoleon_grabs",
+          "text": "Napoleon had stolen her from Italy, and he was bringing her home. Except, that never happened."
+        },
+        {
+          "scene": "leonardo_travels",
+          "text": "Leonardo had carried her to France himself, about two hundred and fifty years before Napoleon was born."
+        },
+        {
+          "scene": "seven_months",
+          "text": "In the end, he served about seven months."
+        }
+      ],
+      "seconds": 20.4
+    },
+    {
+      "beat": 12,
+      "narration": "In Florence, thirty thousand people rushed to see her. And in January 1914, she went back on her wall in Paris. From then on, she was copied onto everything. One count found two thousand adverts. By 1962, she was valued at a hundred million dollars. Today she sits behind bulletproof glass, in a case with its own climate.",
+      "visual": "crowd italy",
+      "shots": [
+        {
+          "scene": "crowd_italy",
+          "text": "In Florence, thirty thousand people rushed to see her."
+        },
+        {
+          "scene": "home_again",
+          "text": "And in January 1914, she went back on her wall in Paris."
+        },
+        {
+          "scene": "copied",
+          "text": "From then on, she was copied onto everything. One count found two thousand adverts."
+        },
+        {
+          "scene": "hundred_million",
+          "text": "By 1962, she was valued at a hundred million dollars."
+        },
+        {
+          "scene": "bulletproof",
+          "text": "Today she sits behind bulletproof glass, in a case with its own climate."
+        }
+      ],
+      "seconds": 24.2
+    },
+    {
+      "beat": 13,
+      "narration": "So why did people line up to see an empty wall? Because he didn't only take a painting. He gave her a story. Leonardo made her a masterpiece. But a man in a white smock, and a plumber who held the door, helped make her the most famous face in the world. And the morning she left, nobody even noticed.",
+      "visual": "her view",
+      "shots": [
+        {
+          "scene": "her_view",
+          "text": "So why did people line up to see an empty wall? Because he didn't only take a painting. He gave her a story."
+        },
+        {
+          "scene": "held_door",
+          "text": "Leonardo made her a masterpiece. But a man in a white smock, and a plumber who held the door, helped make her the most famous face in the world."
+        },
+        {
+          "scene": "last_look",
+          "text": "And the morning she left, nobody even noticed."
+        }
+      ],
+      "seconds": 25.0
+    }
+  ],
+  "description": "On 21 August 1911, a decorator called Vincenzo Peruggia walked out of the Louvre with the Mona Lisa. The search, the headlines and the empty wall helped make her the most famous painting in the world.\n\nSources: Wikipedia, 'Vincenzo Peruggia' and 'Mona Lisa', and the sources they cite. The details of the theft itself come from Peruggia's own account after his arrest.",
+  "tags": [
+    "Mona Lisa",
+    "Mona Lisa theft",
+    "Vincenzo Peruggia",
+    "Louvre",
+    "art heist",
+    "history"
+  ],
+  "hashtags": [
+    "#monalisa",
+    "#history",
+    "#heist"
+  ],
+  "thumbnail_text": "HE JUST WALKED OUT",
+  "handwritten": true,
+  "word_count": 760,
+  "gate": {
+    "passed": true
+  }
+}
