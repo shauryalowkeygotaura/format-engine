@@ -1,0 +1,258 @@
+{
+  "title": "Test: the Mona Lisa theft with higher stakes",
+  "topic": "the 1911 theft of the Mona Lisa from the Louvre",
+  "format_slug": "engineering-failures",
+  "story": "mona_tense",
+  "music": [
+    [
+      -1,
+      "dread"
+    ],
+    [
+      0,
+      "silence",
+      1
+    ],
+    [
+      0,
+      "dread",
+      2
+    ],
+    [
+      1,
+      "silence",
+      1
+    ],
+    [
+      1,
+      "grief",
+      4
+    ]
+  ],
+  "outro": 3.5,
+  "hook": "This man does not work here anymore. But at seven in the morning, he puts on the white smock, and walks into the Louvre with the staff. All it takes is one person to ask him one question.",
+  "hook_shots": [
+    {
+      "scene": "not_here",
+      "text": "This man does not work here anymore.",
+      "mood": "serious",
+      "pause": 0.7,
+      "sounds": [
+        [
+          "boom",
+          0,
+          -9
+        ]
+      ]
+    },
+    {
+      "scene": "staff_line",
+      "text": "But at seven in the morning, he puts on the white smock, and walks into the Louvre with the staff.",
+      "mood": "serious",
+      "pause": 0.35,
+      "sounds": []
+    },
+    {
+      "scene": "one_question",
+      "text": "All it takes is one person to ask him one question.",
+      "mood": "dramatic",
+      "pause": 0.8,
+      "sounds": [
+        [
+          "heart",
+          0,
+          -9
+        ]
+      ]
+    }
+  ],
+  "substance": [
+    {
+      "claim": "All of it",
+      "source": "Wikipedia: Vincenzo Peruggia"
+    }
+  ],
+  "beats": [
+    {
+      "beat": 1,
+      "narration": "Nobody does. The room is empty. Just him, and her. Four iron pegs. He lifts. On the back stairs, he strips off her frame. Now he's just a thief, holding the Mona Lisa.",
+      "visual": "alone with her",
+      "shots": [
+        {
+          "scene": "alone_with_her",
+          "text": "Nobody does. The room is empty. Just him, and her.",
+          "mood": "calm",
+          "pause": 0.8,
+          "sounds": []
+        },
+        {
+          "scene": "lift_off",
+          "text": "Four iron pegs. He lifts.",
+          "mood": "dramatic",
+          "pause": 1.5,
+          "sounds": [
+            [
+              "heart",
+              0,
+              -12
+            ]
+          ]
+        },
+        {
+          "scene": "strip_frame",
+          "text": "On the back stairs, he strips off her frame. Now he's just a thief, holding the Mona Lisa.",
+          "mood": "serious",
+          "pause": 0.5,
+          "sounds": [
+            [
+              "wooden-chest-close",
+              1.6,
+              -16
+            ]
+          ]
+        }
+      ],
+      "seconds": 13.8
+    },
+    {
+      "beat": 2,
+      "narration": "He reaches the way out. He turns the handle. Locked. And then, somebody comes. A plumber. He could shout. He could ask that one question. Instead, he takes out his key. And he opens the door. And she is gone.",
+      "visual": "the handle",
+      "shots": [
+        {
+          "scene": "the_handle",
+          "text": "He reaches the way out. He turns the handle.",
+          "mood": "dramatic",
+          "pause": 0.7,
+          "sounds": [
+            [
+              "door-handle-rattle",
+              -0.05,
+              -8
+            ]
+          ]
+        },
+        {
+          "scene": "locked",
+          "text": "Locked.",
+          "mood": "dramatic",
+          "pause": 1.1,
+          "sounds": [
+            [
+              "boom",
+              0,
+              -7
+            ]
+          ]
+        },
+        {
+          "scene": "somebody_comes",
+          "text": "And then, somebody comes.",
+          "mood": "serious",
+          "pause": 2.3,
+          "sounds": [
+            [
+              "steps",
+              0.15,
+              -7
+            ]
+          ]
+        },
+        {
+          "scene": "could_shout",
+          "text": "A plumber. He could shout. He could ask that one question.",
+          "mood": "dramatic",
+          "pause": 1.6,
+          "sounds": [
+            [
+              "heart",
+              0,
+              -7
+            ]
+          ]
+        },
+        {
+          "scene": "the_key",
+          "text": "Instead, he takes out his key. And he opens the door.",
+          "mood": "calm",
+          "pause": 1.0,
+          "sounds": [
+            [
+              "key-unlock-door",
+              1.6,
+              -8
+            ],
+            [
+              "wooden-door-creak-open",
+              -0.1,
+              -10
+            ]
+          ]
+        },
+        {
+          "scene": "four_pegs",
+          "text": "And she is gone.",
+          "mood": "sad",
+          "pause": 1.0,
+          "sounds": []
+        }
+      ],
+      "seconds": 16.7
+    },
+    {
+      "beat": 3,
+      "narration": "The next year, he writes to his father. Live long, and enjoy the prize your son is about to win, for all our family. But when he tries to sell her, the dealer laughs at him. So she lies in a trunk, in his room. The most wanted painting in the world. And he can't show it to anyone.",
+      "visual": "dear father",
+      "shots": [
+        {
+          "scene": "dear_father",
+          "text": "The next year, he writes to his father. Live long, and enjoy the prize your son is about to win, for all our family.",
+          "mood": "sad",
+          "pause": 0.5,
+          "sounds": [
+            [
+              "pencil-writing-paper",
+              0.2,
+              -22
+            ],
+            [
+              "pencil-writing-paper",
+              3.2,
+              -24
+            ]
+          ]
+        },
+        {
+          "scene": "he_laughs",
+          "text": "But when he tries to sell her, the dealer laughs at him.",
+          "mood": "serious",
+          "pause": 0.7,
+          "sounds": []
+        },
+        {
+          "scene": "in_the_dark",
+          "text": "So she lies in a trunk, in his room. The most wanted painting in the world. And he can't show it to anyone.",
+          "mood": "sad",
+          "pause": 0,
+          "sounds": [
+            [
+              "wooden-chest-close",
+              5.2,
+              -14
+            ]
+          ]
+        }
+      ],
+      "seconds": 24.6
+    }
+  ],
+  "description": "Source: Wikipedia, 'Vincenzo Peruggia'. The details of the theft come from his own account after his arrest.",
+  "tags": [],
+  "hashtags": [],
+  "thumbnail_text": "LOCKED",
+  "handwritten": true,
+  "word_count": 170,
+  "gate": {
+    "passed": true
+  }
+}
