@@ -1,0 +1,929 @@
+{
+  "title": "She Fell 10,000 Feet Into the Amazon. Then She Had to Walk Out.",
+  "alt_titles": [
+    "The Girl Who Walked Out of the Amazon in One Sandal",
+    "92 People Were on the Plane. One Walked Out of the Jungle."
+  ],
+  "topic": "Juliane Koepcke, sole survivor of LANSA Flight 508, and her eleven days in the Amazon in 1971",
+  "format_slug": "engineering-failures",
+  "story": "juliane_koepcke",
+  "look": "papercut",
+  "shape": "one-object",
+  "music": [
+    [
+      -1,
+      "dread",
+      0
+    ],
+    [
+      0,
+      "elevator",
+      0
+    ],
+    [
+      0,
+      "investigations",
+      3
+    ],
+    [
+      1,
+      "dread",
+      1
+    ],
+    [
+      1,
+      "silence",
+      5
+    ],
+    [
+      2,
+      "anxious",
+      0
+    ],
+    [
+      2,
+      "grief",
+      3
+    ],
+    [
+      2,
+      "anxious",
+      6
+    ],
+    [
+      3,
+      "investigations",
+      0
+    ],
+    [
+      4,
+      "dread",
+      0
+    ],
+    [
+      4,
+      "silence",
+      2
+    ],
+    [
+      4,
+      "grief",
+      4
+    ],
+    [
+      5,
+      "investigations",
+      0
+    ],
+    [
+      5,
+      "anxious",
+      5
+    ],
+    [
+      6,
+      "dread",
+      2
+    ],
+    [
+      7,
+      "grief",
+      0
+    ],
+    [
+      7,
+      "anxious",
+      1
+    ],
+    [
+      7,
+      "silence",
+      6
+    ],
+    [
+      8,
+      "investigations",
+      1
+    ],
+    [
+      8,
+      "grief",
+      5
+    ]
+  ],
+  "outro": 5,
+  "hook": "Christmas morning, 1971. A girl opens one eye. The other one won't open. She's lying on the floor of the Amazon rainforest, under a row of airplane seats. There is no airplane. Her glasses are gone. And on her feet, there is one white sandal. So how do you walk out of a jungle that you can't even see?",
+  "hook_shots": [
+    {
+      "scene": "wake_eye",
+      "text": "Christmas morning, 1971. A girl opens one eye. The other one won't open.",
+      "mood": "serious",
+      "pause": 0.4,
+      "sounds": [
+        [
+          "rain",
+          0,
+          -20
+        ]
+      ]
+    },
+    {
+      "scene": "under_seats",
+      "text": "She's lying on the floor of the Amazon rainforest, under a row of airplane seats. There is no airplane.",
+      "mood": "dramatic",
+      "pause": 0.6,
+      "sounds": [
+        [
+          "rain",
+          0,
+          -20
+        ]
+      ]
+    },
+    {
+      "scene": "one_sandal",
+      "text": "Her glasses are gone. And on her feet, there is one white sandal.",
+      "mood": "serious",
+      "pause": 0.5,
+      "sounds": [
+        [
+          "rain",
+          0,
+          -22
+        ]
+      ]
+    },
+    {
+      "scene": "green_blur",
+      "text": "So how do you walk out of a jungle that you can't even see?",
+      "mood": "dramatic",
+      "pause": 0.9,
+      "sounds": [
+        [
+          "heart",
+          0,
+          -12
+        ]
+      ]
+    }
+  ],
+  "substance": [
+    {
+      "claim": "She fell about 3,000 m (10,000 ft), still strapped to her seats, on 24 December 1971, aged 17.",
+      "source": "https://en.wikipedia.org/wiki/Juliane_Koepcke"
+    },
+    {
+      "claim": "92 people were on board, 91 died; the pilots flew into a thunderstorm and lightning struck the right wing.",
+      "source": "https://en.wikipedia.org/wiki/LANSA_Flight_508"
+    },
+    {
+      "claim": "Her father had asked them to fly any other airline but LANSA; her mother thought it would be okay.",
+      "source": "https://explorersweb.com/juliane-koepckes-impossible-peruvian-survival/"
+    },
+    {
+      "claim": "Her mother said calmly that it was all over; those were the last words she heard from her.",
+      "source": "https://nzherald.co.nz/travel/how-german-teenager-juliane-koepcke-become-the-sole-survivor-of-a-fatal-plane-crash/C6M3KFEMEFAWWS4IBZUQW6LCD4"
+    },
+    {
+      "claim": "Her watch still worked at nine the next morning; she had a concussion and everything kept turning black.",
+      "source": "https://www.vice.com/en/article/the-woman-who-fell-to-earth-508-v17n9/"
+    },
+    {
+      "claim": "She lost her glasses and one of her open-back sandals.",
+      "source": "https://www.irishtimes.com/life-and-style/people/she-fell-3km-out-of-the-sky-and-walked-away-1.4600329"
+    },
+    {
+      "claim": "She kept the other shoe to test the ground ahead of her as she walked, and carried a stick and a bag of sweets.",
+      "source": "https://www.amusingplanet.com/2022/01/juliane-koepcke-girl-who-fell-from.html"
+    },
+    {
+      "claim": "Her father had told her: if you are lost in the jungle and find water, follow it.",
+      "source": "https://www.vice.com/en/article/the-woman-who-fell-to-earth-508-v17n9/"
+    },
+    {
+      "claim": "On the fourth day she found another row of seats; the woman had polished toenails, which her mother never had.",
+      "source": "https://www.cnn.com/2009/WORLD/europe/07/02/germany.aircrash.survivor/index.html"
+    },
+    {
+      "claim": "The sweets ran out after four days; a hoatzin's call, a lesson from her mother, led her from the stream to a large river.",
+      "source": "https://explorersweb.com/juliane-koepckes-impossible-peruvian-survival/"
+    },
+    {
+      "claim": "Tame animals and fallen trees told her the river was not travelled; the search planes had gone.",
+      "source": "https://www.vice.com/en/article/the-woman-who-fell-to-earth-508-v17n9/"
+    },
+    {
+      "claim": "She tried a ring and a stick on the maggots, then fuel from a barrel in the hut, as the family had done for their dog.",
+      "source": "https://www.vice.com/en/article/the-woman-who-fell-to-earth-508-v17n9/"
+    },
+    {
+      "claim": "Her willpower was gone and she had decided to stay another night when she heard voices; three men came out of the forest and thought she was a water spirit.",
+      "source": "https://www.vice.com/en/article/the-woman-who-fell-to-earth-508-v17n9/"
+    },
+    {
+      "claim": "Her mother was found on 12 January 1972. Juliane became a mammalogist who studies bats.",
+      "source": "https://en.wikipedia.org/wiki/Juliane_Koepcke"
+    },
+    {
+      "claim": "Her father believed her mother had survived the fall but could not move.",
+      "source": "https://explorersweb.com/juliane-koepckes-impossible-peruvian-survival/"
+    },
+    {
+      "claim": "She vowed that if she lived she would devote her life to a meaningful cause.",
+      "source": "https://www.irishtimes.com/life-and-style/people/she-fell-3km-out-of-the-sky-and-walked-away-1.4600329"
+    },
+    {
+      "claim": "The station Panguana has been a private conservation area since 2011; she has run it since 2000.",
+      "source": "https://en.wikipedia.org/wiki/Panguana"
+    }
+  ],
+  "beats": [
+    {
+      "beat": 1,
+      "narration": "Her name is Juliane Koepcke. She's seventeen. Her parents are zoologists, and home is a research station, deep in the rainforest of Peru. Her mother wants to fly home a few days before Christmas. But Juliane wants to be at her school graduation. So they stay. And by then, the flights are full. Only one airline still has seats. Her father has already warned them. Any other airline, he said, but not LANSA. Her mother thinks it will be okay. She books two seats, for Christmas Eve.",
+      "visual": "the last two seats",
+      "shots": [
+        {
+          "scene": "station",
+          "text": "Her name is Juliane Koepcke. She's seventeen. Her parents are zoologists, and home is a research station, deep in the rainforest of Peru.",
+          "mood": "calm",
+          "pause": 0.3,
+          "sounds": []
+        },
+        {
+          "scene": "graduation",
+          "text": "Her mother wants to fly home a few days before Christmas. But Juliane wants to be at her school graduation. So they stay.",
+          "mood": "happy",
+          "pause": 0.3,
+          "sounds": []
+        },
+        {
+          "scene": "all_full",
+          "text": "And by then, the flights are full. Only one airline still has seats.",
+          "mood": "neutral",
+          "pause": 0.4,
+          "sounds": []
+        },
+        {
+          "scene": "father_warns",
+          "text": "Her father has already warned them. Any other airline, he said, but not LANSA.",
+          "mood": "serious",
+          "pause": 0.5,
+          "sounds": []
+        },
+        {
+          "scene": "two_tickets",
+          "text": "Her mother thinks it will be okay. She books two seats, for Christmas Eve.",
+          "mood": "neutral",
+          "pause": 0.6,
+          "sounds": []
+        }
+      ],
+      "seconds": 39.1
+    },
+    {
+      "beat": 2,
+      "narration": "It's a flight of less than an hour. Juliane gets the window. For the first half hour, everything is fine. Then the plane flies into a storm. It drops, and it jumps. Bags and Christmas presents fall out of the lockers. People are crying. Juliane and her mother hold hands. Then a blinding light hits the wing. And her mother says, very calmly: now it's all over. And the noise stops. Juliane isn't in the plane anymore. She's outside, still strapped to her seat, hanging upside down in the wind. Below her, the forest is spinning. The treetops look like broccoli, she'll say later. She falls about ten thousand feet. That's nearly two miles. And then, nothing.",
+      "visual": "the storm",
+      "shots": [
+        {
+          "scene": "window_seat",
+          "text": "It's a flight of less than an hour. Juliane gets the window. For the first half hour, everything is fine.",
+          "mood": "calm",
+          "pause": 0.3,
+          "sounds": []
+        },
+        {
+          "scene": "black_cloud",
+          "text": "Then the plane flies into a storm.",
+          "mood": "serious",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "thunder",
+              0.6,
+              -10
+            ]
+          ]
+        },
+        {
+          "scene": "bags_fall",
+          "text": "It drops, and it jumps. Bags and Christmas presents fall out of the lockers.",
+          "mood": "dramatic",
+          "pause": 0.3,
+          "sounds": [
+            [
+              "thunder",
+              1,
+              -14
+            ],
+            [
+              "wind",
+              0,
+              -18
+            ]
+          ]
+        },
+        {
+          "scene": "hold_hands",
+          "text": "People are crying. Juliane and her mother hold hands.",
+          "mood": "serious",
+          "pause": 0.5,
+          "sounds": [
+            [
+              "heart",
+              0,
+              -12
+            ]
+          ]
+        },
+        {
+          "scene": "now_its_over",
+          "text": "Then a blinding light hits the wing. And her mother says, very calmly: now it's all over.",
+          "mood": "sad",
+          "pause": 1.0,
+          "sounds": [
+            [
+              "thunder",
+              0.8,
+              -8
+            ]
+          ]
+        },
+        {
+          "scene": "outside",
+          "text": "And the noise stops. Juliane isn't in the plane anymore. She's outside, still strapped to her seat, hanging upside down in the wind.",
+          "mood": "dramatic",
+          "pause": 0.5,
+          "sounds": [
+            [
+              "wind",
+              0,
+              -12
+            ]
+          ]
+        },
+        {
+          "scene": "broccoli",
+          "text": "Below her, the forest is spinning. The treetops look like broccoli, she'll say later.",
+          "mood": "calm",
+          "pause": 0.3,
+          "sounds": [
+            [
+              "wind",
+              0,
+              -12
+            ]
+          ]
+        },
+        {
+          "scene": "then_nothing",
+          "text": "She falls about ten thousand feet. That's nearly two miles. And then, nothing.",
+          "mood": "serious",
+          "pause": 1.8,
+          "sounds": [
+            [
+              "wind",
+              0,
+              -14
+            ],
+            [
+              "crack",
+              3.6,
+              -10
+            ]
+          ]
+        }
+      ],
+      "seconds": 54.9
+    },
+    {
+      "beat": 3,
+      "narration": "The next morning, her watch is still ticking. It's nine o'clock. Her collarbone is broken. Her leg is cut. And every time she tries to get up, everything goes black. Nobody knows for sure why she's alive. Maybe the seats spun like a maple seed. Maybe the storm pushed up, and the trees caught her. But that's not what worries her. It's the seat next to hers. It's empty. For a whole day, she crawls around, and calls for her mother. Nobody answers. She finds a Christmas parcel. The cake inside is soaked, and ruined. But there's also a small bag of sweets. That's all the food she has. And now, the ground. Snakes hide in the leaves here. Without her glasses, she can barely see. So the sandal gets a job. It tests the ground ahead of her. Sandal first. Then the bare foot.",
+      "visual": "what is left",
+      "shots": [
+        {
+          "scene": "nine_oclock",
+          "text": "The next morning, her watch is still ticking. It's nine o'clock.",
+          "mood": "calm",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "rain",
+              0,
+              -22
+            ]
+          ]
+        },
+        {
+          "scene": "goes_black",
+          "text": "Her collarbone is broken. Her leg is cut. And every time she tries to get up, everything goes black.",
+          "mood": "serious",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "heart",
+              0,
+              -12
+            ]
+          ]
+        },
+        {
+          "scene": "maple_seed",
+          "text": "Nobody knows for sure why she's alive. Maybe the seats spun like a maple seed. Maybe the storm pushed up, and the trees caught her.",
+          "mood": "curious",
+          "pause": 0.4,
+          "sounds": []
+        },
+        {
+          "scene": "empty_seat",
+          "text": "But that's not what worries her. It's the seat next to hers. It's empty.",
+          "mood": "sad",
+          "pause": 0.8,
+          "sounds": []
+        },
+        {
+          "scene": "calls_mother",
+          "text": "For a whole day, she crawls around, and calls for her mother. Nobody answers.",
+          "mood": "sad",
+          "pause": 0.8,
+          "sounds": [
+            [
+              "rain",
+              0,
+              -22
+            ]
+          ]
+        },
+        {
+          "scene": "wet_cake",
+          "text": "She finds a Christmas parcel. The cake inside is soaked, and ruined. But there's also a small bag of sweets. That's all the food she has.",
+          "mood": "neutral",
+          "pause": 0.4,
+          "sounds": []
+        },
+        {
+          "scene": "snake_leaves",
+          "text": "And now, the ground. Snakes hide in the leaves here. Without her glasses, she can barely see.",
+          "mood": "serious",
+          "pause": 0.5,
+          "sounds": []
+        },
+        {
+          "scene": "sandal_first",
+          "text": "So the sandal gets a job. It tests the ground ahead of her. Sandal first. Then the bare foot.",
+          "mood": "curious",
+          "pause": 0.5,
+          "sounds": [
+            [
+              "steps",
+              1.2,
+              -16
+            ]
+          ]
+        }
+      ],
+      "seconds": 65.9
+    },
+    {
+      "beat": 4,
+      "narration": "That afternoon, she finds a trickle of water. And she remembers something her father once told her. If you're lost in the jungle, and you find water, follow it. A small stream runs into a bigger one, and that one into a river. And on the river, there are people. So she has to choose. Stay with the seats, and hope that somebody finds her. Or go, and be a tiny dot under the trees. She goes. One sandal, one stick, one bag of sweets. The stream is her road now. It's also the only thing she has to drink. At night come the mosquitoes, and the rain. She's wearing a thin summer dress, without sleeves.",
+      "visual": "follow the water",
+      "shots": [
+        {
+          "scene": "trickle",
+          "text": "That afternoon, she finds a trickle of water. And she remembers something her father once told her.",
+          "mood": "curious",
+          "pause": 0.3,
+          "sounds": []
+        },
+        {
+          "scene": "fathers_rule",
+          "text": "If you're lost in the jungle, and you find water, follow it. A small stream runs into a bigger one, and that one into a river. And on the river, there are people.",
+          "mood": "calm",
+          "pause": 0.4,
+          "sounds": []
+        },
+        {
+          "scene": "stay_or_go",
+          "text": "So she has to choose. Stay with the seats, and hope that somebody finds her. Or go, and be a tiny dot under the trees.",
+          "mood": "serious",
+          "pause": 0.6,
+          "sounds": []
+        },
+        {
+          "scene": "she_goes",
+          "text": "She goes. One sandal, one stick, one bag of sweets.",
+          "mood": "excited",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "steps",
+              0.3,
+              -16
+            ]
+          ]
+        },
+        {
+          "scene": "drink",
+          "text": "The stream is her road now. It's also the only thing she has to drink.",
+          "mood": "neutral",
+          "pause": 0.3,
+          "sounds": []
+        },
+        {
+          "scene": "night_rain",
+          "text": "At night come the mosquitoes, and the rain. She's wearing a thin summer dress, without sleeves.",
+          "mood": "sad",
+          "pause": 0.6,
+          "sounds": [
+            [
+              "rain",
+              0,
+              -16
+            ]
+          ]
+        }
+      ],
+      "seconds": 52.0
+    },
+    {
+      "beat": 5,
+      "narration": "On the fourth day, she hears a sound that she knows from home. King vultures, landing. Around the bend, there's another row of seats. Three people were still strapped in. They hadn't survived. One of them is a woman. Juliane has to know. She can't touch her. So she reaches out, with the stick. The woman's toenails are polished. And her mother never wore nail polish. Around the same time, the bag of sweets runs out. Then, engines. Planes, high above the trees. They're looking for her. But she can't make them see her. And after a while, she doesn't hear them anymore. She understands. They have stopped searching.",
+      "visual": "day four",
+      "shots": [
+        {
+          "scene": "king_vultures",
+          "text": "On the fourth day, she hears a sound that she knows from home. King vultures, landing.",
+          "mood": "dramatic",
+          "pause": 0.8,
+          "sounds": []
+        },
+        {
+          "scene": "another_row",
+          "text": "Around the bend, there's another row of seats. Three people were still strapped in. They hadn't survived.",
+          "mood": "sad",
+          "pause": 1.2,
+          "sounds": []
+        },
+        {
+          "scene": "the_stick",
+          "text": "One of them is a woman. Juliane has to know. She can't touch her. So she reaches out, with the stick.",
+          "mood": "serious",
+          "pause": 1.0,
+          "sounds": [
+            [
+              "heart",
+              0,
+              -10
+            ]
+          ]
+        },
+        {
+          "scene": "not_her",
+          "text": "The woman's toenails are polished. And her mother never wore nail polish.",
+          "mood": "sad",
+          "pause": 1.4,
+          "sounds": []
+        },
+        {
+          "scene": "last_sweet",
+          "text": "Around the same time, the bag of sweets runs out.",
+          "mood": "neutral",
+          "pause": 0.5,
+          "sounds": []
+        },
+        {
+          "scene": "planes_above",
+          "text": "Then, engines. Planes, high above the trees. They're looking for her. But she can't make them see her.",
+          "mood": "excited",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "wind",
+              0,
+              -20
+            ]
+          ]
+        },
+        {
+          "scene": "engines_fade",
+          "text": "And after a while, she doesn't hear them anymore. She understands. They have stopped searching.",
+          "mood": "sad",
+          "pause": 1.4,
+          "sounds": []
+        }
+      ],
+      "seconds": 53.1
+    },
+    {
+      "beat": 6,
+      "narration": "But she does hear something else. A bird. A hoatzin. And this time, it's her mother who helps. She studied birds. And she taught Juliane that hoatzins live near big, open water. But the call isn't coming from the stream. So who does she trust? Her father's rule says, stay with the water. The bird says, leave it. She follows the bird. Straight into the undergrowth. And there it is. A wide river. Surely, there are people on a river like this. But the monkeys don't run away from her. The deer just stand there. As if they've never seen a human before. And the river is full of fallen trees. That means no boats. She notices it. And she pushes the thought away.",
+      "visual": "the bird",
+      "shots": [
+        {
+          "scene": "hoatzin",
+          "text": "But she does hear something else. A bird. A hoatzin.",
+          "mood": "curious",
+          "pause": 0.4,
+          "sounds": []
+        },
+        {
+          "scene": "mothers_lesson",
+          "text": "And this time, it's her mother who helps. She studied birds. And she taught Juliane that hoatzins live near big, open water.",
+          "mood": "calm",
+          "pause": 0.4,
+          "sounds": []
+        },
+        {
+          "scene": "two_ways",
+          "text": "But the call isn't coming from the stream. So who does she trust? Her father's rule says, stay with the water. The bird says, leave it.",
+          "mood": "serious",
+          "pause": 0.7,
+          "sounds": []
+        },
+        {
+          "scene": "push_through",
+          "text": "She follows the bird. Straight into the undergrowth.",
+          "mood": "dramatic",
+          "pause": 0.5,
+          "sounds": [
+            [
+              "crack",
+              0.8,
+              -18
+            ]
+          ]
+        },
+        {
+          "scene": "big_river",
+          "text": "And there it is. A wide river. Surely, there are people on a river like this.",
+          "mood": "happy",
+          "pause": 0.5,
+          "sounds": []
+        },
+        {
+          "scene": "tame_animals",
+          "text": "But the monkeys don't run away from her. The deer just stand there. As if they've never seen a human before.",
+          "mood": "curious",
+          "pause": 0.5,
+          "sounds": []
+        },
+        {
+          "scene": "fallen_trees",
+          "text": "And the river is full of fallen trees. That means no boats. She notices it. And she pushes the thought away.",
+          "mood": "serious",
+          "pause": 0.7,
+          "sounds": []
+        }
+      ],
+      "seconds": 56.5
+    },
+    {
+      "beat": 7,
+      "narration": "She's too weak to walk far now. So she lets the river carry her. In the middle, because stingrays lie in the shallows. Sometimes, a caiman slides off the bank, and comes towards her. She stays calm. She knows they rarely attack people. What does scare her is much smaller. Flies have laid their eggs in a cut on her arm. And now, there are maggots under her skin. She tries to get them out, with her ring, and then with a stick. It doesn't work. She's afraid that she'll lose her arm.",
+      "visual": "the current",
+      "shots": [
+        {
+          "scene": "drifting",
+          "text": "She's too weak to walk far now. So she lets the river carry her. In the middle, because stingrays lie in the shallows.",
+          "mood": "neutral",
+          "pause": 0.4,
+          "sounds": []
+        },
+        {
+          "scene": "caiman",
+          "text": "Sometimes, a caiman slides off the bank, and comes towards her. She stays calm. She knows they rarely attack people.",
+          "mood": "serious",
+          "pause": 0.6,
+          "sounds": []
+        },
+        {
+          "scene": "the_arm",
+          "text": "What does scare her is much smaller. Flies have laid their eggs in a cut on her arm. And now, there are maggots under her skin.",
+          "mood": "serious",
+          "pause": 0.5,
+          "sounds": []
+        },
+        {
+          "scene": "ring_and_stick",
+          "text": "She tries to get them out, with her ring, and then with a stick. It doesn't work. She's afraid that she'll lose her arm.",
+          "mood": "sad",
+          "pause": 0.7,
+          "sounds": []
+        }
+      ],
+      "seconds": 41.8
+    },
+    {
+      "beat": 8,
+      "narration": "The tenth day. She can't go on. She sinks down on the riverbank, and dozes off. And when she sits up, there's a boat. She thinks she's losing her mind. So she drags herself over, and touches it. It's real. And behind it, there's a path. It takes her ages to climb that hill. At the top is a hut without walls. And there is nobody in it. But there is a barrel of fuel. Her family's dog once had the same maggots, and they used fuel to get them out. So she does it too. The pain is agonizing. But it works. The next day, it pours. She hasn't eaten in days, so she tries to catch a frog. She's too slow. That's lucky. They're poisonous. The rain stops. She should move on. But her willpower is gone. She was so weak, she said later, that she didn't really care anymore.",
+      "visual": "the tenth day",
+      "shots": [
+        {
+          "scene": "tenth_day",
+          "text": "The tenth day. She can't go on. She sinks down on the riverbank, and dozes off.",
+          "mood": "sad",
+          "pause": 0.9,
+          "sounds": []
+        },
+        {
+          "scene": "a_boat",
+          "text": "And when she sits up, there's a boat. She thinks she's losing her mind.",
+          "mood": "surprised",
+          "pause": 0.6,
+          "sounds": []
+        },
+        {
+          "scene": "touches_it",
+          "text": "So she drags herself over, and touches it. It's real. And behind it, there's a path.",
+          "mood": "excited",
+          "pause": 0.6,
+          "sounds": []
+        },
+        {
+          "scene": "up_the_hill",
+          "text": "It takes her ages to climb that hill. At the top is a hut without walls. And there is nobody in it.",
+          "mood": "serious",
+          "pause": 0.7,
+          "sounds": []
+        },
+        {
+          "scene": "the_fuel",
+          "text": "But there is a barrel of fuel. Her family's dog once had the same maggots, and they used fuel to get them out. So she does it too. The pain is agonizing. But it works.",
+          "mood": "dramatic",
+          "pause": 0.6,
+          "sounds": [
+            [
+              "heart",
+              3.5,
+              -12
+            ]
+          ]
+        },
+        {
+          "scene": "too_slow",
+          "text": "The next day, it pours. She hasn't eaten in days, so she tries to catch a frog. She's too slow. That's lucky. They're poisonous.",
+          "mood": "neutral",
+          "pause": 0.6,
+          "sounds": [
+            [
+              "rain",
+              0,
+              -16
+            ]
+          ]
+        },
+        {
+          "scene": "no_more",
+          "text": "The rain stops. She should move on. But her willpower is gone. She was so weak, she said later, that she didn't really care anymore.",
+          "mood": "sad",
+          "pause": 2.5,
+          "sounds": []
+        }
+      ],
+      "seconds": 71.2
+    },
+    {
+      "beat": 9,
+      "narration": "And then, she hears voices. Three men step out of the forest. And they stop dead. Because the eyes looking back at them are blood red, and her hair is blond. For a moment, they think she's a water spirit. So she tells them, in Spanish, who she is. They've heard about the crash on the radio. They feed her, and they clean her wounds. The next morning, they take her down the river by boat. It's afternoon before they reach a small town. And then, she sees her father. He can barely speak. They just hold each other.",
+      "visual": "voices",
+      "shots": [
+        {
+          "scene": "voices",
+          "text": "And then, she hears voices.",
+          "mood": "surprised",
+          "pause": 1.2,
+          "sounds": []
+        },
+        {
+          "scene": "three_men",
+          "text": "Three men step out of the forest. And they stop dead.",
+          "mood": "excited",
+          "pause": 0.5,
+          "sounds": [
+            [
+              "steps",
+              0.1,
+              -12
+            ]
+          ]
+        },
+        {
+          "scene": "water_spirit",
+          "text": "Because the eyes looking back at them are blood red, and her hair is blond. For a moment, they think she's a water spirit.",
+          "mood": "curious",
+          "pause": 0.5,
+          "sounds": []
+        },
+        {
+          "scene": "from_the_plane",
+          "text": "So she tells them, in Spanish, who she is. They've heard about the crash on the radio. They feed her, and they clean her wounds.",
+          "mood": "calm",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "fire",
+              0,
+              -20
+            ]
+          ]
+        },
+        {
+          "scene": "downriver",
+          "text": "The next morning, they take her down the river by boat. It's afternoon before they reach a small town.",
+          "mood": "happy",
+          "pause": 0.4,
+          "sounds": []
+        },
+        {
+          "scene": "holds_him",
+          "text": "And then, she sees her father. He can barely speak. They just hold each other.",
+          "mood": "sad",
+          "pause": 1.2,
+          "sounds": []
+        }
+      ],
+      "seconds": 46.3
+    },
+    {
+      "beat": 10,
+      "narration": "There were ninety-two people on that plane. Ninety-one of them never came home. Her mother was found on the twelfth of January. Her father believed that she had survived the fall too, but was too badly hurt to move. Why was I the only survivor? That thought, Juliane has said, will always haunt her. But out there, she had made herself a promise. If she lived, she would do something that mattered. So she became a biologist. And she went back to the same jungle, to study bats. Later, she took over her parents' station. And since 2011, that piece of rainforest is protected. So how do you walk out of a jungle that you can't see? With what her parents taught her. Her father's water. Her mother's bird. And one sandal, to test the ground. Sandal first. Then the bare foot.",
+      "visual": "what it cost",
+      "shots": [
+        {
+          "scene": "ninety_two",
+          "text": "There were ninety-two people on that plane. Ninety-one of them never came home.",
+          "mood": "serious",
+          "pause": 0.8,
+          "sounds": []
+        },
+        {
+          "scene": "mother_found",
+          "text": "Her mother was found on the twelfth of January. Her father believed that she had survived the fall too, but was too badly hurt to move.",
+          "mood": "sad",
+          "pause": 1.2,
+          "sounds": []
+        },
+        {
+          "scene": "why_me",
+          "text": "Why was I the only survivor? That thought, Juliane has said, will always haunt her.",
+          "mood": "sad",
+          "pause": 0.9,
+          "sounds": []
+        },
+        {
+          "scene": "goes_back",
+          "text": "But out there, she had made herself a promise. If she lived, she would do something that mattered. So she became a biologist. And she went back to the same jungle, to study bats.",
+          "mood": "calm",
+          "pause": 0.5,
+          "sounds": []
+        },
+        {
+          "scene": "protected_land",
+          "text": "Later, she took over her parents' station. And since 2011, that piece of rainforest is protected.",
+          "mood": "happy",
+          "pause": 0.6,
+          "sounds": []
+        },
+        {
+          "scene": "how_you_walk",
+          "text": "So how do you walk out of a jungle that you can't see? With what her parents taught her. Her father's water. Her mother's bird. And one sandal, to test the ground.",
+          "mood": "calm",
+          "pause": 0.7,
+          "sounds": []
+        },
+        {
+          "scene": "sandal_last",
+          "text": "Sandal first. Then the bare foot.",
+          "mood": "calm",
+          "pause": 0.3,
+          "sounds": []
+        }
+      ],
+      "seconds": 65.4
+    }
+  ],
+  "description": "On Christmas Eve 1971, lightning struck LANSA Flight 508 over Peru, and 17-year-old Juliane Koepcke fell about 10,000 feet into the Amazon, still strapped to her seat. With one sandal, no glasses and a bag of sweets, she followed the water for days until she found people.\n\nWhere sources disagree (the exact day she reached the hut, how the men are described), this video follows her own account.\n\nSources:\nhttps://en.wikipedia.org/wiki/Juliane_Koepcke\nhttps://en.wikipedia.org/wiki/LANSA_Flight_508\nhttps://explorersweb.com/juliane-koepckes-impossible-peruvian-survival/\nhttps://nzherald.co.nz/travel/how-german-teenager-juliane-koepcke-become-the-sole-survivor-of-a-fatal-plane-crash/C6M3KFEMEFAWWS4IBZUQW6LCD4\nhttps://www.vice.com/en/article/the-woman-who-fell-to-earth-508-v17n9/\nhttps://www.irishtimes.com/life-and-style/people/she-fell-3km-out-of-the-sky-and-walked-away-1.4600329\nhttps://www.amusingplanet.com/2022/01/juliane-koepcke-girl-who-fell-from.html\nhttps://www.cnn.com/2009/WORLD/europe/07/02/germany.aircrash.survivor/index.html\nhttps://en.wikipedia.org/wiki/Panguana",
+  "tags": [
+    "Juliane Koepcke",
+    "LANSA Flight 508",
+    "survival story",
+    "Amazon rainforest",
+    "sole survivor",
+    "true story",
+    "plane crash 1971",
+    "Panguana"
+  ],
+  "hashtags": [
+    "#survival",
+    "#truestory",
+    "#history"
+  ],
+  "thumbnail_text": "1 SHOE. 11 DAYS.",
+  "handwritten": true,
+  "word_count": 1243,
+  "gate": {
+    "passed": true
+  }
+}

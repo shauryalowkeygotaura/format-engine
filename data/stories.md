@@ -4,7 +4,7 @@ Leads only, from memory: every fact is checked in the sources on the night it is
 
 | Story | Who and where | Status |
 |---|---|---|
-| juliane_koepcke | Juliane Koepcke, fell from a plane into the Amazon, 1971 | |
+| juliane_koepcke | Juliane Koepcke, fell from a plane into the Amazon, 1971 | done 2026-12-28 |
 | ada_blackjack | Ada Blackjack, left on Wrangel Island in the Arctic, 1923 | |
 | poon_lim | Poon Lim, alone on a raft in the Atlantic, 1942 | |
 | tham_luang | the divers of the Tham Luang cave rescue, Thailand, 2018 | |
