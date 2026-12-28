@@ -1,0 +1,1076 @@
+{
+  "title": "5 People Went to an Arctic Island. Only the Seamstress Came Back.",
+  "alt_titles": [
+    "She Was Terrified of Polar Bears. Then She Was Alone With Them.",
+    "The Seamstress Who Taught Herself to Survive the Arctic"
+  ],
+  "topic": "Ada Blackjack, sole survivor of the 1921 Wrangel Island expedition",
+  "format_slug": "engineering-failures",
+  "story": "ada_blackjack",
+  "look": "watercolour",
+  "shape": "the-letter",
+  "music": [
+    [
+      -1,
+      "dread",
+      0
+    ],
+    [
+      0,
+      "investigations",
+      0
+    ],
+    [
+      0,
+      "grief",
+      1
+    ],
+    [
+      0,
+      "investigations",
+      3
+    ],
+    [
+      0,
+      "dread",
+      5
+    ],
+    [
+      1,
+      "grief",
+      1
+    ],
+    [
+      1,
+      "elevator",
+      2
+    ],
+    [
+      1,
+      "dread",
+      3
+    ],
+    [
+      1,
+      "investigations",
+      4
+    ],
+    [
+      2,
+      "investigations",
+      0
+    ],
+    [
+      2,
+      "dread",
+      2
+    ],
+    [
+      2,
+      "anxious",
+      5
+    ],
+    [
+      2,
+      "silence",
+      7
+    ],
+    [
+      3,
+      "dread",
+      0
+    ],
+    [
+      3,
+      "investigations",
+      3
+    ],
+    [
+      3,
+      "grief",
+      5
+    ],
+    [
+      4,
+      "investigations",
+      0
+    ],
+    [
+      4,
+      "grief",
+      3
+    ],
+    [
+      4,
+      "silence",
+      6
+    ],
+    [
+      5,
+      "grief",
+      0
+    ],
+    [
+      5,
+      "investigations",
+      3
+    ],
+    [
+      6,
+      "dread",
+      0
+    ],
+    [
+      6,
+      "anxious",
+      4
+    ],
+    [
+      6,
+      "dread",
+      7
+    ],
+    [
+      6,
+      "silence",
+      9
+    ],
+    [
+      7,
+      "investigations",
+      1
+    ],
+    [
+      7,
+      "grief",
+      3
+    ],
+    [
+      8,
+      "investigations",
+      0
+    ],
+    [
+      8,
+      "grief",
+      3
+    ]
+  ],
+  "outro": 5,
+  "hook": "June, 1923. A tent, on an island in the Arctic Ocean. A woman is typing a letter. It says that a man is dead, and when he died. She leaves it in the typewriter. Because if a wild animal gets her, nobody would ever know what happened. She is the only human being on this island. So who will find that tent first? A ship, or a polar bear?",
+  "hook_shots": [
+    {
+      "scene": "types_it",
+      "text": "June, 1923. A tent, on an island in the Arctic Ocean. A woman is typing a letter.",
+      "mood": "serious",
+      "pause": 0.3,
+      "sounds": [
+        [
+          "wind",
+          0,
+          -20
+        ]
+      ]
+    },
+    {
+      "scene": "the_date",
+      "text": "It says that a man is dead, and when he died. She leaves it in the typewriter.",
+      "mood": "serious",
+      "pause": 0.4,
+      "sounds": [
+        [
+          "wind",
+          0,
+          -24
+        ]
+      ]
+    },
+    {
+      "scene": "if_it_gets_me",
+      "text": "Because if a wild animal gets her, nobody would ever know what happened.",
+      "mood": "dramatic",
+      "pause": 0.5,
+      "sounds": [
+        [
+          "heart",
+          0,
+          -12
+        ]
+      ]
+    },
+    {
+      "scene": "nobody_else",
+      "text": "She is the only human being on this island. So who will find that tent first? A ship, or a polar bear?",
+      "mood": "dramatic",
+      "pause": 0.9,
+      "sounds": [
+        [
+          "wind",
+          0,
+          -14
+        ]
+      ]
+    }
+  ],
+  "substance": [
+    {
+      "claim": "She typed the date of Knight's death and left the letters in the typewriter, because a wild animal might get her before the boat arrived (her own dictated statement, February 1924).",
+      "source": "https://archive.org/details/adventureofwrang00stef"
+    },
+    {
+      "claim": "She was a tiny woman, weighing under a hundred pounds, raised in a mission school in Nome; no one had taught her to hunt or trap.",
+      "source": "https://archive.org/details/adventureofwrang00stef"
+    },
+    {
+      "claim": "She walked 40 miles to Nome with Bennett, five and ill with tuberculosis, carrying him when he got too tired, and had to leave him in an orphanage.",
+      "source": "https://www.aljazeera.com/features/2021/6/22/ada-blackjack-the-female-robinson"
+    },
+    {
+      "claim": "She was promised 50 dollars a month and had a deep-rooted fear of polar bears; the other Inupiat families did not come.",
+      "source": "https://www.history.com/articles/ada-blackjack-inuit-wrangel-island"
+    },
+    {
+      "claim": "Lorne Knight wrote on 23 November 1921 that he tied her to the flagpole until she promised to repair a pair of boots.",
+      "source": "https://www.nps.gov/articles/000/ada-blackjack-stranded-on-Wrangel-island.htm"
+    },
+    {
+      "claim": "The sun did not fully rise for 61 days in the first winter; supplies were for six months.",
+      "source": "https://www.aljazeera.com/features/2021/6/22/ada-blackjack-the-female-robinson"
+    },
+    {
+      "claim": "The relief ship Teddy Bear left Nome on 20 August 1922, repeatedly rammed the pack ice, and turned back.",
+      "source": "https://canadiangeographic.ca/articles/vilhjalmur-stefansson-ada-blackjack-and-the-canadian-invasion-of-russia/"
+    },
+    {
+      "claim": "Wrangel Island is about 87 miles (140 km) off the coast of Siberia. Crawford, Maurer and Galle set out over the ice in January 1923 and were never seen again.",
+      "source": "https://www.aljazeera.com/features/2021/6/22/ada-blackjack-the-female-robinson"
+    },
+    {
+      "claim": "They promised to come back with a ship; they left with five dogs. She found the buried fox traps, caught her first fox in February 1923, and heated sand for his feet every morning and night for two months.",
+      "source": "https://archive.org/details/adventureofwrang00stef"
+    },
+    {
+      "claim": "Her diary: 'This is the wosest life I ever live in this world.' Knight told her she was lazy and useless.",
+      "source": "https://www.aljazeera.com/features/2021/6/22/ada-blackjack-the-female-robinson"
+    },
+    {
+      "claim": "Her note of early April 1923: a black strap for Bennett's school book bag, for my only son; please take everything to Bennett.",
+      "source": "https://en.wikipedia.org/wiki/Ada_Blackjack"
+    },
+    {
+      "claim": "'I will not let Bennett have stepmother'; 'when I shoot at polar bear, my gun shakes in big circles'; the gun bruised her shoulder and she made a gun-rest (Inglis Fletcher's interviews).",
+      "source": "https://archive.org/details/adventureofwrang00stef"
+    },
+    {
+      "claim": "The bear and cub about fifteen feet from the tent, the six shots, the 'yellow ball' four hundred yards from her tent, the track in the doorway and the tin of oil are all in her own statement.",
+      "source": "https://archive.org/details/adventureofwrang00stef"
+    },
+    {
+      "claim": "Her first skin boat was washed out to sea by the wind, so she built another.",
+      "source": "https://www.history.com/articles/ada-blackjack-inuit-wrangel-island"
+    },
+    {
+      "claim": "She heard the ship's whistle in the fog the evening before and thought it was a duck; at six the next morning she saw it from her platform and went down to the beach.",
+      "source": "https://archive.org/details/adventureofwrang00stef"
+    },
+    {
+      "claim": "Noice accused her of neglecting Knight; she was promised royalties from the book and never received any.",
+      "source": "https://www.aljazeera.com/features/2021/6/22/ada-blackjack-the-female-robinson"
+    },
+    {
+      "claim": "Knight's father wrote that she did her best to nurse his son and called the accusations cruel and unfounded.",
+      "source": "https://archive.org/details/adventureofwrang00stef"
+    },
+    {
+      "claim": "Bennett died in 1972 aged 58; Ada died on 29 May 1983 aged 85 and was buried beside him.",
+      "source": "https://daily.jstor.org/ada-blackjacks-secret-weapon/"
+    }
+  ],
+  "beats": [
+    {
+      "beat": 1,
+      "narration": "Her name is Ada Blackjack. She's a seamstress from Alaska, an Inupiaq woman, and she weighs less than a hundred pounds. Nobody ever taught her to hunt. She has a son. Bennett is five, and he has tuberculosis. She once walked forty miles to town with him. When he got tired, she carried him. But she can't pay for a doctor. So she has to leave him in a children's home. Then four young men come to town. They're going to an Arctic island for up to two years, and they need someone to sew fur clothes. Fifty dollars a month. That could pay a hospital. That could bring her boy home. There's just one thing. The island is full of polar bears. And Ada is terrified of them.",
+      "visual": "the money",
+      "shots": [
+        {
+          "scene": "her_name",
+          "text": "Her name is Ada Blackjack. She's a seamstress from Alaska, an Inupiaq woman, and she weighs less than a hundred pounds. Nobody ever taught her to hunt.",
+          "mood": "calm",
+          "pause": 0.3,
+          "sounds": []
+        },
+        {
+          "scene": "carries_him",
+          "text": "She has a son. Bennett is five, and he has tuberculosis. She once walked forty miles to town with him. When he got tired, she carried him.",
+          "mood": "sad",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "wind",
+              0,
+              -22
+            ]
+          ]
+        },
+        {
+          "scene": "childrens_home",
+          "text": "But she can't pay for a doctor. So she has to leave him in a children's home.",
+          "mood": "sad",
+          "pause": 0.8,
+          "sounds": [
+            [
+              "wooden-door-creak-open",
+              3.4,
+              -16
+            ]
+          ]
+        },
+        {
+          "scene": "fifty_dollars",
+          "text": "Then four young men come to town. They're going to an Arctic island for up to two years, and they need someone to sew fur clothes. Fifty dollars a month.",
+          "mood": "curious",
+          "pause": 0.3,
+          "sounds": []
+        },
+        {
+          "scene": "what_it_buys",
+          "text": "That could pay a hospital. That could bring her boy home.",
+          "mood": "happy",
+          "pause": 0.5,
+          "sounds": []
+        },
+        {
+          "scene": "afraid_of",
+          "text": "There's just one thing. The island is full of polar bears. And Ada is terrified of them.",
+          "mood": "serious",
+          "pause": 0.6,
+          "sounds": []
+        }
+      ],
+      "seconds": 57.8
+    },
+    {
+      "beat": 2,
+      "narration": "Other families promised to come too, to do the hunting. On the day they sail, only Ada shows up. She goes anyway. In September 1921, a ship leaves five people and a kitten on Wrangel Island. Ada watches it go, and cries. The explorer who sent them stayed at home. He calls this the friendly Arctic. Take food for six months, he told them. Hunt the rest. It isn't friendly to Ada. One day, she won't patch a pair of boots. So one of the men, Lorne Knight, ties her to the flagpole until she promises. Then the sun goes down for two months. Slowly, the five of them learn to live together. Next summer, a ship will bring more food.",
+      "visual": "the friendly Arctic",
+      "shots": [
+        {
+          "scene": "empty_dock",
+          "text": "Other families promised to come too, to do the hunting. On the day they sail, only Ada shows up.",
+          "mood": "neutral",
+          "pause": 0.5,
+          "sounds": [
+            [
+              "waves",
+              0,
+              -20
+            ]
+          ]
+        },
+        {
+          "scene": "ship_leaves",
+          "text": "She goes anyway. In September 1921, a ship leaves five people and a kitten on Wrangel Island. Ada watches it go, and cries.",
+          "mood": "sad",
+          "pause": 0.5,
+          "sounds": [
+            [
+              "waves",
+              0,
+              -18
+            ]
+          ]
+        },
+        {
+          "scene": "friendly_arctic",
+          "text": "The explorer who sent them stayed at home. He calls this the friendly Arctic. Take food for six months, he told them. Hunt the rest.",
+          "mood": "curious",
+          "pause": 0.4,
+          "sounds": []
+        },
+        {
+          "scene": "flagpole",
+          "text": "It isn't friendly to Ada. One day, she won't patch a pair of boots. So one of the men, Lorne Knight, ties her to the flagpole until she promises.",
+          "mood": "serious",
+          "pause": 0.7,
+          "sounds": [
+            [
+              "wind",
+              0,
+              -16
+            ]
+          ]
+        },
+        {
+          "scene": "five_in_lamp",
+          "text": "Then the sun goes down for two months. Slowly, the five of them learn to live together. Next summer, a ship will bring more food.",
+          "mood": "calm",
+          "pause": 0.5,
+          "sounds": [
+            [
+              "fire",
+              0,
+              -22
+            ]
+          ]
+        }
+      ],
+      "seconds": 54.1
+    },
+    {
+      "beat": 3,
+      "narration": "Summer comes. The ice opens. And it closes again. There is a ship. It's out there, ramming the ice. But it can't get through, and it goes home. On the island, nobody knows that. They only see the sea freeze over. A second winter. The seals have moved away. And Knight is getting weak. It's scurvy. That's what happens to a body without fresh food. At Christmas, there's salt meat, hard bread, and tea. And Ada wonders where she'll be, if she lives until the next one. Somebody has to get help. The nearest coast is Siberia, almost ninety miles away, across the frozen sea. In January, the other three men pack a sled. We'll come back, they promise. With a ship. Three men and five dogs walk out onto the ice. Nobody has ever seen them again.",
+      "visual": "the ship that turned around",
+      "shots": [
+        {
+          "scene": "ice_opens",
+          "text": "Summer comes. The ice opens. And it closes again.",
+          "mood": "curious",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "waves",
+              0,
+              -22
+            ]
+          ]
+        },
+        {
+          "scene": "ship_rams",
+          "text": "There is a ship. It's out there, ramming the ice. But it can't get through, and it goes home.",
+          "mood": "dramatic",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "crack",
+              0.83,
+              -12
+            ],
+            [
+              "crack",
+              2.48,
+              -10
+            ]
+          ]
+        },
+        {
+          "scene": "sea_freezes",
+          "text": "On the island, nobody knows that. They only see the sea freeze over. A second winter.",
+          "mood": "sad",
+          "pause": 0.6,
+          "sounds": [
+            [
+              "wind",
+              0,
+              -18
+            ]
+          ]
+        },
+        {
+          "scene": "his_gums",
+          "text": "The seals have moved away. And Knight is getting weak. It's scurvy. That's what happens to a body without fresh food.",
+          "mood": "serious",
+          "pause": 0.4,
+          "sounds": []
+        },
+        {
+          "scene": "christmas",
+          "text": "At Christmas, there's salt meat, hard bread, and tea. And Ada wonders where she'll be, if she lives until the next one.",
+          "mood": "sad",
+          "pause": 0.6,
+          "sounds": [
+            [
+              "fire",
+              0,
+              -24
+            ]
+          ]
+        },
+        {
+          "scene": "ninety_miles",
+          "text": "Somebody has to get help. The nearest coast is Siberia, almost ninety miles away, across the frozen sea.",
+          "mood": "serious",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "wind",
+              0,
+              -18
+            ]
+          ]
+        },
+        {
+          "scene": "promise",
+          "text": "In January, the other three men pack a sled. We'll come back, they promise. With a ship.",
+          "mood": "serious",
+          "pause": 0.5,
+          "sounds": [
+            [
+              "wind",
+              0,
+              -18
+            ]
+          ]
+        },
+        {
+          "scene": "three_dots",
+          "text": "Three men and five dogs walk out onto the ice. Nobody has ever seen them again.",
+          "mood": "sad",
+          "pause": 1.6,
+          "sounds": [
+            [
+              "wind",
+              0,
+              -14
+            ]
+          ]
+        }
+      ],
+      "seconds": 63.6
+    },
+    {
+      "beat": 4,
+      "narration": "Now it's Ada, a sick man, and the cat. Knight tries to chop wood, and faints. Stay in bed, she tells him. I'll do it. One of the men left a map of his fox traps. So she goes out to find them. She only has a knife. Every little while, she turns around, to see if there's a bear behind her. For weeks, every trap is empty. She has buried them too deep. So she leaves one on top. The next morning, there's a white fox in it. She cuts the wood. She melts the snow. Every morning and every night, she heats a bag of sand, to warm his feet. And Knight, in pain, tells her that she's lazy. In her diary, she calls it the worst life she ever lived in this world. And she doesn't tell him that she's getting sick, too. So she writes a note. If anything happens to me, there is a black strap for Bennett's school bag. For my only son. Please take everything to Bennett.",
+      "visual": "the work of four men",
+      "shots": [
+        {
+          "scene": "he_faints",
+          "text": "Now it's Ada, a sick man, and the cat. Knight tries to chop wood, and faints. Stay in bed, she tells him. I'll do it.",
+          "mood": "serious",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "crack",
+              2.6,
+              -16
+            ]
+          ]
+        },
+        {
+          "scene": "trap_map",
+          "text": "One of the men left a map of his fox traps. So she goes out to find them. She only has a knife.",
+          "mood": "curious",
+          "pause": 0.3,
+          "sounds": [
+            [
+              "wind",
+              0,
+              -18
+            ],
+            [
+              "steps",
+              3,
+              -18
+            ]
+          ]
+        },
+        {
+          "scene": "looks_back",
+          "text": "Every little while, she turns around, to see if there's a bear behind her.",
+          "mood": "dramatic",
+          "pause": 0.7,
+          "sounds": [
+            [
+              "wind",
+              0,
+              -20
+            ],
+            [
+              "heart",
+              1,
+              -12
+            ]
+          ]
+        },
+        {
+          "scene": "first_fox",
+          "text": "For weeks, every trap is empty. She has buried them too deep. So she leaves one on top. The next morning, there's a white fox in it.",
+          "mood": "happy",
+          "pause": 0.5,
+          "sounds": []
+        },
+        {
+          "scene": "hot_sand",
+          "text": "She cuts the wood. She melts the snow. Every morning and every night, she heats a bag of sand, to warm his feet.",
+          "mood": "neutral",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "fire",
+              0,
+              -20
+            ]
+          ]
+        },
+        {
+          "scene": "worst_life",
+          "text": "And Knight, in pain, tells her that she's lazy. In her diary, she calls it the worst life she ever lived in this world.",
+          "mood": "sad",
+          "pause": 0.6,
+          "sounds": [
+            [
+              "pencil-writing-paper",
+              3.4,
+              -14
+            ]
+          ]
+        },
+        {
+          "scene": "sick_too",
+          "text": "And she doesn't tell him that she's getting sick, too.",
+          "mood": "serious",
+          "pause": 0.7,
+          "sounds": []
+        },
+        {
+          "scene": "black_strap",
+          "text": "So she writes a note. If anything happens to me, there is a black strap for Bennett's school bag. For my only son. Please take everything to Bennett.",
+          "mood": "sad",
+          "pause": 1.2,
+          "sounds": [
+            [
+              "pencil-writing-paper",
+              0.6,
+              -14
+            ]
+          ]
+        }
+      ],
+      "seconds": 78.8
+    },
+    {
+      "beat": 5,
+      "narration": "In spring, the foxes disappear. Now there are only birds, and she needs the gun. It kicks so hard that it bruises her shoulder. So she builds a rest for it, and practices on an empty tea tin. One day in June, white geese fly over her head. She fires, and one of them falls. Look what I got, she calls to Knight. She found an egg, too. His throat is so sore now that he can't eat meat. But he can eat this. Then one day he looks up, and sees her crying. What's the matter, Ada? he asks. I think you're going to leave me, she says. He tells her to try to get along, somehow, until the boat comes. The next morning, he's dead.",
+      "visual": "what's the matter, Ada",
+      "shots": [
+        {
+          "scene": "gun_kicks",
+          "text": "In spring, the foxes disappear. Now there are only birds, and she needs the gun. It kicks so hard that it bruises her shoulder.",
+          "mood": "serious",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "boom",
+              6.3,
+              -12
+            ]
+          ]
+        },
+        {
+          "scene": "tea_tins",
+          "text": "So she builds a rest for it, and practices on an empty tea tin.",
+          "mood": "curious",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "crack",
+              3.2,
+              -10
+            ]
+          ]
+        },
+        {
+          "scene": "white_goose",
+          "text": "One day in June, white geese fly over her head. She fires, and one of them falls. Look what I got, she calls to Knight.",
+          "mood": "excited",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "boom",
+              3,
+              -12
+            ]
+          ]
+        },
+        {
+          "scene": "fresh_egg",
+          "text": "She found an egg, too. His throat is so sore now that he can't eat meat. But he can eat this.",
+          "mood": "calm",
+          "pause": 0.5,
+          "sounds": []
+        },
+        {
+          "scene": "why_crying",
+          "text": "Then one day he looks up, and sees her crying. What's the matter, Ada? he asks. I think you're going to leave me, she says.",
+          "mood": "sad",
+          "pause": 0.9,
+          "sounds": []
+        },
+        {
+          "scene": "get_along",
+          "text": "He tells her to try to get along, somehow, until the boat comes.",
+          "mood": "sad",
+          "pause": 1.2,
+          "sounds": []
+        },
+        {
+          "scene": "next_morning",
+          "text": "The next morning, he's dead.",
+          "mood": "sad",
+          "pause": 2.0,
+          "sounds": []
+        }
+      ],
+      "seconds": 59.8
+    },
+    {
+      "beat": 6,
+      "narration": "She can't bury him. So she builds a wall of boxes around his bed, and moves to the other tent, with the cat. That's when she types the letter. I don't know what time he died, though, she writes. And then she makes up her mind. I must stay alive, she says. I will live. I will not let Bennett have a stepmother. So she builds a platform above her tent, to see the bears before they get to her. She makes a boat out of skins. The wind takes it. So she makes another one. And she needs fresh meat, or the scurvy will get her too. So she crawls across the ice on her stomach, pretending to be a seal.",
+      "visual": "the letter",
+      "shots": [
+        {
+          "scene": "wall_of_boxes",
+          "text": "She can't bury him. So she builds a wall of boxes around his bed, and moves to the other tent, with the cat.",
+          "mood": "sad",
+          "pause": 0.5,
+          "sounds": [
+            [
+              "wind",
+              0,
+              -20
+            ]
+          ]
+        },
+        {
+          "scene": "letter_again",
+          "text": "That's when she types the letter. I don't know what time he died, though, she writes.",
+          "mood": "serious",
+          "pause": 0.6,
+          "sounds": []
+        },
+        {
+          "scene": "stepmother",
+          "text": "And then she makes up her mind. I must stay alive, she says. I will live. I will not let Bennett have a stepmother.",
+          "mood": "excited",
+          "pause": 0.7,
+          "sounds": []
+        },
+        {
+          "scene": "platform",
+          "text": "So she builds a platform above her tent, to see the bears before they get to her.",
+          "mood": "neutral",
+          "pause": 0.3,
+          "sounds": [
+            [
+              "crack",
+              0.8,
+              -16
+            ],
+            [
+              "crack",
+              1.7,
+              -16
+            ]
+          ]
+        },
+        {
+          "scene": "second_boat",
+          "text": "She makes a boat out of skins. The wind takes it. So she makes another one.",
+          "mood": "neutral",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "waves",
+              0,
+              -18
+            ]
+          ]
+        },
+        {
+          "scene": "crawls",
+          "text": "And she needs fresh meat, or the scurvy will get her too. So she crawls across the ice on her stomach, pretending to be a seal.",
+          "mood": "curious",
+          "pause": 0.5,
+          "sounds": [
+            [
+              "wind",
+              0,
+              -22
+            ]
+          ]
+        }
+      ],
+      "seconds": 54.9
+    },
+    {
+      "beat": 7,
+      "narration": "Then, one day, she hears something outside. Fifteen feet away, there's a polar bear, with a cub. When I shoot at a duck, she said later, my gun stays steady. When I shoot at a polar bear, my gun shakes in big circles. If she only wounds the mother, it will come for her. If she hits the cub, the mother will be angry. So what does she do? She fires over their heads. They run. Then they stop, and look back. So she fires five more times. And they're gone. Then she shoots a seal, far out on the ice. She goes back for it with a rope. And she sees something, like a yellow ball. The tent is four hundred yards behind her. That's four football fields. She runs. From her platform, she watches the bears eat her food. But I am glad, she said, it's not me that they eat. And one morning, there's a track, right in her doorway. A bear has walked all the way around her tent. A few nights later, another one comes, and eats a whole tin of her oil. It's August. Soon, the sea will freeze again. Last year, no ship came. And the three men aren't back.",
+      "visual": "the bears",
+      "shots": [
+        {
+          "scene": "at_the_door",
+          "text": "Then, one day, she hears something outside. Fifteen feet away, there's a polar bear, with a cub.",
+          "mood": "dramatic",
+          "pause": 0.6,
+          "sounds": [
+            [
+              "heart",
+              1,
+              -10
+            ]
+          ]
+        },
+        {
+          "scene": "big_circles",
+          "text": "When I shoot at a duck, she said later, my gun stays steady. When I shoot at a polar bear, my gun shakes in big circles.",
+          "mood": "serious",
+          "pause": 0.5,
+          "sounds": [
+            [
+              "heart",
+              0,
+              -10
+            ]
+          ]
+        },
+        {
+          "scene": "what_shall_i_do",
+          "text": "If she only wounds the mother, it will come for her. If she hits the cub, the mother will be angry. So what does she do?",
+          "mood": "dramatic",
+          "pause": 0.8,
+          "sounds": [
+            [
+              "heart",
+              0,
+              -8
+            ]
+          ]
+        },
+        {
+          "scene": "over_their_heads",
+          "text": "She fires over their heads. They run. Then they stop, and look back. So she fires five more times. And they're gone.",
+          "mood": "excited",
+          "pause": 0.5,
+          "sounds": [
+            [
+              "boom",
+              0.6,
+              -9
+            ],
+            [
+              "boom",
+              4.4,
+              -11
+            ],
+            [
+              "boom",
+              5.1,
+              -11
+            ]
+          ]
+        },
+        {
+          "scene": "yellow_ball",
+          "text": "Then she shoots a seal, far out on the ice. She goes back for it with a rope. And she sees something, like a yellow ball.",
+          "mood": "curious",
+          "pause": 0.6,
+          "sounds": [
+            [
+              "wind",
+              0,
+              -18
+            ]
+          ]
+        },
+        {
+          "scene": "she_runs",
+          "text": "The tent is four hundred yards behind her. That's four football fields. She runs.",
+          "mood": "dramatic",
+          "pause": 0.4,
+          "sounds": [
+            [
+              "steps",
+              0.2,
+              -10
+            ],
+            [
+              "heart",
+              0,
+              -9
+            ]
+          ]
+        },
+        {
+          "scene": "eats_my_seal",
+          "text": "From her platform, she watches the bears eat her food. But I am glad, she said, it's not me that they eat.",
+          "mood": "neutral",
+          "pause": 0.6,
+          "sounds": []
+        },
+        {
+          "scene": "track_in_door",
+          "text": "And one morning, there's a track, right in her doorway. A bear has walked all the way around her tent.",
+          "mood": "serious",
+          "pause": 0.9,
+          "sounds": []
+        },
+        {
+          "scene": "tin_of_oil",
+          "text": "A few nights later, another one comes, and eats a whole tin of her oil.",
+          "mood": "serious",
+          "pause": 0.6,
+          "sounds": []
+        },
+        {
+          "scene": "no_ship",
+          "text": "It's August. Soon, the sea will freeze again. Last year, no ship came. And the three men aren't back.",
+          "mood": "sad",
+          "pause": 2.2,
+          "sounds": []
+        }
+      ],
+      "seconds": 95.8
+    },
+    {
+      "beat": 8,
+      "narration": "One evening, in the fog, she hears a strange noise. Like a whistle. Probably a duck, she thinks. She reads her book, and goes to sleep. At six in the morning, she hears it again. She grabs the field glasses, and climbs up on her platform. And there it is. She goes down to the beach. Where are the others? they ask. There are no others, she says. I'm the only one left. She thinks the three men sent this ship. They didn't. Nobody has heard from them. Then she sees people from home on the boat. How is Bennett, she asks. How is my little boy? He's fine, they say.",
+      "visual": "a noise in the fog",
+      "shots": [
+        {
+          "scene": "like_a_duck",
+          "text": "One evening, in the fog, she hears a strange noise. Like a whistle. Probably a duck, she thinks. She reads her book, and goes to sleep.",
+          "mood": "calm",
+          "pause": 0.6,
+          "sounds": []
+        },
+        {
+          "scene": "six_oclock",
+          "text": "At six in the morning, she hears it again. She grabs the field glasses, and climbs up on her platform.",
+          "mood": "curious",
+          "pause": 0.9,
+          "sounds": []
+        },
+        {
+          "scene": "a_ship",
+          "text": "And there it is.",
+          "mood": "surprised",
+          "pause": 1.2,
+          "sounds": []
+        },
+        {
+          "scene": "only_one_left",
+          "text": "She goes down to the beach. Where are the others? they ask. There are no others, she says. I'm the only one left.",
+          "mood": "sad",
+          "pause": 0.6,
+          "sounds": [
+            [
+              "waves",
+              0,
+              -20
+            ]
+          ]
+        },
+        {
+          "scene": "never_arrived",
+          "text": "She thinks the three men sent this ship. They didn't. Nobody has heard from them.",
+          "mood": "sad",
+          "pause": 0.9,
+          "sounds": [
+            [
+              "waves",
+              0,
+              -22
+            ]
+          ]
+        },
+        {
+          "scene": "how_is_bennett",
+          "text": "Then she sees people from home on the boat. How is Bennett, she asks. How is my little boy? He's fine, they say.",
+          "mood": "happy",
+          "pause": 1.0,
+          "sounds": [
+            [
+              "waves",
+              0,
+              -22
+            ]
+          ]
+        }
+      ],
+      "seconds": 52.4
+    },
+    {
+      "beat": 9,
+      "narration": "With the money, she takes him to Seattle, to a hospital. The newspapers call her a female Robinson Crusoe. Then the man who led the rescue tells them that she let Knight die. Knight's own father didn't believe it. She did her best to nurse him, he wrote. Bennett was never completely well. But he lived to be fifty-eight. And when Ada died, at eighty-five, she was buried next to him. So who found that tent first? The bears did. More than once. But when the ship came, nobody needed a letter. She was on the beach, to tell them herself.",
+      "visual": "who found the tent",
+      "shots": [
+        {
+          "scene": "seattle",
+          "text": "With the money, she takes him to Seattle, to a hospital.",
+          "mood": "happy",
+          "pause": 0.4,
+          "sounds": []
+        },
+        {
+          "scene": "headlines",
+          "text": "The newspapers call her a female Robinson Crusoe. Then the man who led the rescue tells them that she let Knight die.",
+          "mood": "serious",
+          "pause": 0.4,
+          "sounds": []
+        },
+        {
+          "scene": "knights_father",
+          "text": "Knight's own father didn't believe it. She did her best to nurse him, he wrote.",
+          "mood": "calm",
+          "pause": 0.5,
+          "sounds": []
+        },
+        {
+          "scene": "beside_him",
+          "text": "Bennett was never completely well. But he lived to be fifty-eight. And when Ada died, at eighty-five, she was buried next to him.",
+          "mood": "calm",
+          "pause": 0.7,
+          "sounds": []
+        },
+        {
+          "scene": "who_was_first",
+          "text": "So who found that tent first? The bears did. More than once. But when the ship came, nobody needed a letter.",
+          "mood": "calm",
+          "pause": 0.7,
+          "sounds": [
+            [
+              "waves",
+              0,
+              -22
+            ]
+          ]
+        },
+        {
+          "scene": "on_the_beach",
+          "text": "She was on the beach, to tell them herself.",
+          "mood": "calm",
+          "pause": 0.3,
+          "sounds": [
+            [
+              "waves",
+              0,
+              -20
+            ]
+          ]
+        }
+      ],
+      "seconds": 46.0
+    }
+  ],
+  "description": "In 1921, Ada Blackjack, a seamstress from Nome who was terrified of polar bears, joined four young men on Wrangel Island in the Arctic to earn the money for her sick son's treatment. Two years later she was the only one left, and she had taught herself to trap, shoot and build a boat.\n\nWhere sources disagree (the night of 22 to 23 June, the first sight of the ship on 19 or 20 August 1923), this video follows Ada's own statement and letter.\n\nSources:\nhttps://en.wikipedia.org/wiki/Ada_Blackjack\nhttps://www.nps.gov/articles/000/ada-blackjack-stranded-on-Wrangel-island.htm\nhttps://www.history.com/articles/ada-blackjack-inuit-wrangel-island\nhttps://www.aljazeera.com/features/2021/6/22/ada-blackjack-the-female-robinson\nhttps://daily.jstor.org/ada-blackjacks-secret-weapon/\nhttps://canadiangeographic.ca/articles/vilhjalmur-stefansson-ada-blackjack-and-the-canadian-invasion-of-russia/\nhttps://archive.org/details/adventureofwrang00stef",
+  "tags": [
+    "Ada Blackjack",
+    "Wrangel Island",
+    "survival story",
+    "Arctic expedition",
+    "sole survivor",
+    "true story",
+    "polar bears",
+    "Inupiaq history"
+  ],
+  "hashtags": [
+    "#survival",
+    "#truestory",
+    "#history"
+  ],
+  "thumbnail_text": "ALONE WITH BEARS",
+  "handwritten": true,
+  "word_count": 1299,
+  "gate": {
+    "passed": true
+  }
+}
