@@ -12,7 +12,7 @@ List the briefs in `data/briefs/` that have a `story`, passed the gate, do not s
 cd vtuber-render
 python3 scripts/install_skills.py --only doorlessai/explainer-video
 (cd vendor/skill-repos/doorlessai_explainer-video && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm install --ignore-scripts --no-audit --no-fund --no-save playwright-core@1.65.2 three@0.170.0)
-pip install numpy pillow requests pytest
+pip install numpy pillow requests pytest opencv-python-headless psutil
 ```
 The renderer looks for Chrome in /usr/bin or at `CHROME_PATH`. None there: look in `/opt/pw-browsers` and `~/.cache/ms-playwright`, then try `npx playwright install chromium`, and set `CHROME_PATH`. If no browser can be had, you cannot look at your drawings: stop, push nothing, and say so.
 
@@ -20,7 +20,7 @@ The renderer looks for Chrome in /usr/bin or at `CHROME_PATH`. None there: look 
 Niche: **true survival stories. One person, or a small group, against a place that is killing them.** Sea, ice, jungle, desert, mountains, underground, a wreck. Take the next unused row of `data/stories.md`, or a better one you find (add it to the list). Mark the row `done <date>`.
 
 Rules that are never bent:
-- True, and every number, name, date and quote is in a source you opened tonight. Two or more independent sites (Wikipedia plus a newspaper, a museum, a report, the survivor's own words). Sources disagree: say so, or leave it out. Cannot open the sources: take another story.
+- True, and every number, name, date and quote is in a source you opened tonight. Two or more independent sites (Wikipedia plus a newspaper, a museum, a report, the survivor's own words). Sources disagree: say so, or leave it out. A site that refuses automated reading is left alone: use a different site, or another story. Test this before writing anything: if no source site opens at all, the network setting is wrong, so skip the long story, do the reel topic, and make "NO WEB ACCESS" the first words of the report.
 - Do not invent thoughts, dialogue or feelings. Use what they did, wrote or said. "Imagine" is allowed for the viewer, never for the person.
 - The dead are real. No gore, no jokes about them, no blame that a court or an inquiry did not give. No story about a crime against a child, a suicide, or a living private person who did not tell it publicly. YouTube takes money away from videos that are distressing for the sake of it: the subject is how they lived.
 
