@@ -72,7 +72,7 @@ One new file in `vtuber-render/scripts/topics/`, next free number (above every n
 - Choose a picture for every sentence in `PICKS`, run `python3 scripts/pick_pictures.py`, then `python3 -m pytest -q tests/test_scenes.py tests/test_hookwriter.py tests/test_stakes.py`.
 
 ## 7. Push
-`git pull --rebase` first. Push `vtuber-render` to `main` first, and only when that worked `format-engine` to `master`: a brief without its drawings fails at night. Plain commit messages, no AI attribution, no co-author line. Touch only: the new story file, the new topic, its sources, `pick_pictures.py`, `pictures.json`, the new brief, `data/stories.md`. Pushing to the main branch refused: push a branch and say so clearly.
+Before the first commit, in both repos: `git config user.name "shauryalowkeygotaura"` and `git config user.email "173814476+shauryalowkeygotaura@users.noreply.github.com"`, then check `git log -1 --format="%an %cn"` after committing: neither may be an AI. `git pull --rebase` first. Push `vtuber-render` to `main` first, and only when that worked `format-engine` to `master`: a brief without its drawings fails at night. Plain commit messages, no AI attribution, no co-author line. Touch only: the new story file, the new topic, its sources, `pick_pictures.py`, `pictures.json`, the new brief, `data/stories.md`. Pushing to the main branch refused: push a branch and say so clearly.
 If the story is not good enough by the end, do not push it. An empty day is better than a bad video.
 
 End with five lines: the story, its shape and look, the length, the reel topic, and anything that went wrong.
