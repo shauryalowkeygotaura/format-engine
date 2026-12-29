@@ -40,7 +40,7 @@ One file, `vtuber-render/scenes/stories/<story>.js`, one scene per shot (at leas
 - Mix sizes: a tiny person in a huge place, a face filling the screen, a hand on one object. At least a quarter of the shots are faces or hands. The camera is closer as the danger grows and far away when they are alone.
 - Things move: water, snow, breath, a rope, a shadow. Nothing is a still.
 - In `noir`, `newspaper`, `linocut` and `engraving`, a dark thing on a middle grey disappears: put dark clothes on a light ground, or a light edge behind them.
-- The hero looks the same in every scene: put their clothes, hair and skin in one constant and use it in every call to `man` and `face`. Beard, dirt and thinness grow with the days.
+- The hero looks the same in every scene: put their clothes, hair and skin in one constant and use it in every call to `man` and `face`. Beard, dirt and thinness grow with the days. In every close-up and in `thumb` the collar or neckline is inside the frame, right under the neck: a crop that shows only bare shoulders makes a person look undressed.
 - One object comes back and means something else each time.
 - Keep the subject above y = 900, captions are below it. A scene gets the length of its shot as `draw(t, seconds)`.
 - `thumb`: one face or one tiny figure in a huge place, strong contrast, the `thumbnail_text` drawn big with `text(...)`, readable at the size of a stamp.
