@@ -6,7 +6,7 @@ Leads only, from memory: every fact is checked in the sources on the night it is
 |---|---|---|
 | juliane_koepcke | Juliane Koepcke, fell from a plane into the Amazon, 1971 | done 2026-12-28 |
 | ada_blackjack | Ada Blackjack, left on Wrangel Island in the Arctic, 1923 | done 2026-12-29 |
-| poon_lim | Poon Lim, alone on a raft in the Atlantic, 1942 | |
+| poon_lim | Poon Lim, alone on a raft in the Atlantic, 1942 | done 2026-12-30 |
 | tham_luang | the divers of the Tham Luang cave rescue, Thailand, 2018 | |
 | mauro_prosperi | Mauro Prosperi, lost in the Sahara during a race, 1994 | |
 | harrison_okene | Harrison Okene, in an air pocket of a sunken tugboat, 2013 | |

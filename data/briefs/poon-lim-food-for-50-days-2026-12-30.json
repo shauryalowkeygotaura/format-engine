@@ -1,0 +1,1264 @@
+{
+ "title": "His Raft Had Food for 50 Days. He Was on It for 133.",
+ "alt_titles": [
+  "He Could Barely Swim. He Lived 133 Days Alone on a Raft.",
+  "The Steward Who Outlived His Food by 83 Days"
+ ],
+ "topic": "Poon Lim, alone on a life raft in the Atlantic for 133 days, 1942 to 1943",
+ "format_slug": "engineering-failures",
+ "story": "poon_lim",
+ "look": "comic",
+ "shape": "countdown",
+ "music": [
+  [
+   -1,
+   "dread",
+   0
+  ],
+  [
+   0,
+   "elevator",
+   0
+  ],
+  [
+   0,
+   "dread",
+   2
+  ],
+  [
+   0,
+   "anxious",
+   3
+  ],
+  [
+   0,
+   "dread",
+   6
+  ],
+  [
+   0,
+   "grief",
+   9
+  ],
+  [
+   1,
+   "investigations",
+   0
+  ],
+  [
+   1,
+   "anxious",
+   4
+  ],
+  [
+   1,
+   "silence",
+   6
+  ],
+  [
+   1,
+   "dread",
+   7
+  ],
+  [
+   1,
+   "grief",
+   8
+  ],
+  [
+   2,
+   "scheming",
+   0
+  ],
+  [
+   2,
+   "elevator",
+   7
+  ],
+  [
+   3,
+   "dread",
+   0
+  ],
+  [
+   3,
+   "silence",
+   2
+  ],
+  [
+   3,
+   "dread",
+   3
+  ],
+  [
+   3,
+   "elevator",
+   4
+  ],
+  [
+   3,
+   "dread",
+   5
+  ],
+  [
+   3,
+   "scheming",
+   7
+  ],
+  [
+   3,
+   "anxious",
+   9
+  ],
+  [
+   3,
+   "investigations",
+   11
+  ],
+  [
+   4,
+   "grief",
+   0
+  ],
+  [
+   4,
+   "investigations",
+   2
+  ],
+  [
+   4,
+   "anxious",
+   4
+  ],
+  [
+   4,
+   "investigations",
+   7
+  ],
+  [
+   4,
+   "anxious",
+   8
+  ],
+  [
+   4,
+   "silence",
+   10
+  ],
+  [
+   5,
+   "investigations",
+   0
+  ],
+  [
+   5,
+   "anxious",
+   3
+  ],
+  [
+   5,
+   "elevator",
+   4
+  ],
+  [
+   5,
+   "grief",
+   7
+  ],
+  [
+   6,
+   "elevator",
+   0
+  ],
+  [
+   6,
+   "investigations",
+   1
+  ],
+  [
+   6,
+   "grief",
+   3
+  ]
+ ],
+ "outro": 5,
+ "hook": "The Atlantic Ocean, 1942. A wooden raft, eight feet wide. On it, one man, who can barely swim. There's food on this raft for about fifty days. He has one flashlight. And he's breaking it, on purpose. He'll be out here for a hundred and thirty-three days. So how do you outlive your food by eighty-three?",
+ "hook_shots": [
+  {
+   "scene": "tiny_raft",
+   "text": "The Atlantic Ocean, 1942. A wooden raft, eight feet wide. On it, one man, who can barely swim.",
+   "mood": "serious",
+   "pause": 0.3,
+   "sounds": [
+    [
+     "waves",
+     0,
+     -18
+    ]
+   ]
+  },
+  {
+   "scene": "fifty_days",
+   "text": "There's food on this raft for about fifty days.",
+   "mood": "serious",
+   "pause": 0.4,
+   "sounds": [
+    [
+     "waves",
+     0,
+     -22
+    ]
+   ]
+  },
+  {
+   "scene": "breaks_light",
+   "text": "He has one flashlight. And he's breaking it, on purpose.",
+   "mood": "curious",
+   "pause": 0.5,
+   "sounds": [
+    [
+     "crack",
+     2.6,
+     -16
+    ]
+   ]
+  },
+  {
+   "scene": "day_51",
+   "text": "He'll be out here for a hundred and thirty-three days. So how do you outlive your food by eighty-three?",
+   "mood": "dramatic",
+   "pause": 0.9,
+   "sounds": [
+    [
+     "waves",
+     0,
+     -20
+    ],
+    [
+     "heart",
+     0,
+     -13
+    ]
+   ]
+  }
+ ],
+ "substance": [
+  {
+   "claim": "Poon Lim, second steward of the Benlomond, was alone on a raft for 133 days, from 23 November 1942 to 5 April 1943",
+   "source": "https://www.guinnessworldrecords.com/world-records/longest-time-adrift-at-sea-alone"
+  },
+  {
+   "claim": "The raft had provisions for about 50 days, and he had made a hook and line before they ran out (the British Empire Medal citation, printed in The Lookout, August 1943)",
+   "source": "https://seamenschurch-archives.org/sci/archive/files/8c9f70763cade32b3decdfac984a22ee.pdf"
+  },
+  {
+   "claim": "When the water ran out he had none for five days, then caught rain in the covering of his life jacket",
+   "source": "https://seamenschurch-archives.org/sci/archive/files/8c9f70763cade32b3decdfac984a22ee.pdf"
+  },
+  {
+   "claim": "He could swim just a little, held on to a hatch board, and made his hook from the flashlight spring; he caught quite a few 20-pounders and dried them in strips, and the strips attracted birds",
+   "source": "https://gumsaanjournal.com/vol2-1978-walter-uriah-lim-lim-poon/faith-hope-and-survival/"
+  },
+  {
+   "claim": "The submarine questioned five men on another raft and ignored his calls for help; the five were never found",
+   "source": "https://maritimequest.com/daily_event_archive/2006/nov/23_poon_lim.htm"
+  },
+  {
+   "claim": "After about a week a freighter came within a mile of his smoke pots and did not pick him up; about day 100 he signalled six planes and one came down to look",
+   "source": "https://gumsaanjournal.com/vol2-1978-walter-uriah-lim-lim-poon/faith-hope-and-survival/"
+  },
+  {
+   "claim": "Asked how he survived after the food was used up: By planning ahead. Each day he told himself, maybe today someone will see me",
+   "source": "https://gumsaanjournal.com/vol2-1978-walter-uriah-lim-lim-poon/faith-hope-and-survival/"
+  },
+  {
+   "claim": "He hooked a shark on a nail from the raft, with a doubled line and canvas around his hands, and killed it with a water container",
+   "source": "https://en.wikipedia.org/wiki/Poon_Lim"
+  },
+  {
+   "claim": "A plane dropped a marker buoy and reported him, and a storm carried him away",
+   "source": "https://en.wikipedia.org/wiki/Poon_Lim"
+  },
+  {
+   "claim": "He counted days with knots and later full moons; by April the sea was no longer deep blue; he had drifted about 750 miles and lost 20 pounds",
+   "source": "https://en.wikipedia.org/wiki/Poon_Lim"
+  },
+  {
+   "claim": "Sharks circled and sometimes rammed the raft; from day 60 he swam twice a day; he waved a shirt and jumped, and the fishing family turned their boat around",
+   "source": "https://www.todayifoundout.com/index.php/2014/12/man-raft-story-poon-lim/"
+  },
+  {
+   "claim": "In July 1943 he showed Rear Admiral Julius Furer how he had turned a flashlight spring into a fish hook; a US Navy photograph shows it",
+   "source": "https://www.chillify.net/curiosities/poon-lim-133-days-raft/"
+  },
+  {
+   "claim": "The law allowed about 105 Chinese immigrants a year; President Truman signed a special bill in 1947, and he became a citizen in 1952",
+   "source": "https://www.chillify.net/curiosities/poon-lim-133-days-raft/"
+  }
+ ],
+ "beats": [
+  {
+   "beat": 1,
+   "narration": "His name is Poon Lim. He's twenty-four, and he comes from Hainan, an island in the south of China. He's a steward on a British cargo ship, the Benlomond. He looks after meals and cabins. The ship is crossing the Atlantic with no warships beside it. And in 1942, there's something under this water. November twenty-third, just before noon. Two torpedoes. He grabs his life jacket and runs to the lifeboat. He never gets in. The sea washes him off the deck. In about two minutes, the whole ship is gone. And it pulls him down. When he comes up, only a few planks are left. He holds on to one. He can swim just a little. Then the submarine comes up. The crew questions five men on another raft. Poon calls for help. They leave him in the water. Two hours later, he sees a second raft. There's nobody on it. He swims for it, and climbs on. Far away, the five men are waving at him to come over. But the rafts drift apart. Those five were never found.",
+   "visual": "the ship",
+   "seconds": 82.5,
+   "shots": [
+    {
+     "scene": "his_name",
+     "text": "His name is Poon Lim. He's twenty-four, and he comes from Hainan, an island in the south of China.",
+     "mood": "calm",
+     "pause": 0.3,
+     "sounds": []
+    },
+    {
+     "scene": "steward",
+     "text": "He's a steward on a British cargo ship, the Benlomond. He looks after meals and cabins.",
+     "mood": "neutral",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "steps",
+       1,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "ship_alone",
+     "text": "The ship is crossing the Atlantic with no warships beside it. And in 1942, there's something under this water.",
+     "mood": "serious",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "torpedoes",
+     "text": "November twenty-third, just before noon. Two torpedoes.",
+     "mood": "dramatic",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "boom",
+       3.2,
+       -8
+      ]
+     ]
+    },
+    {
+     "scene": "off_the_deck",
+     "text": "He grabs his life jacket and runs to the lifeboat. He never gets in. The sea washes him off the deck.",
+     "mood": "dramatic",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "steps",
+       0.4,
+       -12
+      ],
+      [
+       "waves",
+       0,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "two_minutes",
+     "text": "In about two minutes, the whole ship is gone. And it pulls him down.",
+     "mood": "dramatic",
+     "pause": 1.0,
+     "sounds": [
+      [
+       "boom",
+       1.2,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "a_plank",
+     "text": "When he comes up, only a few planks are left. He holds on to one. He can swim just a little.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -14
+      ]
+     ]
+    },
+    {
+     "scene": "submarine",
+     "text": "Then the submarine comes up. The crew questions five men on another raft. Poon calls for help. They leave him in the water.",
+     "mood": "serious",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "empty_raft",
+     "text": "Two hours later, he sees a second raft. There's nobody on it. He swims for it, and climbs on.",
+     "mood": "neutral",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "five_men",
+     "text": "Far away, the five men are waving at him to come over. But the rafts drift apart. Those five were never found.",
+     "mood": "sad",
+     "pause": 1.2,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -18
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 2,
+   "narration": "So now it's him, and what's on the raft. Six boxes of hard biscuits. Ten cans of dried meat. Some chocolate. Five cans of milk. And ten gallons of water. Over fifty days, that's less than a liter a day. Under the sun at the equator. There's a flashlight, a rope, and two smoke pots, to call a ship. He ties himself to the raft, by the wrist. If he falls in, it's his only way back. About a week goes by. And then, there's a ship. He lights the smoke pots. The ship comes closer. Now it's a mile away. They must have seen him. And it turns away. Why? Maybe they thought he was Japanese. Maybe they thought he was a trap. There were rumors that submarines used a man on a raft as bait. He picks an answer he can live with. It's war. Nobody can risk a ship for one stranger. That's how I tried to think, he said, to keep from feeling too disappointed. But if nobody stops for him, he has to stay alive until the sea carries him to land. And that could take much longer than fifty days.",
+   "visual": "fifty days",
+   "seconds": 89.1,
+   "shots": [
+    {
+     "scene": "what_he_has",
+     "text": "So now it's him, and what's on the raft. Six boxes of hard biscuits. Ten cans of dried meat. Some chocolate. Five cans of milk.",
+     "mood": "neutral",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "the_water",
+     "text": "And ten gallons of water. Over fifty days, that's less than a liter a day. Under the sun at the equator.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "to_signal",
+     "text": "There's a flashlight, a rope, and two smoke pots, to call a ship.",
+     "mood": "curious",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "rope_on_wrist",
+     "text": "He ties himself to the raft, by the wrist. If he falls in, it's his only way back.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "a_ship",
+     "text": "About a week goes by. And then, there's a ship.",
+     "mood": "surprised",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "smoke_pots",
+     "text": "He lights the smoke pots. The ship comes closer. Now it's a mile away. They must have seen him.",
+     "mood": "excited",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "fire",
+       0.5,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "turns_away",
+     "text": "And it turns away.",
+     "mood": "sad",
+     "pause": 1.6,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "why_leave",
+     "text": "Why? Maybe they thought he was Japanese. Maybe they thought he was a trap. There were rumors that submarines used a man on a raft as bait.",
+     "mood": "curious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "kind_answer",
+     "text": "He picks an answer he can live with. It's war. Nobody can risk a ship for one stranger. That's how I tried to think, he said, to keep from feeling too disappointed.",
+     "mood": "calm",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "new_plan",
+     "text": "But if nobody stops for him, he has to stay alive until the sea carries him to land. And that could take much longer than fifty days.",
+     "mood": "serious",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 3,
+   "narration": "I had so much time, he said, to think about what to do when the food was gone. So he doesn't wait for that day. He takes the flashlight apart, and pulls out the spring. And he bends it into a hook. He picks a rope apart, to make a fishing line. He crushes a biscuit, to make bait. Something bites. It's small. But he doesn't want a small fish. He wants what eats it. So the small fish goes on the hook. And he pulls up quite a few that weigh twenty pounds. He needs a knife. So he makes one, out of a meat can. He cuts the fish into strips, and hangs them in the sun to dry. And that brings visitors. Seagulls. They come in the evening, and land on his raft. He catches those, too. He ties the canvas over four poles, with one side lower than the other. When it rains, the roof fills his can. He's a steward. And out here, he has made himself a kitchen.",
+   "visual": "the kitchen",
+   "seconds": 77.8,
+   "shots": [
+    {
+     "scene": "time_to_think",
+     "text": "I had so much time, he said, to think about what to do when the food was gone.",
+     "mood": "calm",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "the_spring",
+     "text": "So he doesn't wait for that day. He takes the flashlight apart, and pulls out the spring. And he bends it into a hook.",
+     "mood": "curious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "crack",
+       2.9,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "rope_to_line",
+     "text": "He picks a rope apart, to make a fishing line. He crushes a biscuit, to make bait.",
+     "mood": "neutral",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "first_fish",
+     "text": "Something bites. It's small. But he doesn't want a small fish. He wants what eats it.",
+     "mood": "excited",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "twenty_pounds",
+     "text": "So the small fish goes on the hook. And he pulls up quite a few that weigh twenty pounds.",
+     "mood": "excited",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "can_knife",
+     "text": "He needs a knife. So he makes one, out of a meat can.",
+     "mood": "curious",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "crack",
+       1.8,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "strips",
+     "text": "He cuts the fish into strips, and hangs them in the sun to dry. And that brings visitors.",
+     "mood": "neutral",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "gulls",
+     "text": "Seagulls. They come in the evening, and land on his raft. He catches those, too.",
+     "mood": "happy",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "rain_roof",
+     "text": "He ties the canvas over four poles, with one side lower than the other. When it rains, the roof fills his can.",
+     "mood": "calm",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "rain",
+       0,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "his_kitchen",
+     "text": "He's a steward. And out here, he has made himself a kitchen.",
+     "mood": "happy",
+     "pause": 0.8,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 4,
+   "narration": "Around day fifty, the food from the ship is gone. Then the water runs out, too. He has a roof that catches rain. But it doesn't rain. One day without a drink. Two. Three. Four. Five. There's water everywhere. And if he drinks it, it will kill him faster. Then, finally, rain. He catches it in the cover of his life jacket. And he drinks. But the fish he hangs up are dripping into the sea. And something has smelled them. Sharks. They circle the raft. Sometimes they hit it from below. There's one plank between them and him. He could pull in his feet, and wait. Instead, he digs a nail out of the raft, and makes a bigger hook. He braids his line double. He wraps his hands in canvas. He puts a piece of seagull on the nail. The shark takes it. And he pulls it up, onto the raft. Eight feet of wood. One man. One live shark. It comes at him. He grabs the water can, and hits it, until it stops moving. It hasn't rained again, so he drinks its blood. Then he dries the fins in the sun. Back home on Hainan, that's a delicacy.",
+   "visual": "zero",
+   "seconds": 93.5,
+   "shots": [
+    {
+     "scene": "last_biscuit",
+     "text": "Around day fifty, the food from the ship is gone.",
+     "mood": "serious",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "tank_empty",
+     "text": "Then the water runs out, too. He has a roof that catches rain. But it doesn't rain.",
+     "mood": "serious",
+     "pause": 0.6,
+     "sounds": []
+    },
+    {
+     "scene": "five_days",
+     "text": "One day without a drink. Two. Three. Four. Five.",
+     "mood": "sad",
+     "pause": 1.4,
+     "sounds": [
+      [
+       "heart",
+       0,
+       -14
+      ]
+     ]
+    },
+    {
+     "scene": "salt_water",
+     "text": "There's water everywhere. And if he drinks it, it will kill him faster.",
+     "mood": "serious",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "rain_comes",
+     "text": "Then, finally, rain. He catches it in the cover of his life jacket. And he drinks.",
+     "mood": "excited",
+     "pause": 0.7,
+     "sounds": [
+      [
+       "rain",
+       0.6,
+       -14
+      ],
+      [
+       "thunder",
+       0.2,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "fin",
+     "text": "But the fish he hangs up are dripping into the sea. And something has smelled them.",
+     "mood": "dramatic",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ],
+      [
+       "heart",
+       1,
+       -13
+      ]
+     ]
+    },
+    {
+     "scene": "sharks_ram",
+     "text": "Sharks. They circle the raft. Sometimes they hit it from below. There's one plank between them and him.",
+     "mood": "dramatic",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "boom",
+       2.6,
+       -14
+      ]
+     ]
+    },
+    {
+     "scene": "the_nail",
+     "text": "He could pull in his feet, and wait. Instead, he digs a nail out of the raft, and makes a bigger hook.",
+     "mood": "curious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "crack",
+       3.6,
+       -14
+      ]
+     ]
+    },
+    {
+     "scene": "wraps_hands",
+     "text": "He braids his line double. He wraps his hands in canvas. He puts a piece of seagull on the nail.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "shark_aboard",
+     "text": "The shark takes it. And he pulls it up, onto the raft. Eight feet of wood. One man. One live shark.",
+     "mood": "dramatic",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "the_fight",
+     "text": "It comes at him. He grabs the water can, and hits it, until it stops moving.",
+     "mood": "dramatic",
+     "pause": 0.8,
+     "sounds": [
+      [
+       "boom",
+       2.6,
+       -10
+      ],
+      [
+       "boom",
+       3.5,
+       -10
+      ]
+     ]
+    },
+    {
+     "scene": "shark_fins",
+     "text": "It hasn't rained again, so he drinks its blood. Then he dries the fins in the sun. Back home on Hainan, that's a delicacy.",
+     "mood": "calm",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -24
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 5,
+   "narration": "At first, he counts the days with knots in a rope. Then he gives up on days, and counts full moons. To keep his mind busy, he goes home. In his head, he's a boy on Hainan again. He thinks of his parents. He makes plans. One account says that the man who could barely swim now swims twice a day, to stay strong. And each day, he tells himself the same thing. Maybe today, someone will see me. Around day one hundred, he looks up. Six planes. He signals. And one of them drops out of the line, and comes down to look. A hundred days. And somebody has finally seen him. One account says a plane dropped a marker in the water, and reported him. So now, somebody knows where he is. And then the storm comes. There's nothing to do but hold on. When it's over, there's no marker. There's no plane. And nobody knows where he is. I was disappointed, of course, he said. But what could I do?",
+   "visual": "one hundred days",
+   "seconds": 82.9,
+   "shots": [
+    {
+     "scene": "knots_moons",
+     "text": "At first, he counts the days with knots in a rope. Then he gives up on days, and counts full moons.",
+     "mood": "calm",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "hainan",
+     "text": "To keep his mind busy, he goes home. In his head, he's a boy on Hainan again. He thinks of his parents. He makes plans.",
+     "mood": "calm",
+     "pause": 0.5,
+     "sounds": []
+    },
+    {
+     "scene": "he_swims",
+     "text": "One account says that the man who could barely swim now swims twice a day, to stay strong.",
+     "mood": "happy",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "maybe_today",
+     "text": "And each day, he tells himself the same thing. Maybe today, someone will see me.",
+     "mood": "calm",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "six_planes",
+     "text": "Around day one hundred, he looks up. Six planes.",
+     "mood": "surprised",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "one_comes_down",
+     "text": "He signals. And one of them drops out of the line, and comes down to look.",
+     "mood": "excited",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "seen",
+     "text": "A hundred days. And somebody has finally seen him.",
+     "mood": "happy",
+     "pause": 0.9,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "marker",
+     "text": "One account says a plane dropped a marker in the water, and reported him. So now, somebody knows where he is.",
+     "mood": "curious",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "storm",
+     "text": "And then the storm comes.",
+     "mood": "dramatic",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "thunder",
+       0.6,
+       -10
+      ],
+      [
+       "wind",
+       0,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "big_wave",
+     "text": "There's nothing to do but hold on.",
+     "mood": "dramatic",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -8
+      ],
+      [
+       "wind",
+       0,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "nothing_left",
+     "text": "When it's over, there's no marker. There's no plane. And nobody knows where he is.",
+     "mood": "sad",
+     "pause": 2.4,
+     "sounds": []
+    },
+    {
+     "scene": "what_could_i_do",
+     "text": "I was disappointed, of course, he said. But what could I do?",
+     "mood": "sad",
+     "pause": 1.4,
+     "sounds": []
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "narration": "Then, by April, he notices something. The water isn't deep blue any more. He has drifted about seven hundred and fifty miles. And off this coast, the Amazon pours so much mud into the sea that you can see it from space. It's land. April fifth, 1943. A small fishing boat. He's been here before. A ship. A plane. He waves his shirt. He jumps up and down. And this one turns toward him. It's a Brazilian family, he remembered. They speak Portuguese. He speaks Chinese. But they look at the raft, and they understand. They take care of him for three days, until they reach the shore. He's lost twenty pounds. And he walks off that boat on his own feet. He gives the British consul his name, and the name of his ship. The consul checks. There were more than fifty people on the Benlomond. He's the only one left.",
+   "visual": "the colour of the water",
+   "seconds": 70.7,
+   "shots": [
+    {
+     "scene": "water_changes",
+     "text": "Then, by April, he notices something. The water isn't deep blue any more.",
+     "mood": "curious",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "amazon",
+     "text": "He has drifted about seven hundred and fifty miles. And off this coast, the Amazon pours so much mud into the sea that you can see it from space. It's land.",
+     "mood": "surprised",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "small_boat",
+     "text": "April fifth, 1943. A small fishing boat.",
+     "mood": "surprised",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "waves_shirt",
+     "text": "He's been here before. A ship. A plane. He waves his shirt. He jumps up and down.",
+     "mood": "excited",
+     "pause": 0.7,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -18
+      ],
+      [
+       "heart",
+       0,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "turns_around",
+     "text": "And this one turns toward him.",
+     "mood": "happy",
+     "pause": 1.3,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "the_family",
+     "text": "It's a Brazilian family, he remembered. They speak Portuguese. He speaks Chinese. But they look at the raft, and they understand.",
+     "mood": "happy",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "three_days",
+     "text": "They take care of him for three days, until they reach the shore. He's lost twenty pounds. And he walks off that boat on his own feet.",
+     "mood": "calm",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "steps",
+       7,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "the_consul",
+     "text": "He gives the British consul his name, and the name of his ship. The consul checks. There were more than fifty people on the Benlomond. He's the only one left.",
+     "mood": "sad",
+     "pause": 1.4,
+     "sounds": []
+    }
+   ]
+  },
+  {
+   "beat": 7,
+   "narration": "The king gave him a medal. And the American navy asked him to show them how he did it. There's a photograph. He's teaching an admiral to turn a flashlight spring into a fish hook. He wanted to live in America. But the law let in only about a hundred and five Chinese people a year. It took a special bill, signed by the president. After the war, he went back to sea. He worked on ships until 1983. They told him that nobody had ever lasted that long on a raft. I hope, he said, no one will ever have to break that record. In 1978, somebody asked him our question. After your food was used up, how did you survive? By planning ahead, he said. He broke that flashlight while he still had biscuits. He was ready for day fifty-one before it came. And every single day, he told himself the same thing. Maybe today.",
+   "visual": "what he said",
+   "seconds": 71.3,
+   "shots": [
+    {
+     "scene": "the_admiral",
+     "text": "The king gave him a medal. And the American navy asked him to show them how he did it. There's a photograph. He's teaching an admiral to turn a flashlight spring into a fish hook.",
+     "mood": "happy",
+     "pause": 0.4,
+     "sounds": []
+    },
+    {
+     "scene": "the_quota",
+     "text": "He wanted to live in America. But the law let in only about a hundred and five Chinese people a year. It took a special bill, signed by the president.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "pencil-writing-paper",
+       6,
+       -14
+      ]
+     ]
+    },
+    {
+     "scene": "back_to_sea",
+     "text": "After the war, he went back to sea. He worked on ships until 1983.",
+     "mood": "calm",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "the_record",
+     "text": "They told him that nobody had ever lasted that long on a raft. I hope, he said, no one will ever have to break that record.",
+     "mood": "calm",
+     "pause": 0.7,
+     "sounds": []
+    },
+    {
+     "scene": "they_asked",
+     "text": "In 1978, somebody asked him our question. After your food was used up, how did you survive?",
+     "mood": "curious",
+     "pause": 0.8,
+     "sounds": []
+    },
+    {
+     "scene": "planning_ahead",
+     "text": "By planning ahead, he said. He broke that flashlight while he still had biscuits. He was ready for day fifty-one before it came.",
+     "mood": "calm",
+     "pause": 0.6,
+     "sounds": []
+    },
+    {
+     "scene": "last_morning",
+     "text": "And every single day, he told himself the same thing.",
+     "mood": "calm",
+     "pause": 0.8,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "maybe",
+     "text": "Maybe today.",
+     "mood": "calm",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "description": "In November 1942 a German submarine sank the British cargo ship Benlomond, and the steward Poon Lim, who could barely swim, reached an empty life raft with food for about fifty days. He was alone on it for one hundred and thirty-three.\n\nSome details differ between sources: the length of his hospital stay, how many people were on the ship, who was in the boat that found him, and whether the ship that passed him thought he was an enemy. His own words come from his 1978 interview with the Chinese Historical Society of Southern California.\n\nSources:\nhttps://gumsaanjournal.com/vol2-1978-walter-uriah-lim-lim-poon/faith-hope-and-survival/\nhttps://seamenschurch-archives.org/sci/archive/files/8c9f70763cade32b3decdfac984a22ee.pdf\nhttps://www.guinnessworldrecords.com/world-records/longest-time-adrift-at-sea-alone\nhttps://en.wikipedia.org/wiki/Poon_Lim\nhttps://www.chillify.net/curiosities/poon-lim-133-days-raft/\nhttps://www.todayifoundout.com/index.php/2014/12/man-raft-story-poon-lim/\nhttps://maritimequest.com/daily_event_archive/2006/nov/23_poon_lim.htm",
+ "tags": [
+  "Poon Lim",
+  "life raft",
+  "survival story",
+  "lost at sea",
+  "Benlomond",
+  "true story",
+  "World War II",
+  "Atlantic Ocean"
+ ],
+ "hashtags": [
+  "#survival",
+  "#truestory",
+  "#history"
+ ],
+ "thumbnail_text": "133 DAYS ALONE",
+ "handwritten": true,
+ "word_count": 1291,
+ "gate": {
+  "passed": true
+ }
+}
