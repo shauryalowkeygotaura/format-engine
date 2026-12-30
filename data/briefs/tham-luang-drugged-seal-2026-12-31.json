@@ -1,0 +1,1129 @@
+{
+ "title": "Could a Drugged Seal Save 12 Boys From a Flooded Cave?",
+ "alt_titles": [
+  "Who Ties Up a Sleeping Boy and Pushes Him Underwater to Save Him?",
+  "Is It Possible to Sleep Through a 3-Hour Cave Dive and Wake Up?",
+  "Is a Pink Toy Mask Enough to Get a Boy Out of a Flooded Cave?"
+ ],
+ "topic": "Dr Richard Harris and the Tham Luang cave rescue, Thailand, 2018",
+ "format_slug": "engineering-failures",
+ "story": "tham_luang",
+ "look": "pixel",
+ "shape": "the-rescuer",
+ "music": [
+  [
+   -1,
+   "dread",
+   0
+  ],
+  [
+   -1,
+   "investigations",
+   2
+  ],
+  [
+   -1,
+   "dread",
+   3
+  ],
+  [
+   0,
+   "elevator",
+   0
+  ],
+  [
+   0,
+   "anxious",
+   2
+  ],
+  [
+   0,
+   "scheming",
+   4
+  ],
+  [
+   1,
+   "elevator",
+   0
+  ],
+  [
+   1,
+   "dread",
+   1
+  ],
+  [
+   1,
+   "grief",
+   3
+  ],
+  [
+   1,
+   "investigations",
+   4
+  ],
+  [
+   2,
+   "investigations",
+   0
+  ],
+  [
+   2,
+   "anxious",
+   2
+  ],
+  [
+   2,
+   "dread",
+   3
+  ],
+  [
+   2,
+   "grief",
+   5
+  ],
+  [
+   3,
+   "dread",
+   0
+  ],
+  [
+   3,
+   "investigations",
+   1
+  ],
+  [
+   3,
+   "scheming",
+   3
+  ],
+  [
+   3,
+   "grief",
+   8
+  ],
+  [
+   4,
+   "scheming",
+   0
+  ],
+  [
+   4,
+   "anxious",
+   1
+  ],
+  [
+   4,
+   "silence",
+   3
+  ],
+  [
+   4,
+   "dread",
+   4
+  ],
+  [
+   4,
+   "grief",
+   7
+  ],
+  [
+   4,
+   "investigations",
+   8
+  ],
+  [
+   4,
+   "grief",
+   10
+  ],
+  [
+   5,
+   "dread",
+   0
+  ],
+  [
+   5,
+   "scheming",
+   1
+  ],
+  [
+   5,
+   "anxious",
+   2
+  ],
+  [
+   5,
+   "investigations",
+   5
+  ],
+  [
+   5,
+   "anxious",
+   6
+  ],
+  [
+   5,
+   "grief",
+   7
+  ],
+  [
+   6,
+   "dread",
+   0
+  ],
+  [
+   6,
+   "anxious",
+   3
+  ],
+  [
+   6,
+   "silence",
+   6
+  ],
+  [
+   7,
+   "dread",
+   0
+  ],
+  [
+   7,
+   "silence",
+   1
+  ],
+  [
+   7,
+   "scheming",
+   2
+  ],
+  [
+   7,
+   "anxious",
+   4
+  ],
+  [
+   7,
+   "elevator",
+   5
+  ],
+  [
+   7,
+   "grief",
+   6
+  ],
+  [
+   7,
+   "investigations",
+   8
+  ],
+  [
+   7,
+   "grief",
+   9
+  ]
+ ],
+ "outro": 5,
+ "hook": "Thailand, 2018. A mile and a half inside a flooded cave, a doctor puts a boy to sleep. He ties the boy's hands behind his back. Then he pushes his face under the water. He knows of nobody who has ever tried this. The closest thing he has to proof is a seal. There are thirteen people to get out like this. He expects the first two to drown. So why is he doing it? And how many of them wake up?",
+ "hook_shots": [
+  {
+   "scene": "asleep_on_lap",
+   "text": "Thailand, 2018. A mile and a half inside a flooded cave, a doctor puts a boy to sleep.",
+   "mood": "serious",
+   "pause": 0.3,
+   "sounds": [
+    [
+     "waves",
+     0,
+     -24
+    ]
+   ]
+  },
+  {
+   "scene": "ties_hands",
+   "text": "He ties the boy's hands behind his back. Then he pushes his face under the water.",
+   "mood": "dramatic",
+   "pause": 0.6,
+   "sounds": [
+    [
+     "waves",
+     2.6,
+     -14
+    ],
+    [
+     "heart",
+     0,
+     -16
+    ]
+   ]
+  },
+  {
+   "scene": "a_seal",
+   "text": "He knows of nobody who has ever tried this. The closest thing he has to proof is a seal.",
+   "mood": "curious",
+   "pause": 0.5,
+   "sounds": [
+    [
+     "waves",
+     0,
+     -18
+    ]
+   ]
+  },
+  {
+   "scene": "thirteen",
+   "text": "There are thirteen people to get out like this. He expects the first two to drown. So why is he doing it? And how many of them wake up?",
+   "mood": "dramatic",
+   "pause": 0.9,
+   "sounds": [
+    [
+     "heart",
+     0,
+     -13
+    ]
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "beat": 1,
+   "narration": "His name is Richard Harris. His friends call him Harry. In Adelaide, Australia, he puts people to sleep for surgery. His hobby is diving in flooded caves. Only two people in the world are known to do both. On July fifth, he's at work, when another cave diver sends a message. What do you think about sedating the children to bring them out? Harry says it's the most outrageous idea he's ever heard. He can think of a hundred reasons why it would kill them. But he gives up his holiday, and gets on a plane. Maybe he can at least be their doctor.",
+   "visual": "Harry",
+   "seconds": 46.5,
+   "shots": [
+    {
+     "scene": "the_doctor",
+     "text": "His name is Richard Harris. His friends call him Harry. In Adelaide, Australia, he puts people to sleep for surgery.",
+     "mood": "calm",
+     "pause": 0.3,
+     "sounds": []
+    },
+    {
+     "scene": "the_hobby",
+     "text": "His hobby is diving in flooded caves. Only two people in the world are known to do both.",
+     "mood": "curious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "the_message",
+     "text": "On July fifth, he's at work, when another cave diver sends a message. What do you think about sedating the children to bring them out?",
+     "mood": "serious",
+     "pause": 0.5,
+     "sounds": []
+    },
+    {
+     "scene": "hundred_reasons",
+     "text": "Harry says it's the most outrageous idea he's ever heard. He can think of a hundred reasons why it would kill them.",
+     "mood": "dramatic",
+     "pause": 0.4,
+     "sounds": []
+    },
+    {
+     "scene": "gets_on_plane",
+     "text": "But he gives up his holiday, and gets on a plane. Maybe he can at least be their doctor.",
+     "mood": "neutral",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -24
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 2,
+   "narration": "The children are a football team. Twelve boys, eleven to sixteen. After practice, on June twenty-third, they went into a cave with their coach. They wanted to stay an hour. But it was raining in the mountains. On the way out, the water had reached the ceiling. The coach tied himself to a rope, and tried to dive out. He ran out of breath, and the boys pulled him back. So they climbed up a bank of mud. And they sat there, in the dark, for nine days. Then two British divers came up, and smelled something. They expected to find bodies. How many are you, one of them called. Thirteen? Brilliant.",
+   "visual": "The team",
+   "seconds": 51.3,
+   "shots": [
+    {
+     "scene": "bikes",
+     "text": "The children are a football team. Twelve boys, eleven to sixteen. After practice, on June twenty-third, they went into a cave with their coach.",
+     "mood": "calm",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "steps",
+       1,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "water_ceiling",
+     "text": "They wanted to stay an hour. But it was raining in the mountains. On the way out, the water had reached the ceiling.",
+     "mood": "serious",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "rain",
+       0,
+       -24
+      ],
+      [
+       "waves",
+       3,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "coach_rope",
+     "text": "The coach tied himself to a rope, and tried to dive out. He ran out of breath, and the boys pulled him back.",
+     "mood": "dramatic",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -14
+      ]
+     ]
+    },
+    {
+     "scene": "mud_bank",
+     "text": "So they climbed up a bank of mud. And they sat there, in the dark, for nine days.",
+     "mood": "sad",
+     "pause": 1.0,
+     "sounds": []
+    },
+    {
+     "scene": "they_smell",
+     "text": "Then two British divers came up, and smelled something. They expected to find bodies.",
+     "mood": "serious",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "brilliant",
+     "text": "How many are you, one of them called. Thirteen? Brilliant.",
+     "mood": "happy",
+     "pause": 0.8,
+     "sounds": []
+    }
+   ]
+  },
+  {
+   "beat": 3,
+   "narration": "But found isn't the same as saved. It would take about seven months for the water to go down. And the air was going bad. Twenty-one percent oxygen is normal. In there, it was down to fifteen. Could they swim out? None of them had ever dived. And at the tightest spot, the way out was fifteen inches by twenty-eight. Some workers had been trapped, too. Divers brought them out. They were underwater for forty-five seconds, and they nearly drowned. The boys would need three hours. If one of them panics, he can drown himself, and the diver who's holding him. And the day Harry lands, a rescuer is already dead. Saman Kunan, a former Navy SEAL. He was taking air tanks into the cave.",
+   "visual": "No way out",
+   "seconds": 56.8,
+   "shots": [
+    {
+     "scene": "seven_months",
+     "text": "But found isn't the same as saved. It would take about seven months for the water to go down.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "rain",
+       0,
+       -18
+      ],
+      [
+       "thunder",
+       0.5,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "bad_air",
+     "text": "And the air was going bad. Twenty-one percent oxygen is normal. In there, it was down to fifteen.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": []
+    },
+    {
+     "scene": "tight_gap",
+     "text": "Could they swim out? None of them had ever dived. And at the tightest spot, the way out was fifteen inches by twenty-eight.",
+     "mood": "curious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "pump_men",
+     "text": "Some workers had been trapped, too. Divers brought them out. They were underwater for forty-five seconds, and they nearly drowned.",
+     "mood": "dramatic",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "three_hours",
+     "text": "The boys would need three hours. If one of them panics, he can drown himself, and the diver who's holding him.",
+     "mood": "serious",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "heart",
+       3,
+       -14
+      ]
+     ]
+    },
+    {
+     "scene": "saman",
+     "text": "And the day Harry lands, a rescuer is already dead. Saman Kunan, a former Navy SEAL. He was taking air tanks into the cave.",
+     "mood": "sad",
+     "pause": 1.4,
+     "sounds": []
+    }
+   ]
+  },
+  {
+   "beat": 4,
+   "narration": "The next day, Harry goes in himself. There's nothing to see, so he keeps his eyes closed, and pulls himself along a rope, hand over hand. And there they are. Thin, cold, some of them coughing. They eat the food he'd packed for himself. Harry has two choices. He can fly home, and in two or three weeks, they'll be dead. Or he can try something he doesn't believe in. Then a friend tells him a story. He once worked on an island near Antarctica, putting seals to sleep for scientists. With a drug called ketamine. One day, a seal got the needle, and escaped into the sea before it fell asleep. Later, they saw it swimming around, full of the drug, with its nose out of the water. Still breathing. That was the closest thing to proof that Harry could find. One seal. A Thai doctor reads the plan to the boys. They nod. A few of them put their thumbs up. I left feeling, he said, that I was the only person in the room who genuinely still believed that this had no chance of success.",
+   "visual": "One seal",
+   "seconds": 84.9,
+   "shots": [
+    {
+     "scene": "hand_over_hand",
+     "text": "The next day, Harry goes in himself. There's nothing to see, so he keeps his eyes closed, and pulls himself along a rope, hand over hand.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "the_team",
+     "text": "And there they are. Thin, cold, some of them coughing. They eat the food he'd packed for himself.",
+     "mood": "calm",
+     "pause": 0.5,
+     "sounds": []
+    },
+    {
+     "scene": "two_choices",
+     "text": "Harry has two choices. He can fly home, and in two or three weeks, they'll be dead. Or he can try something he doesn't believe in.",
+     "mood": "serious",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "rain",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "seal_doctor",
+     "text": "Then a friend tells him a story. He once worked on an island near Antarctica, putting seals to sleep for scientists. With a drug called ketamine.",
+     "mood": "neutral",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "seal_escapes",
+     "text": "One day, a seal got the needle, and escaped into the sea before it fell asleep.",
+     "mood": "surprised",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       1.6,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "seal_breathes",
+     "text": "Later, they saw it swimming around, full of the drug, with its nose out of the water. Still breathing.",
+     "mood": "happy",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "one_seal",
+     "text": "That was the closest thing to proof that Harry could find. One seal.",
+     "mood": "serious",
+     "pause": 0.8,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "thumbs_up",
+     "text": "A Thai doctor reads the plan to the boys. They nod. A few of them put their thumbs up.",
+     "mood": "calm",
+     "pause": 0.4,
+     "sounds": []
+    },
+    {
+     "scene": "only_one",
+     "text": "I left feeling, he said, that I was the only person in the room who genuinely still believed that this had no chance of success.",
+     "mood": "sad",
+     "pause": 0.9,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -24
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 5,
+   "narration": "July eighth. The drug lasts an hour, at most. So on the way out, the divers have to inject the boys again. They practice once. On a water bottle. The first boy walks down the mud, and sits on Harry's lap. He gets a needle in each leg, right through his wetsuit. He doesn't make a sound. Five minutes later, he's asleep. They strap a mask over his face. Harry ties his hands, so he can't fight the diver if he wakes up. And then he pushes him under. It felt, he said, almost like drowning kittens. He watches the mask. Bubbles mean the boy is breathing. Then a diver takes him, and they're gone. It's so dark that the diver can't see the boy's face. So he pulls him in close, and lets his own head hit the rock first. On the way, the boy starts to wake up. The diver is up to his neck in water, grabbing for syringes that float away. With one hand. Harry sees none of this. If the first ones die, he has told the others, I don't think I can keep doing this. Then a diver swims back. The boy made it through the first dive. So Harry gets the next needle ready. That night, he comes out of the cave, and somebody tells him. Four out of four. All alive. And now he's more afraid than before. He hears the rain on the hotel roof. Surely, he thinks, tomorrow they'll all die.",
+   "visual": "The first boy",
+   "seconds": 113.7,
+   "shots": [
+    {
+     "scene": "water_bottle",
+     "text": "July eighth. The drug lasts an hour, at most. So on the way out, the divers have to inject the boys again. They practice once. On a water bottle.",
+     "mood": "curious",
+     "pause": 0.4,
+     "sounds": []
+    },
+    {
+     "scene": "on_his_lap",
+     "text": "The first boy walks down the mud, and sits on Harry's lap. He gets a needle in each leg, right through his wetsuit. He doesn't make a sound.",
+     "mood": "serious",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "heart",
+       2,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "mask_tied",
+     "text": "Five minutes later, he's asleep. They strap a mask over his face. Harry ties his hands, so he can't fight the diver if he wakes up.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "heart",
+       0,
+       -15
+      ]
+     ]
+    },
+    {
+     "scene": "face_in_water",
+     "text": "And then he pushes him under. It felt, he said, almost like drowning kittens.",
+     "mood": "dramatic",
+     "pause": 1.3,
+     "sounds": [
+      [
+       "waves",
+       0.6,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "bubbles",
+     "text": "He watches the mask. Bubbles mean the boy is breathing. Then a diver takes him, and they're gone.",
+     "mood": "serious",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ],
+      [
+       "heart",
+       1,
+       -14
+      ]
+     ]
+    },
+    {
+     "scene": "head_first",
+     "text": "It's so dark that the diver can't see the boy's face. So he pulls him in close, and lets his own head hit the rock first.",
+     "mood": "dramatic",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "boom",
+       4.4,
+       -14
+      ],
+      [
+       "boom",
+       6.2,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "syringes",
+     "text": "On the way, the boy starts to wake up. The diver is up to his neck in water, grabbing for syringes that float away. With one hand.",
+     "mood": "dramatic",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "if_they_die",
+     "text": "Harry sees none of this. If the first ones die, he has told the others, I don't think I can keep doing this.",
+     "mood": "sad",
+     "pause": 0.8,
+     "sounds": []
+    },
+    {
+     "scene": "next_needle",
+     "text": "Then a diver swims back. The boy made it through the first dive. So Harry gets the next needle ready.",
+     "mood": "calm",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "four_of_four",
+     "text": "That night, he comes out of the cave, and somebody tells him. Four out of four. All alive.",
+     "mood": "happy",
+     "pause": 0.7,
+     "sounds": []
+    },
+    {
+     "scene": "rain_on_roof",
+     "text": "And now he's more afraid than before. He hears the rain on the hotel roof. Surely, he thinks, tomorrow they'll all die.",
+     "mood": "sad",
+     "pause": 1.0,
+     "sounds": [
+      [
+       "rain",
+       0,
+       -15
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "narration": "On one trip, a boy stops breathing. Harry is about to breathe into his mouth. He pulls on the boy's jaw. And the boy takes a breath. The second day goes well. Four more boys. That makes eight. Day three. It's been raining again. Five people are left. And there are four good masks. Harry thinks the small boys have all gone. Then the last one comes down the mud. Sixty-four pounds. The smallest of all. He's asleep before they try the spare mask. It's so big that you could put your hand in beside his face. The only other one is small, soft, and pink. It looked, Harry said, like a toy. They try for half an hour to make it fit. They could wake him up, and come back tomorrow. If there is a tomorrow. They risk it. Harry swims out after them. He really thinks that this one will end in disaster.",
+   "visual": "The pink mask",
+   "seconds": 70.4,
+   "shots": [
+    {
+     "scene": "not_breathing",
+     "text": "On one trip, a boy stops breathing. Harry is about to breathe into his mouth. He pulls on the boy's jaw. And the boy takes a breath.",
+     "mood": "dramatic",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "heart",
+       0,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "eight_out",
+     "text": "The second day goes well. Four more boys. That makes eight.",
+     "mood": "happy",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "steps",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "four_masks",
+     "text": "Day three. It's been raining again. Five people are left. And there are four good masks.",
+     "mood": "curious",
+     "pause": 0.6,
+     "sounds": []
+    },
+    {
+     "scene": "smallest",
+     "text": "Harry thinks the small boys have all gone. Then the last one comes down the mud. Sixty-four pounds. The smallest of all.",
+     "mood": "surprised",
+     "pause": 0.5,
+     "sounds": []
+    },
+    {
+     "scene": "big_mask",
+     "text": "He's asleep before they try the spare mask. It's so big that you could put your hand in beside his face.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": []
+    },
+    {
+     "scene": "pink_mask",
+     "text": "The only other one is small, soft, and pink. It looked, Harry said, like a toy.",
+     "mood": "curious",
+     "pause": 0.5,
+     "sounds": []
+    },
+    {
+     "scene": "half_hour",
+     "text": "They try for half an hour to make it fit. They could wake him up, and come back tomorrow. If there is a tomorrow. They risk it.",
+     "mood": "serious",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "heart",
+       2,
+       -15
+      ]
+     ]
+    },
+    {
+     "scene": "swims_after",
+     "text": "Harry swims out after them. He really thinks that this one will end in disaster.",
+     "mood": "sad",
+     "pause": 0.8,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -18
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 7,
+   "narration": "There's one dive left. Then he sees a light, and somebody calls. Harry, is that you? It's Chris Jewell, one of the divers. He's as white as a sheet. And he still has a boy with him. In the black water, Chris had moved the boy from one hand to the other. And he let go of the rope. He couldn't find it again. And now the boy is waking up. Harry gives him more of the drug. You rest, he tells Chris. I'll take him. Harry had said that he wouldn't carry any of the boys. He didn't know this water well enough. Now he has one hand on the rope, and one arm around a sleeping boy. And he can't see either of them. And at exactly the same spot, he loses the rope.",
+   "visual": "The rope",
+   "seconds": 63.4,
+   "shots": [
+    {
+     "scene": "a_light",
+     "text": "There's one dive left. Then he sees a light, and somebody calls. Harry, is that you?",
+     "mood": "curious",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "white_sheet",
+     "text": "It's Chris Jewell, one of the divers. He's as white as a sheet. And he still has a boy with him.",
+     "mood": "serious",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "heart",
+       1,
+       -15
+      ]
+     ]
+    },
+    {
+     "scene": "lost_it",
+     "text": "In the black water, Chris had moved the boy from one hand to the other. And he let go of the rope. He couldn't find it again.",
+     "mood": "dramatic",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "ill_take_him",
+     "text": "And now the boy is waking up. Harry gives him more of the drug. You rest, he tells Chris. I'll take him.",
+     "mood": "serious",
+     "pause": 0.5,
+     "sounds": []
+    },
+    {
+     "scene": "not_his_job",
+     "text": "Harry had said that he wouldn't carry any of the boys. He didn't know this water well enough.",
+     "mood": "serious",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "goes_under",
+     "text": "Now he has one hand on the rope, and one arm around a sleeping boy. And he can't see either of them.",
+     "mood": "dramatic",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -14
+      ]
+     ]
+    },
+    {
+     "scene": "rope_gone",
+     "text": "And at exactly the same spot, he loses the rope.",
+     "mood": "dramatic",
+     "pause": 2.4,
+     "sounds": []
+    }
+   ]
+  },
+  {
+   "beat": 8,
+   "narration": "One minute. He feels along the rock. There's only so much air in the tank. Two minutes. The boy could wake up. Three. And then, it's in his hand. He comes up into the light. People lift the boy out of his arms. Well done, doc, they tell him. They're all out. They're all alive. Even the smallest one, in the pink mask. About three hours later, the main pump failed. More than a hundred people were still inside, running from the water. The next day, Harry went to see his patients. They were so busy eating, they could barely look up. But only hours after the last boy came out, his own father died, back home in Adelaide. And two Thai divers lost their lives. Saman Kunan. And Beirut Pakbara, the next year, from an infection he caught in the rescue. So why did he do it? Because if he did nothing, they would all die. And because once, a seal full of ketamine went into the sea, and kept on breathing. Thirteen people were put to sleep in that cave. And thirteen woke up. They don't remember any of it.",
+   "visual": "Thirteen",
+   "seconds": 91.0,
+   "shots": [
+    {
+     "scene": "three_minutes",
+     "text": "One minute. He feels along the rock. There's only so much air in the tank. Two minutes. The boy could wake up. Three.",
+     "mood": "serious",
+     "pause": 1.4,
+     "sounds": [
+      [
+       "heart",
+       0,
+       -11
+      ]
+     ]
+    },
+    {
+     "scene": "finds_it",
+     "text": "And then, it's in his hand.",
+     "mood": "surprised",
+     "pause": 0.8,
+     "sounds": []
+    },
+    {
+     "scene": "hands_reach",
+     "text": "He comes up into the light. People lift the boy out of his arms.",
+     "mood": "excited",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -14
+      ]
+     ]
+    },
+    {
+     "scene": "all_alive",
+     "text": "Well done, doc, they tell him. They're all out. They're all alive. Even the smallest one, in the pink mask.",
+     "mood": "happy",
+     "pause": 1.0,
+     "sounds": []
+    },
+    {
+     "scene": "pumps_fail",
+     "text": "About three hours later, the main pump failed. More than a hundred people were still inside, running from the water.",
+     "mood": "dramatic",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "boom",
+       1.4,
+       -12
+      ],
+      [
+       "steps",
+       3,
+       -12
+      ],
+      [
+       "waves",
+       2,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "at_hospital",
+     "text": "The next day, Harry went to see his patients. They were so busy eating, they could barely look up.",
+     "mood": "happy",
+     "pause": 0.6,
+     "sounds": []
+    },
+    {
+     "scene": "his_father",
+     "text": "But only hours after the last boy came out, his own father died, back home in Adelaide.",
+     "mood": "sad",
+     "pause": 1.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "two_candles",
+     "text": "And two Thai divers lost their lives. Saman Kunan. And Beirut Pakbara, the next year, from an infection he caught in the rescue.",
+     "mood": "sad",
+     "pause": 1.2,
+     "sounds": []
+    },
+    {
+     "scene": "the_why",
+     "text": "So why did he do it? Because if he did nothing, they would all die. And because once, a seal full of ketamine went into the sea, and kept on breathing.",
+     "mood": "calm",
+     "pause": 0.7,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "thirteen_woke",
+     "text": "Thirteen people were put to sleep in that cave. And thirteen woke up.",
+     "mood": "happy",
+     "pause": 1.1,
+     "sounds": []
+    },
+    {
+     "scene": "no_memory",
+     "text": "They don't remember any of it.",
+     "mood": "calm",
+     "pause": 0.3,
+     "sounds": []
+    }
+   ]
+  }
+ ],
+ "substance": [
+  {
+   "claim": "A colleague of Harris had anaesthetised seals for scientists on Macquarie Island; one escaped before it fell asleep and was later seen swimming with its nose out of the water, still breathing under ketamine. Harris calls it the closest experience they could relate to",
+   "source": "https://anaesthetists.org/Home/Heritage-centre/Collection/Richard-Harris-Tham-Luang-cave-rescue"
+  },
+  {
+   "claim": "No precedent could be found for immersing anaesthetised humans; ketamine keeps people breathing on their own",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7481118/"
+  },
+  {
+   "claim": "Harris expected the first two boys to drown and put their odds at zero; only two cave-diving anaesthesiologists are known in the world; oxygen in the cave had fallen to 15 percent; the boys remember nothing of the trip",
+   "source": "https://www.nationalgeographic.com/adventure/article/thai-rescue-cave-divers"
+  },
+  {
+   "claim": "Asked about sedating the children, Harris called it the most outrageous suggestion he had ever heard; waiting would have taken about seven months; he tied the boys' hands behind their backs",
+   "source": "https://globalnews.ca/news/5332341/thai-cave-rescue-would-fail"
+  },
+  {
+   "claim": "The message of 5 July, the choice between leaving and acting, the note read to the boys, the thumbs up, and 'I was the only person in the room who genuinely still believed that this had no chance of success'",
+   "source": "https://www.backpacker.com/survival/out-alive-podcast/the-thai-cave-rescue/"
+  },
+  {
+   "claim": "Pump workers trapped in the cave nearly drowned after 45 seconds underwater; one boy stopped breathing until Harris pulled on his jaw",
+   "source": "https://deadline.com/2022/01/the-rescue-national-geographic-documentary-subject-dr-richard-harris-interview-news-1234922238/"
+  },
+  {
+   "claim": "The divers practised one injection, into a water bottle; five people were left and only four good masks on day three; the last boy weighed 29 kilos (64 pounds) and wore a pink mask that looked like a toy; Harris lost the line at the same point as Chris Jewell and took about three minutes to find it",
+   "source": "https://anaesthetists.org/Home/Heritage-centre/Collection/Richard-Harris-Tham-Luang-cave-rescue"
+  },
+  {
+   "claim": "Chris Jewell let go of the guideline while moving a boy from his left hand to his right, followed an electrical line and came back into chamber 4; Mallinson let his own head hit the rock to protect the boy",
+   "source": "https://goodmorningamerica.com/news/story/dropped-guideline-ill-fitting-face-mask-final-rescue-56848978"
+  },
+  {
+   "claim": "Mallinson re-sedated the first boy in neck-deep water, one-handed, with syringes floating on the surface",
+   "source": "https://goodmorningamerica.com/news/story/thai-cave-rescuers-sedated-boys-coach-describe-harrowing-56823541"
+  },
+  {
+   "claim": "Twelve boys aged 11 to 16 and their 25-year-old coach entered on 23 June 2018; Saman Kunan died on 6 July; Beirut Pakbara died in December 2019 of an infection from the operation; the narrowest part measured 38 by 72 cm; Harris had diplomatic immunity",
+   "source": "https://en.wikipedia.org/wiki/Tham_Luang_cave_rescue"
+  },
+  {
+   "claim": "About three hours after the rescue the main pump failed with more than 100 workers still inside",
+   "source": "https://www.npr.org/2018/07/11/627916837/pump-fails-at-thai-cave-hours-after-soccer-boys-rescued"
+  },
+  {
+   "claim": "Harris's father died shortly after the last of the 13 was freed",
+   "source": "https://globalnews.ca/news/4324695/thai-cave-rescuer-father-dies"
+  }
+ ],
+ "description": "In July 2018, twelve boys and their football coach were trapped in the flooded Tham Luang cave in Thailand, and the only plan left was to put them to sleep and carry them out underwater. This is the story of Dr Richard Harris, the doctor who held the needle and did not believe it would work.\n\nSome details differ between sources: how far in the boys were (2 to 2.5 kilometers), how long each trip took (about three hours on the first day, faster by the third), and how long Chris Jewell was lost. Harris's words come from his own interviews.\n\nSources:\nhttps://anaesthetists.org/Home/Heritage-centre/Collection/Richard-Harris-Tham-Luang-cave-rescue\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC7481118/\nhttps://www.nationalgeographic.com/adventure/article/thai-rescue-cave-divers\nhttps://globalnews.ca/news/5332341/thai-cave-rescue-would-fail\nhttps://www.backpacker.com/survival/out-alive-podcast/the-thai-cave-rescue/\nhttps://deadline.com/2022/01/the-rescue-national-geographic-documentary-subject-dr-richard-harris-interview-news-1234922238/\nhttps://goodmorningamerica.com/news/story/dropped-guideline-ill-fitting-face-mask-final-rescue-56848978\nhttps://goodmorningamerica.com/news/story/thai-cave-rescuers-sedated-boys-coach-describe-harrowing-56823541\nhttps://en.wikipedia.org/wiki/Tham_Luang_cave_rescue\nhttps://www.npr.org/2018/07/11/627916837/pump-fails-at-thai-cave-hours-after-soccer-boys-rescued\nhttps://globalnews.ca/news/4324695/thai-cave-rescuer-father-dies",
+ "tags": [
+  "Tham Luang",
+  "Thai cave rescue",
+  "Richard Harris",
+  "cave diving",
+  "survival story",
+  "true story",
+  "Wild Boars",
+  "Saman Kunan"
+ ],
+ "hashtags": [
+  "#survival",
+  "#truestory",
+  "#caverescue"
+ ],
+ "thumbnail_text": "HE'S ASLEEP?!",
+ "handwritten": true,
+ "word_count": 1345,
+ "gate": {
+  "passed": true
+ }
+}
