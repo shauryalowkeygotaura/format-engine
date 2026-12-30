@@ -43,7 +43,7 @@ One file, `vtuber-render/scenes/stories/<story>.js`, one scene per shot (at leas
 - The hero looks the same in every scene: put their clothes, hair and skin in one constant and use it in every call to `man` and `face`. Beard, dirt and thinness grow with the days. In every close-up and in `thumb` the collar or neckline is inside the frame, right under the neck: a crop that shows only bare shoulders makes a person look undressed.
 - One object comes back and means something else each time.
 - Keep the subject above y = 900, captions are below it. A scene gets the length of its shot as `draw(t, seconds)`.
-- `thumb`: one face or one tiny figure in a huge place, strong contrast, the `thumbnail_text` drawn big with `text(...)`, readable at the size of a stamp.
+- `thumb`: the most outrageous moment of the story, exaggerated: the threat is enormous and fills half the picture, the person is tiny or upside down or screaming, and one thing looks out of place (a cat facing a polar bear). At most three things in it, bright colours against a dark or opposite one. The `thumbnail_text` fills the left half with `shout("WHO DIES", 50, 130, 196)` from `lib/cast.js`, one word in yellow or red; `arrow(x, y, tx, ty)` points at the strange thing. Copy the size of the thumbs in `ada_blackjack.js` and `poon_lim.js`. Shrink it to 160 pixels wide and look: if you would scroll past, draw it again. No gore, no dead body.
 - Links: `in` flies through an opening, `out` pulls back from one, `with` follows one thing both scenes have. Pick something that makes sense for the line. Coordinates are screen pixels at the join.
 
 ## 4. The brief
@@ -51,7 +51,10 @@ One file, `vtuber-render/scenes/stories/<story>.js`, one scene per shot (at leas
 - `mood` on every shot: neutral, serious, dramatic, curious, calm, surprised, sad, excited, happy, angry. `pause`: seconds of silence after it, 0.2 to 0.6 normally, 1.2 to 2.5 at the worst moments.
 - `music`: rows of [beat, track, shot]. The hook is beat -1, beats count from 0. dread and investigations = danger, anxious = time running out, sneaky and scheming = a plan, grief = loss, elevator = calm irony, `silence` = stop dead. Silence before the worst moment. Never a funny track under danger.
 - `sounds`: [name, seconds after the shot starts, dB]. wind, waves, rain, fire, thunder, crack, steps, heart, boom, door-handle-rattle, key-unlock-door, wooden-door-creak-open, wooden-chest-close, pencil-writing-paper. Weather around -20, single hits -8 to -14.
-- `title`: what happened, plainly, with the number that makes people stop, under 75 characters, and true. `description`: two sentences, then the source links.
+- `title`: as crazy as it can be while the video still answers it. Under 75 characters, best under 60. A question that sounds impossible, absurd or a little wrong to ask, so a stranger argues about it in their head: "Can a Seamstress and Her Cat Survive 2 Years of Polar Bears?", "Would You Drink Shark Blood to Stay Alive? He Did.", "Can You Fall 10,000 Feet With No Parachute and Live?". Find the single strangest true detail in the story (the cat, the shark blood, the shoe) and build on that, never on a summary. Write fifteen, throw away every one a museum could use, keep the wildest as `title` and the next three as `alt_titles`. Change the opening words from the last three titles. A well known made-up character may be the measuring stick ("Could Batman Last 133 Days on This Raft?") only when the script really makes that comparison, in the hook and at the end.
+- The one limit: the video must say the answer out loud. No invented event, no death that did not happen, no real person accused of something they did not do. A title the video does not pay off gets the video taken down or buried, and the viewers do not come back.
+- `thumbnail_text`: 1 to 4 words that make no sense without the picture and are not the title again: "WHO DIES FIRST?", "HE DRANK THIS?!", "NO PARACHUTE?!".
+- `description`: two sentences, then the source links.
 
 ## 5. Look at it, then fix it
 ```
