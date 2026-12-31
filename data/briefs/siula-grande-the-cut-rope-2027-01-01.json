@@ -1,0 +1,1182 @@
+{
+ "title": "Why Would You Thank the Man Who Dropped You Into a Crevasse?",
+ "alt_titles": [
+  "Can a Toilet Save a Man Who Has Been Dead for Days?",
+  "Who Cuts His Friend's Rope and Then Hears Him Call His Name?",
+  "What If the Song You Hate Most Is the Last One You Ever Hear?"
+ ],
+ "topic": "Joe Simpson and Simon Yates on Siula Grande, Peru, 1985",
+ "format_slug": "engineering-failures",
+ "story": "joe_simpson",
+ "look": "papercut",
+ "shape": "two-people-apart",
+ "music": [
+  [
+   -1,
+   "dread",
+   0
+  ],
+  [
+   -1,
+   "silence",
+   3
+  ],
+  [
+   0,
+   "elevator",
+   0
+  ],
+  [
+   0,
+   "investigations",
+   2
+  ],
+  [
+   0,
+   "dread",
+   4
+  ],
+  [
+   1,
+   "elevator",
+   0
+  ],
+  [
+   1,
+   "anxious",
+   1
+  ],
+  [
+   1,
+   "investigations",
+   2
+  ],
+  [
+   1,
+   "dread",
+   3
+  ],
+  [
+   1,
+   "grief",
+   5
+  ],
+  [
+   2,
+   "scheming",
+   0
+  ],
+  [
+   2,
+   "anxious",
+   3
+  ],
+  [
+   2,
+   "scheming",
+   4
+  ],
+  [
+   2,
+   "dread",
+   5
+  ],
+  [
+   3,
+   "dread",
+   0
+  ],
+  [
+   3,
+   "anxious",
+   3
+  ],
+  [
+   3,
+   "dread",
+   4
+  ],
+  [
+   3,
+   "silence",
+   6
+  ],
+  [
+   4,
+   "dread",
+   0
+  ],
+  [
+   4,
+   "investigations",
+   2
+  ],
+  [
+   4,
+   "grief",
+   4
+  ],
+  [
+   5,
+   "anxious",
+   0
+  ],
+  [
+   5,
+   "investigations",
+   1
+  ],
+  [
+   5,
+   "dread",
+   2
+  ],
+  [
+   5,
+   "scheming",
+   3
+  ],
+  [
+   5,
+   "grief",
+   5
+  ],
+  [
+   6,
+   "dread",
+   0
+  ],
+  [
+   6,
+   "scheming",
+   1
+  ],
+  [
+   6,
+   "anxious",
+   3
+  ],
+  [
+   6,
+   "sneaky",
+   4
+  ],
+  [
+   6,
+   "anxious",
+   6
+  ],
+  [
+   7,
+   "anxious",
+   0
+  ],
+  [
+   7,
+   "silence",
+   1
+  ],
+  [
+   7,
+   "scheming",
+   2
+  ],
+  [
+   7,
+   "silence",
+   4
+  ],
+  [
+   7,
+   "investigations",
+   5
+  ],
+  [
+   7,
+   "grief",
+   6
+  ],
+  [
+   8,
+   "elevator",
+   0
+  ],
+  [
+   8,
+   "dread",
+   3
+  ],
+  [
+   8,
+   "grief",
+   4
+  ]
+ ],
+ "outro": 5,
+ "hook": "Peru, 1985. A man is sitting in the snow, in the dark, holding a rope. His friend is hanging on the other end. He can't pull him up. He can't hear him. And the weight is dragging him off the mountain, one jerk at a time. So he takes out a knife, and he cuts the rope. A few days later, the man he dropped comes back from the dead. And he says thank you. Why on earth would you thank him?",
+ "hook_shots": [
+  {
+   "scene": "holds_rope",
+   "text": "Peru, 1985. A man is sitting in the snow, in the dark, holding a rope. His friend is hanging on the other end.",
+   "mood": "serious",
+   "pause": 0.3,
+   "sounds": [
+    [
+     "wind",
+     0,
+     -18
+    ]
+   ]
+  },
+  {
+   "scene": "dragged",
+   "text": "He can't pull him up. He can't hear him. And the weight is dragging him off the mountain, one jerk at a time.",
+   "mood": "dramatic",
+   "pause": 0.4,
+   "sounds": [
+    [
+     "wind",
+     0,
+     -18
+    ],
+    [
+     "heart",
+     2,
+     -14
+    ]
+   ]
+  },
+  {
+   "scene": "the_knife",
+   "text": "So he takes out a knife, and he cuts the rope.",
+   "mood": "dramatic",
+   "pause": 1.0,
+   "sounds": [
+    [
+     "crack",
+     2.9,
+     -10
+    ]
+   ]
+  },
+  {
+   "scene": "comes_back",
+   "text": "A few days later, the man he dropped comes back from the dead. And he says thank you. Why on earth would you thank him?",
+   "mood": "curious",
+   "pause": 0.8,
+   "sounds": [
+    [
+     "wind",
+     0,
+     -24
+    ]
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "beat": 1,
+   "narration": "The man with the knife is Simon Yates. He's twenty-one. The man on the rope is Joe Simpson. He's twenty-five. They're climbers from England. Joe climbs anything. A few weeks earlier, he got arrested in London, for climbing the front of Harrods, with a banner against fur. Now they want a mountain called Siula Grande. Nobody has ever climbed its west face. It's four thousand feet of ice. They leave one man at the bottom, with the tents. Richard Hawking. He isn't a climber. The nearest road is two days away, on foot. They have no radio. If something goes wrong up there, nobody's coming. There's just the two of them, and a rope. If one falls, the other one has to hold him.",
+   "visual": "Two climbers. two_climbers, harrods, the_wall, richard, nobody_coming, one_rope",
+   "seconds": 55,
+   "shots": [
+    {
+     "scene": "two_climbers",
+     "text": "The man with the knife is Simon Yates. He's twenty-one. The man on the rope is Joe Simpson. He's twenty-five. They're climbers from England.",
+     "mood": "calm",
+     "pause": 0.3,
+     "sounds": []
+    },
+    {
+     "scene": "harrods",
+     "text": "Joe climbs anything. A few weeks earlier, he got arrested in London, for climbing the front of Harrods, with a banner against fur.",
+     "mood": "happy",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "steps",
+       1,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "the_wall",
+     "text": "Now they want a mountain called Siula Grande. Nobody has ever climbed its west face. It's four thousand feet of ice.",
+     "mood": "curious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "richard",
+     "text": "They leave one man at the bottom, with the tents. Richard Hawking. He isn't a climber.",
+     "mood": "neutral",
+     "pause": 0.3,
+     "sounds": []
+    },
+    {
+     "scene": "nobody_coming",
+     "text": "The nearest road is two days away, on foot. They have no radio. If something goes wrong up there, nobody's coming.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "one_rope",
+     "text": "There's just the two of them, and a rope. If one falls, the other one has to hold him.",
+     "mood": "serious",
+     "pause": 0.6,
+     "sounds": []
+    }
+   ]
+  },
+  {
+   "beat": 2,
+   "narration": "On the third day, at two in the afternoon, they're standing on the summit. But going down is worse. The ridge is loose snow, and it breaks off, right under Simon. The rope stops him. They dig a hole for the night, and eat the last of their food. Then the gas runs out. Up here, no gas means no water. The next morning, Joe's climbing down a little cliff of ice. He swings his axe, and the ice falls apart. He lands on one leg. His shin bone goes up, through his knee. Simon climbs down to him. Are you all right, he asks. Joe tells him that his leg is broken. And he watches Simon's face change. They're at nineteen thousand feet. Simon could say, I'll go and get help. And then Joe would die here, on his own.",
+   "visual": "The top, and the bone. the_top, cornice, snow_hole, axe_swing, the_bone, his_face, could_leave",
+   "seconds": 64,
+   "shots": [
+    {
+     "scene": "the_top",
+     "text": "On the third day, at two in the afternoon, they're standing on the summit.",
+     "mood": "excited",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "cornice",
+     "text": "But going down is worse. The ridge is loose snow, and it breaks off, right under Simon. The rope stops him.",
+     "mood": "dramatic",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "crack",
+       3.2,
+       -10
+      ],
+      [
+       "wind",
+       0,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "snow_hole",
+     "text": "They dig a hole for the night, and eat the last of their food. Then the gas runs out. Up here, no gas means no water.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "fire",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "axe_swing",
+     "text": "The next morning, Joe's climbing down a little cliff of ice. He swings his axe, and the ice falls apart.",
+     "mood": "dramatic",
+     "pause": 0.2,
+     "sounds": [
+      [
+       "crack",
+       4.4,
+       -9
+      ]
+     ]
+    },
+    {
+     "scene": "the_bone",
+     "text": "He lands on one leg. His shin bone goes up, through his knee.",
+     "mood": "dramatic",
+     "pause": 0.8,
+     "sounds": [
+      [
+       "boom",
+       0.4,
+       -10
+      ]
+     ]
+    },
+    {
+     "scene": "his_face",
+     "text": "Simon climbs down to him. Are you all right, he asks. Joe tells him that his leg is broken. And he watches Simon's face change.",
+     "mood": "sad",
+     "pause": 0.5,
+     "sounds": []
+    },
+    {
+     "scene": "could_leave",
+     "text": "They're at nineteen thousand feet. Simon could say, I'll go and get help. And then Joe would die here, on his own.",
+     "mood": "serious",
+     "pause": 0.8,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -18
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 3,
+   "narration": "Simon doesn't say it. He ties their two ropes together. Three hundred feet, with a knot in the middle. He digs a seat in the snow. That's all that's holding him. And then he lets his friend slide down the mountain. The rope runs out. Joe hangs on. Simon climbs down to him, digs another seat, and does it again. And again. And again. A storm comes in. It's twenty below zero, and his fingers are starting to freeze. But it's working. He gets Joe down more than two thousand feet. One more, maybe two. It's night now, and he can't see the end of the rope. So he can't see that he's just lowered Joe over a cliff.",
+   "visual": "Three hundred feet at a time. ties_ropes, bucket_seat, three_tugs, the_storm, almost_down, over_the_edge",
+   "seconds": 53,
+   "shots": [
+    {
+     "scene": "ties_ropes",
+     "text": "Simon doesn't say it. He ties their two ropes together. Three hundred feet, with a knot in the middle.",
+     "mood": "calm",
+     "pause": 0.3,
+     "sounds": []
+    },
+    {
+     "scene": "bucket_seat",
+     "text": "He digs a seat in the snow. That's all that's holding him. And then he lets his friend slide down the mountain.",
+     "mood": "serious",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "three_tugs",
+     "text": "The rope runs out. Joe hangs on. Simon climbs down to him, digs another seat, and does it again.",
+     "mood": "neutral",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "steps",
+       3,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "the_storm",
+     "text": "And again. And again. A storm comes in. It's twenty below zero, and his fingers are starting to freeze.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "almost_down",
+     "text": "But it's working. He gets Joe down more than two thousand feet. One more, maybe two.",
+     "mood": "happy",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "over_the_edge",
+     "text": "It's night now, and he can't see the end of the rope. So he can't see that he's just lowered Joe over a cliff.",
+     "mood": "dramatic",
+     "pause": 0.7,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -14
+      ],
+      [
+       "heart",
+       3,
+       -14
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 4,
+   "narration": "Joe stops in the air. And under his boots, there's a huge black crack in the ice. A crevasse. He could climb back up the rope, with two little loops of cord. But his hands are frozen. He drops one. Up above, the knot is stuck. Simon can't let him down. He can't pull him up. He shouts, and only hears the storm. So he just holds him. Ten minutes. Half an hour. An hour. And then his seat starts to fall apart. He's sliding. When it goes, they both go. And that's when he remembers. In the top pocket of his rucksack, there's a knife. Imagine it's you. Hold on, and you both die. Cut it, and you've killed your friend. He cuts it.",
+   "visual": "One hour. hangs, small_loop, knot_jams, one_hour, seat_breaks, top_pocket, if_it_was_you, cuts_it",
+   "seconds": 60,
+   "shots": [
+    {
+     "scene": "hangs",
+     "text": "Joe stops in the air. And under his boots, there's a huge black crack in the ice. A crevasse.",
+     "mood": "dramatic",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "small_loop",
+     "text": "He could climb back up the rope, with two little loops of cord. But his hands are frozen. He drops one.",
+     "mood": "sad",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "knot_jams",
+     "text": "Up above, the knot is stuck. Simon can't let him down. He can't pull him up. He shouts, and only hears the storm.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "one_hour",
+     "text": "So he just holds him. Ten minutes. Half an hour. An hour.",
+     "mood": "sad",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -13
+      ]
+     ]
+    },
+    {
+     "scene": "seat_breaks",
+     "text": "And then his seat starts to fall apart. He's sliding. When it goes, they both go.",
+     "mood": "dramatic",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "crack",
+       1,
+       -12
+      ],
+      [
+       "crack",
+       3,
+       -12
+      ],
+      [
+       "heart",
+       0,
+       -11
+      ]
+     ]
+    },
+    {
+     "scene": "top_pocket",
+     "text": "And that's when he remembers. In the top pocket of his rucksack, there's a knife.",
+     "mood": "serious",
+     "pause": 0.6,
+     "sounds": []
+    },
+    {
+     "scene": "if_it_was_you",
+     "text": "Imagine it's you. Hold on, and you both die. Cut it, and you've killed your friend.",
+     "mood": "serious",
+     "pause": 1.5,
+     "sounds": [
+      [
+       "heart",
+       0,
+       -9
+      ]
+     ]
+    },
+    {
+     "scene": "cuts_it",
+     "text": "He cuts it.",
+     "mood": "serious",
+     "pause": 2.0,
+     "sounds": [
+      [
+       "crack",
+       0.7,
+       -8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 5,
+   "narration": "Joe drops through the dark. He hits the snow, goes straight through it, and keeps on falling. About a hundred and fifty feet, all together. And he lands on a little bridge of snow. Alive. He thinks Simon fell too. So he pulls the rope in, to find his body. It comes down far too easily. And then he sees the end. It's been cut. And he isn't angry. Thank Christ, he thinks. Simon's alive. Somewhere above him, Simon digs himself a hole in the snow. He's sure that he's killed his friend. And down in the ice, every five minutes, Joe screams his name. In the morning, Simon finds the crack. He shouts down into it. Nothing. So he walks back to the tents, alone. And he tells Richard that Joe is dead.",
+   "visual": "Two holes in the dark. joe_falls, snow_bridge, pulls_it_in, the_cut_end, both_nights, screams, at_the_brink, tells_richard",
+   "seconds": 62,
+   "shots": [
+    {
+     "scene": "joe_falls",
+     "text": "Joe drops through the dark. He hits the snow, goes straight through it, and keeps on falling.",
+     "mood": "dramatic",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "boom",
+       3,
+       -8
+      ]
+     ]
+    },
+    {
+     "scene": "snow_bridge",
+     "text": "About a hundred and fifty feet, all together. And he lands on a little bridge of snow. Alive.",
+     "mood": "surprised",
+     "pause": 0.6,
+     "sounds": []
+    },
+    {
+     "scene": "pulls_it_in",
+     "text": "He thinks Simon fell too. So he pulls the rope in, to find his body. It comes down far too easily.",
+     "mood": "serious",
+     "pause": 0.5,
+     "sounds": []
+    },
+    {
+     "scene": "the_cut_end",
+     "text": "And then he sees the end. It's been cut. And he isn't angry. Thank Christ, he thinks. Simon's alive.",
+     "mood": "surprised",
+     "pause": 0.6,
+     "sounds": []
+    },
+    {
+     "scene": "both_nights",
+     "text": "Somewhere above him, Simon digs himself a hole in the snow. He's sure that he's killed his friend.",
+     "mood": "sad",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "screams",
+     "text": "And down in the ice, every five minutes, Joe screams his name.",
+     "mood": "dramatic",
+     "pause": 0.8,
+     "sounds": []
+    },
+    {
+     "scene": "at_the_brink",
+     "text": "In the morning, Simon finds the crack. He shouts down into it. Nothing.",
+     "mood": "sad",
+     "pause": 0.7,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "tells_richard",
+     "text": "So he walks back to the tents, alone. And he tells Richard that Joe is dead.",
+     "mood": "sad",
+     "pause": 1.3,
+     "sounds": [
+      [
+       "steps",
+       0,
+       -20
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "narration": "Joe isn't dead. He's trying to climb out, on one leg. But the ice leans out over his head. He can't. So he can wait here, and die. That could take days. Or he can go the only other way there is. Down. He slides into the dark, on the rope that Simon cut. And he doesn't tie a knot in the end. If there's no floor down there, he'd rather fall. There is a floor. And a slope of snow, going up. And at the top of it, a little hole, full of sunlight. He hops up it, on one leg. And at one in the afternoon, his head pops out of the snow. He sits there, giggling. Then he sees Simon's rope. And Simon's gone. You don't come back for a corpse, says Joe.",
+   "visual": "Down. leaning_wall, into_the_black, no_knot, a_floor, the_sun, tracks_away",
+   "seconds": 61,
+   "shots": [
+    {
+     "scene": "leaning_wall",
+     "text": "Joe isn't dead. He's trying to climb out, on one leg. But the ice leans out over his head. He can't.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "crack",
+       1.2,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "into_the_black",
+     "text": "So he can wait here, and die. That could take days. Or he can go the only other way there is. Down.",
+     "mood": "curious",
+     "pause": 0.6,
+     "sounds": []
+    },
+    {
+     "scene": "no_knot",
+     "text": "He slides into the dark, on the rope that Simon cut. And he doesn't tie a knot in the end. If there's no floor down there, he'd rather fall.",
+     "mood": "dramatic",
+     "pause": 0.8,
+     "sounds": [
+      [
+       "heart",
+       2,
+       -14
+      ]
+     ]
+    },
+    {
+     "scene": "a_floor",
+     "text": "There is a floor. And a slope of snow, going up. And at the top of it, a little hole, full of sunlight.",
+     "mood": "surprised",
+     "pause": 0.5,
+     "sounds": []
+    },
+    {
+     "scene": "the_sun",
+     "text": "He hops up it, on one leg. And at one in the afternoon, his head pops out of the snow. He sits there, giggling.",
+     "mood": "happy",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "tracks_away",
+     "text": "Then he sees Simon's rope. And Simon's gone. You don't come back for a corpse, says Joe.",
+     "mood": "sad",
+     "pause": 0.8,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -20
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 7,
+   "narration": "Now there's more than a mile of ice in front of him, full of hidden cracks. And then miles of broken rock. He can't walk, and he has no food. It's too far to think about. So he looks at his watch. That rock, he says. In twenty minutes. And he crawls. When he makes it in time, he's delighted. When he's late, he's furious. One day. Two days. Three. He'd been eating snow. At last, there's a trickle of water. And then a song gets stuck in his head. Brown Girl in the Ring, by Boney M. He hates it. Bloody hell, he thinks. I'm going to die to Boney M. He can't lie there and listen to that. So he crawls on. And at the camp, Simon and Richard have started to pack. In the morning, they're leaving.",
+   "visual": "That rock, in twenty minutes. how_far, twenty_minutes, rock_by_rock, a_trickle, the_song, crawls_on, packing_up",
+   "seconds": 63,
+   "shots": [
+    {
+     "scene": "how_far",
+     "text": "Now there's more than a mile of ice in front of him, full of hidden cracks. And then miles of broken rock. He can't walk, and he has no food.",
+     "mood": "serious",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "twenty_minutes",
+     "text": "It's too far to think about. So he looks at his watch. That rock, he says. In twenty minutes.",
+     "mood": "curious",
+     "pause": 0.3,
+     "sounds": []
+    },
+    {
+     "scene": "rock_by_rock",
+     "text": "And he crawls. When he makes it in time, he's delighted. When he's late, he's furious.",
+     "mood": "neutral",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "steps",
+       0,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "a_trickle",
+     "text": "One day. Two days. Three. He'd been eating snow. At last, there's a trickle of water.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -26
+      ]
+     ]
+    },
+    {
+     "scene": "the_song",
+     "text": "And then a song gets stuck in his head. Brown Girl in the Ring, by Boney M. He hates it. Bloody hell, he thinks. I'm going to die to Boney M.",
+     "mood": "surprised",
+     "pause": 0.5,
+     "sounds": []
+    },
+    {
+     "scene": "crawls_on",
+     "text": "He can't lie there and listen to that. So he crawls on.",
+     "mood": "calm",
+     "pause": 0.5,
+     "sounds": []
+    },
+    {
+     "scene": "packing_up",
+     "text": "And at the camp, Simon and Richard have started to pack. In the morning, they're leaving.",
+     "mood": "serious",
+     "pause": 0.7,
+     "sounds": []
+    }
+   ]
+  },
+  {
+   "beat": 8,
+   "narration": "That night, Joe is ten minutes' walk from the tents. It takes him nine hours. He shouts. They hear it. They think it's a dog. Nobody comes. He stops looking at his watch. He only wants to get down to the river, so that somebody will find his body. And then something stinks. He's crawled right into the camp toilet. It wakes him up like smelling salts. Because now he knows where he is. The tents are a hundred yards away. If they're still there. He shouts. Simon! In his tent, Simon opens his eyes. A dead man is calling his name. Joe sees something red and yellow in the dark. A spaceship, he thinks. Then lights come out of it, and he hears Simon's voice. And the first thing Joe says to him is, thank you, Simon. You did right. Two hours later, says Joe, and they'd have been gone.",
+   "visual": "The last night. a_dog, to_the_river, the_toilet, shouts_simon, eyes_open, spaceship, thank_you, too_late",
+   "seconds": 72,
+   "shots": [
+    {
+     "scene": "a_dog",
+     "text": "That night, Joe is ten minutes' walk from the tents. It takes him nine hours. He shouts. They hear it. They think it's a dog.",
+     "mood": "sad",
+     "pause": 0.8,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "to_the_river",
+     "text": "Nobody comes. He stops looking at his watch. He only wants to get down to the river, so that somebody will find his body.",
+     "mood": "sad",
+     "pause": 2.3,
+     "sounds": []
+    },
+    {
+     "scene": "the_toilet",
+     "text": "And then something stinks. He's crawled right into the camp toilet. It wakes him up like smelling salts. Because now he knows where he is. The tents are a hundred yards away.",
+     "mood": "surprised",
+     "pause": 0.5,
+     "sounds": []
+    },
+    {
+     "scene": "shouts_simon",
+     "text": "If they're still there. He shouts. Simon!",
+     "mood": "dramatic",
+     "pause": 0.9,
+     "sounds": []
+    },
+    {
+     "scene": "eyes_open",
+     "text": "In his tent, Simon opens his eyes. A dead man is calling his name.",
+     "mood": "serious",
+     "pause": 0.9,
+     "sounds": [
+      [
+       "heart",
+       1,
+       -10
+      ]
+     ]
+    },
+    {
+     "scene": "spaceship",
+     "text": "Joe sees something red and yellow in the dark. A spaceship, he thinks. Then lights come out of it, and he hears Simon's voice.",
+     "mood": "surprised",
+     "pause": 0.6,
+     "sounds": []
+    },
+    {
+     "scene": "thank_you",
+     "text": "And the first thing Joe says to him is, thank you, Simon. You did right.",
+     "mood": "calm",
+     "pause": 1.3,
+     "sounds": []
+    },
+    {
+     "scene": "too_late",
+     "text": "Two hours later, says Joe, and they'd have been gone.",
+     "mood": "serious",
+     "pause": 0.8,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -22
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 9,
+   "narration": "He'd lost about a third of his weight. It took three days, on a mule and in a truck, to get him to a hospital. Six operations. And the doctors told him he'd never climb again. Two years later, he was climbing again. But people went after Simon. You never cut the rope, they said. In the French Alps, somebody even attacked him for it. So Joe wrote a book. He wanted them to know everything that Simon did for him, before he cut it. So why do you thank the man who dropped you into a crevasse? Because first, he got you down a mountain, on a rope, in a storm. And because if he'd held on, two men would have died that night. He cut it, and nobody did. And half of that rope fell with Joe. It's the rope that he climbed down, to get out. Two of them went up. And two of them went home.",
+   "visual": "Why he said it. on_a_mule, six_operations, climbs_again, pointing, writes_book, carried_down, two_or_none, his_half, both_home",
+   "seconds": 72,
+   "shots": [
+    {
+     "scene": "on_a_mule",
+     "text": "He'd lost about a third of his weight. It took three days, on a mule and in a truck, to get him to a hospital.",
+     "mood": "neutral",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "steps",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "six_operations",
+     "text": "Six operations. And the doctors told him he'd never climb again.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": []
+    },
+    {
+     "scene": "climbs_again",
+     "text": "Two years later, he was climbing again.",
+     "mood": "happy",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "pointing",
+     "text": "But people went after Simon. You never cut the rope, they said. In the French Alps, somebody even attacked him for it.",
+     "mood": "angry",
+     "pause": 0.5,
+     "sounds": []
+    },
+    {
+     "scene": "writes_book",
+     "text": "So Joe wrote a book. He wanted them to know everything that Simon did for him, before he cut it.",
+     "mood": "calm",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "pencil-writing-paper",
+       1,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "carried_down",
+     "text": "So why do you thank the man who dropped you into a crevasse? Because first, he got you down a mountain, on a rope, in a storm.",
+     "mood": "calm",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "two_or_none",
+     "text": "And because if he'd held on, two men would have died that night. He cut it, and nobody did.",
+     "mood": "serious",
+     "pause": 0.6,
+     "sounds": []
+    },
+    {
+     "scene": "his_half",
+     "text": "And half of that rope fell with Joe. It's the rope that he climbed down, to get out.",
+     "mood": "calm",
+     "pause": 0.7,
+     "sounds": []
+    },
+    {
+     "scene": "both_home",
+     "text": "Two of them went up. And two of them went home.",
+     "mood": "calm",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "steps",
+       0,
+       -24
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "substance": [
+  {
+   "claim": "Simpson was 25 and Yates 21; they were the first to climb the west face of Siula Grande, in 1985",
+   "source": "https://www.redbull.com/int-en/theredbulletin/joe-simpson-touching-the-void-interview"
+  },
+  {
+   "claim": "The expedition left England; the face is about 1250 m (4200 ft) high; summit at 2 pm on the third day; the cornice collapsed under Yates and the rope held him",
+   "source": "https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf"
+  },
+  {
+   "claim": "Base camp was a two day walk in from Cajatambo, where the road ended",
+   "source": "https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf"
+  },
+  {
+   "claim": "They climbed without walkie-talkies, Simpson says",
+   "source": "https://theartsdesk.com/node/84260"
+  },
+  {
+   "claim": "Simpson was arrested in London on 27 April 1985 for climbing the front of Harrods to hang a protest against the fur trade",
+   "source": "https://www.klikk.no/reportasje/simon-tenkte-seg-om-sa-kappet-han-tauet-kameraten-hang-i-7522653"
+  },
+  {
+   "claim": "They ate the last food and used the last fuel in the snow hole on the ridge; Yates lowered him about 3000 ft on two 150 ft ropes tied together, from a seat dug in the snow",
+   "source": "https://en.wikipedia.org/wiki/Touching_the_Void_(book)"
+  },
+  {
+   "claim": "Simpson fell when the edge of a small ice cliff collapsed; the impact drove his tibia up through the knee joint, above 19,000 ft",
+   "source": "https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf"
+  },
+  {
+   "claim": "Simpson: what Simon should really have said was, I'll go and get some help, which would have been the same as saying you're finished",
+   "source": "https://www.klikk.no/reportasje/simon-tenkte-seg-om-sa-kappet-han-tauet-kameraten-hang-i-7522653"
+  },
+  {
+   "claim": "Lowered about 800 m (2600 ft) in a storm at about minus 20 to 25; both men had frostbitten fingers; the knot jammed with Simpson about 50 ft above the crevasse; after one hour Yates was being pulled from his seat and cut the rope",
+   "source": "https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf"
+  },
+  {
+   "claim": "Yates felt himself pulled down in small jerky steps; Simpson dropped one of the two loops he needed to climb the rope",
+   "source": "https://en.wikipedia.org/wiki/Touching_the_Void_(book)"
+  },
+  {
+   "claim": "The only knife was in the top pocket of Yates's rucksack",
+   "source": "https://www.redbull.com/int-en/theredbulletin/joe-simpson-touching-the-void-interview"
+  },
+  {
+   "claim": "Simpson fell about 100 ft inside the crevasse on to a snow bridge, went down a further 80 ft and climbed about 100 ft up a slope to get out",
+   "source": "https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf"
+  },
+  {
+   "claim": "Simpson pulled the rope expecting a body, saw it was cut and thought: Thank Christ, Simon's alive; he screamed his name every five minutes; came out at about one in the afternoon, giggling; You don't come back for a corpse; twenty minute targets; the latrine as smelling salts; the tent as a spaceship; they thought his shout was a dog; ten minutes' walk took nine hours",
+   "source": "https://www.redbull.com/int-en/theredbulletin/joe-simpson-touching-the-void-interview"
+  },
+  {
+   "claim": "Simpson crawled for three and a half days without food for four, with water only on the last day",
+   "source": "https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf"
+  },
+  {
+   "claim": "Yates called down the crevasse, got no answer and told Richard Hawking that Joe was dead; he began to pack on the third day; he woke to hear Joe shouting his name; two hours later they would have been gone",
+   "source": "https://www.klikk.no/reportasje/simon-tenkte-seg-om-sa-kappet-han-tauet-kameraten-hang-i-7522653"
+  },
+  {
+   "claim": "Brown Girl in the Ring: Bloody hell, I'm going to die to Boney M",
+   "source": "https://en.wikipedia.org/wiki/Touching_the_Void_(film)"
+  },
+  {
+   "claim": "He hated the song and could not lie still while it played in his head",
+   "source": "https://index.hu/kultur/cinematrix/kritika/void0111/"
+  },
+  {
+   "claim": "His first words at the camp: Thank you, Simon. You did right; Yates was attacked in the French Alps by a critic; Simpson wrote the book to tell the story of everything Simon did for me before the rope was cut",
+   "source": "https://stephenphelan.co.uk/articles/touching-the-void/"
+  },
+  {
+   "claim": "Six operations; doctors told him he would never climb again; back climbing in 1987",
+   "source": "https://en.wikipedia.org/wiki/Joe_Simpson_(mountaineer)"
+  },
+  {
+   "claim": "About 35 percent of his body weight lost; two days on a mule and 23 hours in a pick-up truck",
+   "source": "https://www.redbull.com/int-en/theredbulletin/joe-simpson-touching-the-void-interview"
+  },
+  {
+   "claim": "The rope happened to be cut near the middle, which left each man enough to get off the mountain",
+   "source": "https://en.wikipedia.org/wiki/Touching_the_Void_(book)"
+  },
+  {
+   "claim": "Yates held him for about an hour and says of the reunion: incredible joy, sadness, maybe a little bit of guilt",
+   "source": "https://www.irishnews.com/magazine/entertainment/2019/11/14/news/mountaineer-simon-yates-touching-the-void-is-a-feelgood-story-1765836/"
+  },
+  {
+   "claim": "Yates on the lowering, 90 metres at a time, and on why: two young men didn't want to die",
+   "source": "https://www.mtc.com.au/discover-more/mtc-now/back-to-the-void/"
+  }
+ ],
+ "description": "In 1985, Simon Yates cut the rope that his injured friend Joe Simpson was hanging from, high on Siula Grande in Peru, and walked home believing that he had killed him. This is the story of both of them, and of why Joe said thank you.\n\nThe climbers' own report from 1985 and later accounts give slightly different heights and distances: we use the report where they differ, and leave out what we could not settle.\n\nSources:\nhttps://www.redbull.com/int-en/theredbulletin/joe-simpson-touching-the-void-interview\nhttps://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf\nhttps://theartsdesk.com/node/84260\nhttps://www.klikk.no/reportasje/simon-tenkte-seg-om-sa-kappet-han-tauet-kameraten-hang-i-7522653\nhttps://en.wikipedia.org/wiki/Touching_the_Void_(book)\nhttps://en.wikipedia.org/wiki/Touching_the_Void_(film)\nhttps://index.hu/kultur/cinematrix/kritika/void0111/\nhttps://stephenphelan.co.uk/articles/touching-the-void/\nhttps://en.wikipedia.org/wiki/Joe_Simpson_(mountaineer)\nhttps://www.irishnews.com/magazine/entertainment/2019/11/14/news/mountaineer-simon-yates-touching-the-void-is-a-feelgood-story-1765836/\nhttps://www.mtc.com.au/discover-more/mtc-now/back-to-the-void/",
+ "tags": [
+  "Joe Simpson",
+  "Simon Yates",
+  "Touching the Void",
+  "Siula Grande",
+  "mountaineering",
+  "survival story",
+  "true story",
+  "Peru",
+  "crevasse"
+ ],
+ "hashtags": [
+  "#survival",
+  "#truestory",
+  "#mountaineering"
+ ],
+ "thumbnail_text": "HE CUT IT?!",
+ "handwritten": true,
+ "word_count": 1312,
+ "gate": {
+  "passed": true
+ }
+}

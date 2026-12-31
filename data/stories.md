@@ -8,13 +8,13 @@ Leads only, from memory: every fact is checked in the sources on the night it is
 | ada_blackjack | Ada Blackjack, left on Wrangel Island in the Arctic, 1923 | done 2026-12-29 |
 | poon_lim | Poon Lim, alone on a raft in the Atlantic, 1942 | done 2026-12-30 |
 | tham_luang | the divers of the Tham Luang cave rescue, Thailand, 2018 | done 2026-12-31 |
-| mauro_prosperi | Mauro Prosperi, lost in the Sahara during a race, 1994 | |
+| mauro_prosperi | Mauro Prosperi, lost in the Sahara during a race, 1994 | skipped: his own account turns on a suicide attempt |
 | harrison_okene | Harrison Okene, in an air pocket of a sunken tugboat, 2013 | |
 | aron_ralston | Aron Ralston, trapped by a boulder in Utah, 2003 | |
 | shackleton_boat | the James Caird, 800 miles of ocean in an open boat, 1916 | |
 | marguerite_roque | Marguerite de La Rocque, marooned off Canada, 1540s | |
 | chile_miners | the 33 miners of San Jose, Chile, 2010 | |
-| joe_simpson | Joe Simpson and Simon Yates, Siula Grande, 1985 | |
+| joe_simpson | Joe Simpson and Simon Yates, Siula Grande, 1985 | done 2027-01-01 |
 | tami_oldham | Tami Oldham Ashcraft, a broken yacht in the Pacific, 1983 | |
 | tromelin | the abandoned people of Tromelin Island, 1761 to 1776 | |
 | hugh_glass | Hugh Glass, left for dead after a bear attack, 1823 | |
