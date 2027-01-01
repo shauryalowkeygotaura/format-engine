@@ -1,0 +1,1310 @@
+{
+ "title": "Can You Live 15 Years in a Tomb, Dressed in Bird Feathers?",
+ "alt_titles": [
+  "What If the Man Sent to Rescue You Gets Marooned With You?",
+  "How Many Times Can You Mend One Bowl Before You Give Up?",
+  "Would You Trust a Raft With a Sail Made of Feathers?"
+ ],
+ "topic": "The people abandoned on Tromelin Island, 1761 to 1776",
+ "format_slug": "engineering-failures",
+ "story": "tromelin",
+ "look": "watercolour",
+ "shape": "the-headcount",
+ "music": [
+  [
+   -1,
+   "dread",
+   0
+  ],
+  [
+   -1,
+   "investigations",
+   3
+  ],
+  [
+   0,
+   "investigations",
+   0
+  ],
+  [
+   0,
+   "grief",
+   2
+  ],
+  [
+   0,
+   "anxious",
+   3
+  ],
+  [
+   0,
+   "dread",
+   5
+  ],
+  [
+   1,
+   "silence",
+   0
+  ],
+  [
+   1,
+   "dread",
+   1
+  ],
+  [
+   1,
+   "grief",
+   3
+  ],
+  [
+   1,
+   "anxious",
+   5
+  ],
+  [
+   1,
+   "investigations",
+   6
+  ],
+  [
+   2,
+   "investigations",
+   0
+  ],
+  [
+   2,
+   "scheming",
+   1
+  ],
+  [
+   2,
+   "grief",
+   3
+  ],
+  [
+   2,
+   "silence",
+   5
+  ],
+  [
+   2,
+   "investigations",
+   6
+  ],
+  [
+   3,
+   "investigations",
+   0
+  ],
+  [
+   3,
+   "anxious",
+   2
+  ],
+  [
+   3,
+   "grief",
+   3
+  ],
+  [
+   3,
+   "dread",
+   4
+  ],
+  [
+   3,
+   "grief",
+   5
+  ],
+  [
+   4,
+   "dread",
+   0
+  ],
+  [
+   4,
+   "investigations",
+   1
+  ],
+  [
+   4,
+   "dread",
+   2
+  ],
+  [
+   4,
+   "elevator",
+   5
+  ],
+  [
+   4,
+   "scheming",
+   7
+  ],
+  [
+   4,
+   "grief",
+   9
+  ],
+  [
+   5,
+   "investigations",
+   0
+  ],
+  [
+   5,
+   "anxious",
+   1
+  ],
+  [
+   5,
+   "dread",
+   2
+  ],
+  [
+   5,
+   "investigations",
+   4
+  ],
+  [
+   5,
+   "grief",
+   5
+  ],
+  [
+   6,
+   "scheming",
+   0
+  ],
+  [
+   6,
+   "grief",
+   2
+  ],
+  [
+   6,
+   "silence",
+   4
+  ],
+  [
+   6,
+   "dread",
+   5
+  ],
+  [
+   7,
+   "dread",
+   0
+  ],
+  [
+   7,
+   "anxious",
+   1
+  ],
+  [
+   7,
+   "grief",
+   3
+  ],
+  [
+   7,
+   "silence",
+   5
+  ],
+  [
+   8,
+   "investigations",
+   0
+  ],
+  [
+   8,
+   "grief",
+   1
+  ],
+  [
+   8,
+   "investigations",
+   3
+  ],
+  [
+   8,
+   "grief",
+   4
+  ]
+ ],
+ "outro": 5,
+ "hook": "This is a strip of sand in the middle of the Indian Ocean. No trees. No river. You can walk across it in ten minutes. Fifteen people live here. And one morning, seven of them climb onto a raft, because in almost fifteen years, no ship has got them off. A woman called Semiavou stays on the beach, with a baby in her arms. An officer once promised her people that a ship would come back. So what would you do? Get on the raft? Or still believe him?",
+ "hook_shots": [
+  {
+   "scene": "h_strip",
+   "text": "This is a strip of sand in the middle of the Indian Ocean. No trees. No river. You can walk across it in ten minutes.",
+   "mood": "serious",
+   "pause": 0.3,
+   "sounds": [
+    [
+     "waves",
+     0,
+     -18
+    ]
+   ]
+  },
+  {
+   "scene": "h_raft",
+   "text": "Fifteen people live here. And one morning, seven of them climb onto a raft, because in almost fifteen years, no ship has got them off.",
+   "mood": "dramatic",
+   "pause": 0.4,
+   "sounds": [
+    [
+     "waves",
+     0,
+     -16
+    ]
+   ]
+  },
+  {
+   "scene": "h_stay",
+   "text": "A woman called Semiavou stays on the beach, with a baby in her arms.",
+   "mood": "serious",
+   "pause": 0.4,
+   "sounds": [
+    [
+     "waves",
+     0,
+     -20
+    ]
+   ]
+  },
+  {
+   "scene": "h_face",
+   "text": "An officer once promised her people that a ship would come back. So what would you do? Get on the raft? Or still believe him?",
+   "mood": "curious",
+   "pause": 0.9,
+   "sounds": [
+    [
+     "wind",
+     0,
+     -22
+    ]
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "beat": 0,
+   "narration": "July 1761. A French ship called the Utile is loading on the coast of Madagascar. Rice. Beef. And a hundred and sixty people. The governor of the next colony has banned the slave trade for now, because his island is already starving. The captain buys them anyway. He hopes to double his money. Semiavou is one of the hundred and sixty. So is her mother. Every night, the crew nails the hatches shut above their heads. Then, nine days out, there's a problem. The ship has two maps. And they put the same small island in two different places. One officer says he won't sleep tonight unless they turn the ship around. The captain sails on, in the dark. At half past ten, the sea turns the ship sideways, and throws it onto a reef.",
+   "visual": "A hundred and sixty. load, secret, hold, two_maps, officer, strike",
+   "seconds": 60,
+   "shots": [
+    {
+     "scene": "load",
+     "text": "July 1761. A French ship called the Utile is loading on the coast of Madagascar. Rice. Beef. And a hundred and sixty people.",
+     "mood": "neutral",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "secret",
+     "text": "The governor of the next colony has banned the slave trade for now, because his island is already starving. The captain buys them anyway. He hopes to double his money.",
+     "mood": "serious",
+     "pause": 0.3,
+     "sounds": []
+    },
+    {
+     "scene": "hold",
+     "text": "Semiavou is one of the hundred and sixty. So is her mother. Every night, the crew nails the hatches shut above their heads.",
+     "mood": "sad",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "boom",
+       5.6,
+       -14
+      ],
+      [
+       "boom",
+       6.5,
+       -14
+      ]
+     ]
+    },
+    {
+     "scene": "two_maps",
+     "text": "Then, nine days out, there's a problem. The ship has two maps. And they put the same small island in two different places.",
+     "mood": "curious",
+     "pause": 0.3,
+     "sounds": []
+    },
+    {
+     "scene": "officer",
+     "text": "One officer says he won't sleep tonight unless they turn the ship around. The captain sails on, in the dark.",
+     "mood": "serious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "strike",
+     "text": "At half past ten, the sea turns the ship sideways, and throws it onto a reef.",
+     "mood": "dramatic",
+     "pause": 0.8,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -10
+      ],
+      [
+       "crack",
+       3.4,
+       -8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 1,
+   "narration": "And the hatches are still nailed shut. What sets them free is the same thing that's drowning them. The waves tear the ship open. The ship's clerk is floating on a plank. A drowning man reaches for it. The clerk kicks him away, twice. Then he helps a sailor onto it. We know, because he wrote it down himself. In the morning, around seventy of the hundred and sixty are dead. The others are standing on one square kilometre of sand. The sea brings in tools, and sails, and copper bowls. But almost nothing to drink. The French ration what there is. The captives get none. Eight of them die of thirst in the first hours. So they dig. Nothing. They dig again. Nothing. And then, five metres down, there's water. Cloudy, and salty. But you can live on it.",
+   "visual": "The beach. nailed, breaks, plank, dawn, washes, thirst, well",
+   "seconds": 64,
+   "shots": [
+    {
+     "scene": "nailed",
+     "text": "And the hatches are still nailed shut.",
+     "mood": "serious",
+     "pause": 1.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -14
+      ],
+      [
+       "boom",
+       1.2,
+       -11
+      ],
+      [
+       "boom",
+       2.0,
+       -11
+      ]
+     ]
+    },
+    {
+     "scene": "breaks",
+     "text": "What sets them free is the same thing that's drowning them. The waves tear the ship open.",
+     "mood": "dramatic",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -12
+      ],
+      [
+       "crack",
+       3.4,
+       -9
+      ]
+     ]
+    },
+    {
+     "scene": "plank",
+     "text": "The ship's clerk is floating on a plank. A drowning man reaches for it. The clerk kicks him away, twice. Then he helps a sailor onto it. We know, because he wrote it down himself.",
+     "mood": "serious",
+     "pause": 0.7,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -15
+      ]
+     ]
+    },
+    {
+     "scene": "dawn",
+     "text": "In the morning, around seventy of the hundred and sixty are dead. The others are standing on one square kilometre of sand.",
+     "mood": "sad",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "washes",
+     "text": "The sea brings in tools, and sails, and copper bowls. But almost nothing to drink.",
+     "mood": "neutral",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "thirst",
+     "text": "The French ration what there is. The captives get none. Eight of them die of thirst in the first hours.",
+     "mood": "sad",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "well",
+     "text": "So they dig. Nothing. They dig again. Nothing. And then, five metres down, there's water. Cloudy, and salty. But you can live on it.",
+     "mood": "surprised",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "steps",
+       1,
+       -18
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 2,
+   "narration": "The captain has lost his mind. So his first officer takes over: Barthélemy Castellan. His own brother has just drowned. Castellan draws a boat. They'll build it from the bones of the old one. For two months, sailors and captives work side by side, on the same planks. And then it's finished, and it's too small. A hundred and twenty-two people get on board. Every one of them is French. Castellan promises the others that a ship will come back for them. In two months, one account says. Somebody wrote down what the captives said as the boat left. Nothing. A crushing silence. How many stayed behind? Sixty, says one source. Eighty, says another. Eighty-eight, says a third. The clerk kept a careful list of the food. Nobody agrees on the people.",
+   "visual": "The promise. castellan, plans, build, too_small, promise, silence, the_list",
+   "seconds": 60,
+   "shots": [
+    {
+     "scene": "castellan",
+     "text": "The captain has lost his mind. So his first officer takes over: Barthélemy Castellan. His own brother has just drowned.",
+     "mood": "serious",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "plans",
+     "text": "Castellan draws a boat. They'll build it from the bones of the old one.",
+     "mood": "curious",
+     "pause": 0.2,
+     "sounds": [
+      [
+       "pencil-writing-paper",
+       0.4,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "build",
+     "text": "For two months, sailors and captives work side by side, on the same planks.",
+     "mood": "calm",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "boom",
+       1,
+       -20
+      ],
+      [
+       "boom",
+       2.1,
+       -20
+      ],
+      [
+       "boom",
+       3.2,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "too_small",
+     "text": "And then it's finished, and it's too small. A hundred and twenty-two people get on board. Every one of them is French.",
+     "mood": "serious",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "promise",
+     "text": "Castellan promises the others that a ship will come back for them. In two months, one account says.",
+     "mood": "calm",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "silence",
+     "text": "Somebody wrote down what the captives said as the boat left. Nothing. A crushing silence.",
+     "mood": "sad",
+     "pause": 1.8,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "the_list",
+     "text": "How many stayed behind? Sixty, says one source. Eighty, says another. Eighty-eight, says a third. The clerk kept a careful list of the food. Nobody agrees on the people.",
+     "mood": "angry",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "pencil-writing-paper",
+       0.3,
+       -15
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 3,
+   "narration": "Castellan gets to Mauritius, and asks the governor for a ship. The governor says no. There's a war on. And those people were never supposed to be on board. He asks again. No. And again. No. On the island, they've built a lookout on the highest point. Two months go by. Then six. Then a year. After about two years, eighteen of them stop waiting. They build a raft, and they leave. Nobody knows if they ever reached land. Most of the others die in those first years. Nobody wrote down how. In the end there are thirteen people left. Semiavou is one of them. So is her mother.",
+   "visual": "Thirteen. asks, governor, again, lookout, eighteen, thirteen",
+   "seconds": 49,
+   "shots": [
+    {
+     "scene": "asks",
+     "text": "Castellan gets to Mauritius, and asks the governor for a ship.",
+     "mood": "neutral",
+     "pause": 0.2,
+     "sounds": [
+      [
+       "steps",
+       0,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "governor",
+     "text": "The governor says no. There's a war on. And those people were never supposed to be on board.",
+     "mood": "angry",
+     "pause": 0.3,
+     "sounds": []
+    },
+    {
+     "scene": "again",
+     "text": "He asks again. No. And again. No.",
+     "mood": "serious",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "wooden-door-creak-open",
+       0.2,
+       -16
+      ],
+      [
+       "boom",
+       1.3,
+       -10
+      ],
+      [
+       "boom",
+       3.0,
+       -10
+      ]
+     ]
+    },
+    {
+     "scene": "lookout",
+     "text": "On the island, they've built a lookout on the highest point. Two months go by. Then six. Then a year.",
+     "mood": "sad",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -18
+      ]
+     ]
+    },
+    {
+     "scene": "eighteen",
+     "text": "After about two years, eighteen of them stop waiting. They build a raft, and they leave. Nobody knows if they ever reached land.",
+     "mood": "serious",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -17
+      ]
+     ]
+    },
+    {
+     "scene": "thirteen",
+     "text": "Most of the others die in those first years. Nobody wrote down how. In the end there are thirteen people left. Semiavou is one of them. So is her mother.",
+     "mood": "sad",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "fire",
+       0,
+       -20
+      ],
+      [
+       "wind",
+       0,
+       -24
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 4,
+   "narration": "Then there are the cyclones. The wind buries their shelter in sand. And the highest point of this whole island is as tall as a two-storey house. There are no trees to build with. There's only stone. But where they come from, you don't live in a house of stone. Stone is for the dead. They do it anyway. Walls more than a metre thick, and doors turned away from the wind. To stay alive, they move into a tomb. Inside, they guard a fire. Every stick of wood comes from the wreck, or from the sea. When it rains, the roof leaks. And the first thing they keep dry isn't themselves. It's the fire. They live on turtle, and eggs, and seabirds. Archaeologists counted eighteen thousand bird bones. And out of the feathers, they make their clothes. There's a copper bowl from the wreck. It wears through. So somebody cuts a patch, drills the holes, and rivets it shut. It wears through again. They mend it again. One of those bowls was mended eight times. Somebody even makes a pin for untangling hair. In Madagascar, a man made one of those for the woman he loved.",
+   "visual": "The tomb. cyclone, stone_dead, tomb, keep_fire, rain, birds, feathers, mends, eight_times, comb",
+   "seconds": 88,
+   "shots": [
+    {
+     "scene": "cyclone",
+     "text": "Then there are the cyclones. The wind buries their shelter in sand. And the highest point of this whole island is as tall as a two-storey house.",
+     "mood": "dramatic",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -10
+      ],
+      [
+       "thunder",
+       2.5,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "stone_dead",
+     "text": "There are no trees to build with. There's only stone. But where they come from, you don't live in a house of stone. Stone is for the dead.",
+     "mood": "serious",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -26
+      ]
+     ]
+    },
+    {
+     "scene": "tomb",
+     "text": "They do it anyway. Walls more than a metre thick, and doors turned away from the wind. To stay alive, they move into a tomb.",
+     "mood": "dramatic",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -20
+      ],
+      [
+       "boom",
+       2.4,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "keep_fire",
+     "text": "Inside, they guard a fire. Every stick of wood comes from the wreck, or from the sea.",
+     "mood": "calm",
+     "pause": 0.2,
+     "sounds": [
+      [
+       "fire",
+       0,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "rain",
+     "text": "When it rains, the roof leaks. And the first thing they keep dry isn't themselves. It's the fire.",
+     "mood": "serious",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "rain",
+       0,
+       -14
+      ],
+      [
+       "fire",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "birds",
+     "text": "They live on turtle, and eggs, and seabirds. Archaeologists counted eighteen thousand bird bones.",
+     "mood": "neutral",
+     "pause": 0.2,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "feathers",
+     "text": "And out of the feathers, they make their clothes.",
+     "mood": "curious",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -26
+      ]
+     ]
+    },
+    {
+     "scene": "mends",
+     "text": "There's a copper bowl from the wreck. It wears through. So somebody cuts a patch, drills the holes, and rivets it shut.",
+     "mood": "calm",
+     "pause": 0.2,
+     "sounds": [
+      [
+       "boom",
+       3.6,
+       -20
+      ],
+      [
+       "boom",
+       4.3,
+       -20
+      ],
+      [
+       "boom",
+       5.0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "eight_times",
+     "text": "It wears through again. They mend it again. One of those bowls was mended eight times.",
+     "mood": "curious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "boom",
+       0.6,
+       -22
+      ],
+      [
+       "boom",
+       2.2,
+       -22
+      ],
+      [
+       "boom",
+       4.0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "comb",
+     "text": "Somebody even makes a pin for untangling hair. In Madagascar, a man made one of those for the woman he loved.",
+     "mood": "happy",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "fire",
+       0,
+       -24
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 5,
+   "narration": "In France, Castellan hasn't stopped asking. In 1772, eleven years after the promise, a minister finally says yes. And in August 1775, after almost fourteen years, they see a sail. The ship sends in a small boat, with two men. The reef smashes it to pieces. One man swims back to the ship. The other one swims to the island. And the ship sails off without him. They were thirteen. Now they're fourteen. Their rescuer needs rescuing. Two more ships come. He stands there with them, and watches both of them turn back. And then, early in 1776, they're fifteen. Semiavou has a baby boy.",
+   "visual": "Fourteen, fifteen. letters, the_eye, smash, wrong_way, fourteen, two_more, baby",
+   "seconds": 48,
+   "shots": [
+    {
+     "scene": "letters",
+     "text": "In France, Castellan hasn't stopped asking. In 1772, eleven years after the promise, a minister finally says yes.",
+     "mood": "calm",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "pencil-writing-paper",
+       0.2,
+       -15
+      ]
+     ]
+    },
+    {
+     "scene": "the_eye",
+     "text": "And in August 1775, after almost fourteen years, they see a sail.",
+     "mood": "excited",
+     "pause": 0.7,
+     "sounds": [
+      [
+       "heart",
+       0,
+       -13
+      ]
+     ]
+    },
+    {
+     "scene": "smash",
+     "text": "The ship sends in a small boat, with two men. The reef smashes it to pieces.",
+     "mood": "dramatic",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -12
+      ],
+      [
+       "crack",
+       3.2,
+       -8
+      ]
+     ]
+    },
+    {
+     "scene": "wrong_way",
+     "text": "One man swims back to the ship. The other one swims to the island. And the ship sails off without him.",
+     "mood": "surprised",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -15
+      ]
+     ]
+    },
+    {
+     "scene": "fourteen",
+     "text": "They were thirteen. Now they're fourteen. Their rescuer needs rescuing.",
+     "mood": "curious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "two_more",
+     "text": "Two more ships come. He stands there with them, and watches both of them turn back.",
+     "mood": "sad",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -19
+      ]
+     ]
+    },
+    {
+     "scene": "baby",
+     "text": "And then, early in 1776, they're fifteen. Semiavou has a baby boy.",
+     "mood": "happy",
+     "pause": 0.7,
+     "sounds": [
+      [
+       "fire",
+       0,
+       -24
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 6,
+   "narration": "Three ships have given up. The sailor doesn't wait for a fourth. They build a raft. There's no cloth for a sail. So they weave one, out of feathers. Three women go with him, and three men. They're the last men on the island. Semiavou stays. So does her mother. Nobody wrote down why. Her son is about five months old. The raft clears the reef. It gets smaller. And then it isn't there. Seven women. One baby. And a fire that has to last the night.",
+   "visual": "The raft. ties_raft, sail_up, they_go, stays, gone, eight",
+   "seconds": 42,
+   "shots": [
+    {
+     "scene": "ties_raft",
+     "text": "Three ships have given up. The sailor doesn't wait for a fourth. They build a raft.",
+     "mood": "serious",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "sail_up",
+     "text": "There's no cloth for a sail. So they weave one, out of feathers.",
+     "mood": "curious",
+     "pause": 0.3,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -17
+      ]
+     ]
+    },
+    {
+     "scene": "they_go",
+     "text": "Three women go with him, and three men. They're the last men on the island.",
+     "mood": "sad",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -16
+      ]
+     ]
+    },
+    {
+     "scene": "stays",
+     "text": "Semiavou stays. So does her mother. Nobody wrote down why. Her son is about five months old.",
+     "mood": "serious",
+     "pause": 0.7,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "gone",
+     "text": "The raft clears the reef. It gets smaller. And then it isn't there.",
+     "mood": "sad",
+     "pause": 2.2,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "eight",
+     "text": "Seven women. One baby. And a fire that has to last the night.",
+     "mood": "serious",
+     "pause": 1.0,
+     "sounds": [
+      [
+       "fire",
+       0,
+       -17
+      ],
+      [
+       "wind",
+       0,
+       -24
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "beat": 7,
+   "narration": "One week. Five weeks. Ten. Fifteen. And on the twenty-ninth of November, 1776, there's a sail. The reef is still there. But this time they also send in a canoe, small enough to ride over it. On the beach there are seven women, terribly thin, dressed in feathers. One of them is holding a baby. What they said has come down to us, and it's nearly all numbers. For twelve years we were thirteen. Then the white sailor came, and we were fourteen. Then we were fifteen. Then three men and three women left on a raft with him. That was fifteen weeks ago. There were only eight of us left.",
+   "visual": "Fifteen weeks. weeks, sail_again, canoe, seven_women, the_count, pebbles",
+   "seconds": 51,
+   "shots": [
+    {
+     "scene": "weeks",
+     "text": "One week. Five weeks. Ten. Fifteen.",
+     "mood": "serious",
+     "pause": 0.8,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "sail_again",
+     "text": "And on the twenty-ninth of November, 1776, there's a sail.",
+     "mood": "excited",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "heart",
+       0,
+       -15
+      ]
+     ]
+    },
+    {
+     "scene": "canoe",
+     "text": "The reef is still there. But this time they also send in a canoe, small enough to ride over it.",
+     "mood": "excited",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -12
+      ]
+     ]
+    },
+    {
+     "scene": "seven_women",
+     "text": "On the beach there are seven women, terribly thin, dressed in feathers. One of them is holding a baby.",
+     "mood": "surprised",
+     "pause": 0.6,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "the_count",
+     "text": "What they said has come down to us, and it's nearly all numbers. For twelve years we were thirteen. Then the white sailor came, and we were fourteen. Then we were fifteen.",
+     "mood": "calm",
+     "pause": 0.3,
+     "sounds": []
+    },
+    {
+     "scene": "pebbles",
+     "text": "Then three men and three women left on a raft with him. That was fifteen weeks ago. There were only eight of us left.",
+     "mood": "sad",
+     "pause": 1.2,
+     "sounds": []
+    }
+   ]
+  },
+  {
+   "beat": 8,
+   "narration": "So, the raft, or the promise? The raft was never seen again. Fifteen more weeks, and they'd all have been on that beach. And the promise? It was kept. By somebody else, and fifteen years late. So yes, you can live for fifteen years in a tomb, dressed in feathers. Of a hundred and sixty people, seven did. On Mauritius they're told that they're free. They're offered a passage home, to Madagascar. They say no. One account says they were afraid of being sold again. The baby is baptised Moses, the boy who was saved from the water. They rename his mother too. Eve. But her name was Semiavou. In 2008, archaeologists dug out their kitchen. It was just as they'd left it that day. Fifteen copper spoons, side by side. The bowls in a stack. Ready for the next meal.",
+   "visual": "The answer. one_feather, kept, out_of_160, free, her_name, the_dig, last",
+   "seconds": 64,
+   "shots": [
+    {
+     "scene": "one_feather",
+     "text": "So, the raft, or the promise? The raft was never seen again. Fifteen more weeks, and they'd all have been on that beach.",
+     "mood": "serious",
+     "pause": 0.9,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -20
+      ]
+     ]
+    },
+    {
+     "scene": "kept",
+     "text": "And the promise? It was kept. By somebody else, and fifteen years late.",
+     "mood": "sad",
+     "pause": 0.5,
+     "sounds": [
+      [
+       "waves",
+       0,
+       -24
+      ]
+     ]
+    },
+    {
+     "scene": "out_of_160",
+     "text": "So yes, you can live for fifteen years in a tomb, dressed in feathers. Of a hundred and sixty people, seven did.",
+     "mood": "serious",
+     "pause": 0.9,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "free",
+     "text": "On Mauritius they're told that they're free. They're offered a passage home, to Madagascar. They say no. One account says they were afraid of being sold again.",
+     "mood": "neutral",
+     "pause": 0.4,
+     "sounds": []
+    },
+    {
+     "scene": "her_name",
+     "text": "The baby is baptised Moses, the boy who was saved from the water. They rename his mother too. Eve. But her name was Semiavou.",
+     "mood": "calm",
+     "pause": 0.5,
+     "sounds": []
+    },
+    {
+     "scene": "the_dig",
+     "text": "In 2008, archaeologists dug out their kitchen. It was just as they'd left it that day. Fifteen copper spoons, side by side. The bowls in a stack.",
+     "mood": "curious",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "steps",
+       1,
+       -22
+      ]
+     ]
+    },
+    {
+     "scene": "last",
+     "text": "Ready for the next meal.",
+     "mood": "calm",
+     "pause": 0.4,
+     "sounds": [
+      [
+       "wind",
+       0,
+       -28
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "substance": [
+  {
+   "claim": "The Utile left Foulpointe, Madagascar, on 22 July 1761 with about 160 captives bought illegally; the governor had suspended the trade because of famine; the captain hoped to more than double his money",
+   "source": "https://taaf.fr/content/uploads/2019/09/Le-petit-journal-Tromelin.pdf"
+  },
+  {
+   "claim": "The island measures about 1750 by 700 metres, its highest point is 7 metres, and no tree grows on it",
+   "source": "https://taaf.fr/content/uploads/2019/09/Le-petit-journal-Tromelin.pdf"
+  },
+  {
+   "claim": "The captives were shut in the hold every night for fear of revolt; the two maps disagreed; an officer said he would not sleep easy unless they turned the ship; it struck on 31 July around 10:30 pm",
+   "source": "https://taaf.fr/content/uploads/2019/09/Le-petit-journal-Tromelin.pdf"
+  },
+  {
+   "claim": "The hatches were nailed shut each evening, and the captives owed their escape to the swell that broke the ship; the French rationed the water and captives died of thirst",
+   "source": "https://www.letemps.ch/societe/sciences-humaines/tromelin-lenfer-sables-locean-indien"
+  },
+  {
+   "claim": "About 70 captives and 18 sailors drowned; eight captives died of thirst in the first hours; brackish water was found 5 metres down after several failed wells",
+   "source": "https://taaf.fr/content/uploads/2019/09/Le-petit-journal-Tromelin.pdf"
+  },
+  {
+   "claim": "The ship's clerk wrote that he kicked a drowning captive away from his plank and then took a sailor onto it; the promise was to come back within two months",
+   "source": "https://postapmag.com/humanite/exposition-tromelin/"
+  },
+  {
+   "claim": "First officer Barthelemy Castellan du Vernet took over from the captain, lost his brother in the wreck, and left on 27 September 1761 with 122 sailors after promising to send help; the castaways built a lookout and kept a fire going; they wore plaited feathers",
+   "source": "https://en.wikipedia.org/wiki/Tromelin_Island"
+  },
+  {
+   "claim": "The captives stood in a crushing silence when the boat left; about 80 stayed behind; 18 left on a raft around 1763; the kitchen was found as it was left on the day of the rescue",
+   "source": "https://taaf.fr/content/uploads/2019/09/Le-petit-journal-Tromelin.pdf"
+  },
+  {
+   "claim": "88 captives stayed on the island, according to the news agency AFP",
+   "source": "https://www.lalibre.be/2015/10/17/250-ans-plus-tard-nantes-ressuscite-les-esclaves-oublies-de-lile-de-tromelin-76IIUCBEMVEPZD3PVHXHC3TEC4/"
+  },
+  {
+   "claim": "The governor refused again and again to send a ship; Castellan kept asking until a minister agreed in 1772; in 1775 a boat was smashed on the reef, one man swam back to the ship and one to the island; two more ships failed",
+   "source": "https://archaeology.org/issues/september-october-2014/features/tromelin-island-castaways/"
+  },
+  {
+   "claim": "Stone houses were reserved for the dead in Madagascar; copper vessels were mended up to eight times; 18,000 bird bones; 15 copper spoons; a hair pin of the kind a man made for the woman he loved; the last raft had a sail of woven feathers",
+   "source": "https://archaeology.org/issues/september-october-2014/features/tromelin-island-castaways/"
+  },
+  {
+   "claim": "The survivors' count: 13 for twelve years, then 14 with the sailor, 15 seven months later, then three men and three women left on a raft with him, fifteen weeks before the rescue; only 8 were left",
+   "source": "https://www.boatnews.com/story/44082/how-did-malagasy-slaves-survive-15-years-on-the-island-of-tromelin"
+  },
+  {
+   "claim": "The rescue on 29 November 1776 succeeded with a canoe that an officer named Lepage landed on the island",
+   "source": "https://www.amicalebretagnereunion.re/articles/114669-les-tromelin-dans-locean-indien"
+  },
+  {
+   "claim": "The survivors were declared free; Semiavou was renamed Eve and her baby was baptised Moses; her own mother was with her",
+   "source": "https://archaeology.org/issues/september-october-2014/features/tromelin-island-castaways/"
+  },
+  {
+   "claim": "They refused to go back to Madagascar, for fear of being enslaved again",
+   "source": "https://www.nofi.media/en/2024/12/tromelin-island/92532"
+  }
+ ],
+ "description": "In 1761 a French ship was wrecked on a sandbank in the Indian Ocean. Its crew sailed away and left dozens of enslaved people from Madagascar behind, with a promise to come back, and fifteen years later seven women and a baby were still there.\n\nThe sources do not agree on how many people were left behind (60, 80 or 88) or how many died of thirst: we say so, or use the figures of the exhibition by the archaeologists who dug the island.\n\nSources:\nhttps://taaf.fr/content/uploads/2019/09/Le-petit-journal-Tromelin.pdf\nhttps://www.letemps.ch/societe/sciences-humaines/tromelin-lenfer-sables-locean-indien\nhttps://postapmag.com/humanite/exposition-tromelin/\nhttps://en.wikipedia.org/wiki/Tromelin_Island\nhttps://www.lalibre.be/2015/10/17/250-ans-plus-tard-nantes-ressuscite-les-esclaves-oublies-de-lile-de-tromelin-76IIUCBEMVEPZD3PVHXHC3TEC4/\nhttps://archaeology.org/issues/september-october-2014/features/tromelin-island-castaways/\nhttps://www.boatnews.com/story/44082/how-did-malagasy-slaves-survive-15-years-on-the-island-of-tromelin\nhttps://www.amicalebretagnereunion.re/articles/114669-les-tromelin-dans-locean-indien\nhttps://www.nofi.media/en/2024/12/tromelin-island/92532",
+ "tags": [
+  "Tromelin",
+  "Tromelin Island",
+  "Semiavou",
+  "castaways",
+  "desert island",
+  "shipwreck",
+  "survival story",
+  "true story",
+  "Madagascar",
+  "1761"
+ ],
+ "hashtags": [
+  "#survival",
+  "#truestory",
+  "#history"
+ ],
+ "thumbnail_text": "15 YEARS HERE?!",
+ "handwritten": true,
+ "word_count": 1246,
+ "gate": {
+  "passed": true
+ }
+}

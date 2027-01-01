@@ -16,7 +16,7 @@ Leads only, from memory: every fact is checked in the sources on the night it is
 | chile_miners | the 33 miners of San Jose, Chile, 2010 | |
 | joe_simpson | Joe Simpson and Simon Yates, Siula Grande, 1985 | done 2027-01-01 |
 | tami_oldham | Tami Oldham Ashcraft, a broken yacht in the Pacific, 1983 | |
-| tromelin | the abandoned people of Tromelin Island, 1761 to 1776 | |
+| tromelin | the abandoned people of Tromelin Island, 1761 to 1776 | done 2027-01-02 |
 | hugh_glass | Hugh Glass, left for dead after a bear attack, 1823 | |
 | steven_callahan | Steven Callahan, 76 days in a life raft, 1982 | |
 | tongan_boys | six schoolboys on the island of 'Ata, 1965 | |
